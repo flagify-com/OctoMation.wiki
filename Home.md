@@ -61,8 +61,19 @@ QuickBook:[[我的第一个OctoMation Playbook]]
 
 ## 执行引擎
 
-## 作战室
+执行引擎，顾名思义，它是一个执行代理，遵照已编排的剧本逻辑，根据入参（应用APP、设备资源信息、动作和动作参数）执行对应的应用APP（Python或者Java），然后返回执行结果。
 
+## 事件与作战室
+每一个事件都有一个对应的沟通频道——作战室。
+
+OctoMation是面向事件的编排自动化产品，当收到外部系统发来的事件时，会先对事件文本进行格式化并识别出是何种事件类型，然后执行该事件类型所绑定的剧本。
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/4dc5d54b-a31a-4e70-bd07-5c851816ee23)
+
+每一个进入系统的事件，都会在事件列表中展示，同时每一个事件都有一个对应的沟通频道——事件作战室。
+<img width="1267" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/aac0de5f-e388-4f18-901a-19d150e90494">
+
+用户可以在作战室中：针对当前事件进行协同沟通处置，执行剧本或动作，邀请其他人员参加……
+<img width="1435" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/fec22e21-78b6-4890-aa54-27e8e1c789ac">
 
 # OctoMation安装部署手册
 
