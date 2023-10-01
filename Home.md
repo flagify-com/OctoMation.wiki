@@ -15,6 +15,7 @@ QuickBook:[[我的第一个OctoMation Playbook]]
   - 一个或者多个应用动作
   - 一个或者多个执行路径
   - 必要的判断规则和分支
+  - 0个或者多个嵌套的子剧本
 - 剧本结束节点
 
 <img width="1330" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/064db8e5-ede6-40c4-b61a-398a209e7e3b">
@@ -28,7 +29,35 @@ QuickBook:[[我的第一个OctoMation Playbook]]
   - 特定类型的上游事件触发后，自动执行剧本
   - 通过设置计划任务，定时自行剧本
 
-## 应用
+## 应用和资源（设备）
+
+**应用（APP）**通常是指在OctoMation中可以直接被编排的一个现成的专项技术能力，是一类产品或服务的抽象代称，例如：华为USG防火墙、钉钉IM工具、微步在线威胁情报TIP、青藤云主机安全HIDS、腾讯电话会议、Fortigate防火墙……
+**资源（设备）**通常是指某个应用的具体运行实体，例如：公司办公网某个华为防火墙、钉钉IM工具中的某个聊天群组、公司总部的两台Anti DDoS设备。
+
+每个应用，都有对应的动作，如：
+- 华为USG防火墙
+  - 封禁一个IP
+  - 解封一个IP
+  - 查看设备运行状态
+  - 在防火墙上执行一条命令
+  - ……
+- 微步在线威胁情报TIP
+  - 查询一个IP的情报分析结果
+  - 查询一个域名的情报分析结果
+  - 查询制定HASH值的威胁信誉度评分
+  - ……
+<img width="1263" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/43281fea-5c32-4c1f-84e1-eb42d416b16b">
+
+
+每个设备通常都有对应的配置参数，如：IP、URL、用户名、密码、API KEY等。
+
+<img width="854" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9856ab86-df72-4812-8a0c-e060eda178fa">
+
+针对每个应用可以创建和绑定多个资源（设备），例如：钉钉应用可以支持绑定多个钉钉群，Fortigate防火墙可以绑定企业内部多个防火墙设备。
+<img width="1265" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/7fca0677-7b93-490c-af70-9811dee5d06f">
+
+<img width="776" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/e42652aa-d5c7-40a2-8bfd-157e8e1d2435">
+
 
 ## 执行引擎
 
