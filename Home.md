@@ -15,7 +15,7 @@ QuickBook:
 
 # 补充素材
 ## SOAR学习资料
-- [https://mp.weixin.qq.com/s/rUFkwU6iWFgzhm9YIlfndg](https://mp.weixin.qq.com/s/rUFkwU6iWFgzhm9YIlfndg)
+- [为什么你的应急响应需要SOAR？](https://mp.weixin.qq.com/s/rUFkwU6iWFgzhm9YIlfndg)
 - [别慌，这回你有SOAR——关于PyPI仓库遭投毒事件的自动化应急响应](https://mp.weixin.qq.com/s/7pw5BBUit5Dsprt8Np9VFw)
 - [雾帜智能SOAR在阿里云上实战场景分享](https://mp.weixin.qq.com/s/qBFRqEBTKy04GOnhhn4nzQ)
 - [国内SOAR领域首个Top 10安全剧本最佳实践](https://mp.weixin.qq.com/s/zL1aIZJP289rYJr3ytSR4g)
