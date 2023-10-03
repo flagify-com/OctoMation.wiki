@@ -86,6 +86,8 @@ OctoMation是面向事件的编排自动化产品，当收到外部系统发来�
 
 [[OctoMation用户手册]]
 
-
+# OctoMation应用开发手册
+[[OctoMation应用开发手册]]
 
 # OctoMation运维手册
+[[OctoMation运维手册]]
