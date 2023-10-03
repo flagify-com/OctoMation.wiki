@@ -6,21 +6,12 @@ QuickBook:
 - [[我的第一个OctoMation Playbook]]
 - [[我的第一个OctoMation 事件接入]]
 
-# OctoMation专用术语
-[[OctoMation专用术语]]
+# 关键文档
+- [[OctoMation专用术语]]
+- [OctoMation安装部署手册]]
+- [[OctoMation用户手册]]
+- [[OctoMation应用开发手册]]
+- [[OctoMation运维手册]]
 
-
-# 安装部署
-
-[[OctoMation安装部署手册]]
-
-# 用户指南
-
-[[OctoMation用户手册]]
-
-# 应用开发
-
-[[OctoMation应用开发手册]]
-
-# 系统运维
-[[OctoMation运维手册]]
+# 补充素材
+## 雾帜智能SOAR学习资料
