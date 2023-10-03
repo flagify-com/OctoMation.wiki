@@ -78,16 +78,17 @@ OctoMation是面向事件的编排自动化产品，当收到外部系统发来�
 用户可以在作战室中：针对当前事件进行协同沟通处置，执行剧本或动作，邀请其他人员参加……
 <img width="1435" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/fec22e21-78b6-4890-aa54-27e8e1c789ac">
 
-# OctoMation安装部署手册
+# 安装部署
 
 [[OctoMation安装部署手册]]
 
-# OctoMation用户手册
+# 用户指南
 
 [[OctoMation用户手册]]
 
-# OctoMation应用开发手册
+# 应用开发
+
 [[OctoMation应用开发手册]]
 
-# OctoMation运维手册
+# 系统运维
 [[OctoMation运维手册]]
