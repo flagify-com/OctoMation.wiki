@@ -14,4 +14,18 @@ QuickBook:
 - [[OctoMation运维手册]]
 
 # 补充素材
-## 雾帜智能SOAR学习资料
+## SOAR学习资料
+- [https://mp.weixin.qq.com/s/rUFkwU6iWFgzhm9YIlfndg](https://mp.weixin.qq.com/s/rUFkwU6iWFgzhm9YIlfndg)
+- [别慌，这回你有SOAR——关于PyPI仓库遭投毒事件的自动化应急响应](https://mp.weixin.qq.com/s/7pw5BBUit5Dsprt8Np9VFw)
+- [雾帜智能SOAR在阿里云上实战场景分享](https://mp.weixin.qq.com/s/qBFRqEBTKy04GOnhhn4nzQ)
+- [国内SOAR领域首个Top 10安全剧本最佳实践](https://mp.weixin.qq.com/s/zL1aIZJP289rYJr3ytSR4g)
+- [技术干货|HoneyGuide-SOAR应用最佳实践：黑白名单](https://mp.weixin.qq.com/s/a-NIu7DtGfe4VvV3Mygqgw)
+- [SOAR让威胁情报的效能放大100倍](https://mp.weixin.qq.com/s/KLHgJSfKFxUetvOqv_56KA)
+- [SOAR+HIDS，增强主机安全防护](https://mp.weixin.qq.com/s/VJJvkawKWB2z0LdrydcR6A)
+- [SOAR+EDR，打造更智能、高效的安全运营中心](https://mp.weixin.qq.com/s/9b_VOAscRrILz6Cr9mGu9A)
+- [SOAR＋CMDB，帮助企业更好地完善安全运营体系，提高响应速度和精度](https://mp.weixin.qq.com/s/K1IFlGzxwrlkeQ8s6VcyvA)
+- [协同作战：SOAR+防火墙共同构建严密、高效、无缝的网络安全防线](https://mp.weixin.qq.com/s/8ygkJXTare1Am-T1kr_J0Q)
+- [长亭WAF免费了，配上这款SOAR更香！](https://mp.weixin.qq.com/s/Ko9vVUZAjgLczN25iT6tbA)
+- [SOAR＋IOC，提高企业的安全防御和响应能力](https://mp.weixin.qq.com/s/2TRFkUvaDOo_A1BQozMOMA)
+- [SOAR+NDR，安全威胁检测与自动化处置解决方案](https://mp.weixin.qq.com/s/vo4U9tqDKifSR3b_Els3ZQ)
+- [SOAR＋沙箱，提高威胁分析和响应处置能力](https://mp.weixin.qq.com/s/MLOhvNq6sdddHpvbRQ0zxA)
