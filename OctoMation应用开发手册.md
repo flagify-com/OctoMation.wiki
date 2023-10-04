@@ -54,7 +54,7 @@ OctoMation 为用户与第三方设备、平台等协作提供了一个运行环
 
 下面，将用一个`helloworld`来详细了解config.json文件
 
-```
+```JSON
 {
     // 应用名称: 要求英文格式
     "name": "helloworld",
@@ -213,7 +213,7 @@ OctoMation 为用户与第三方设备、平台等协作提供了一个运行环
 
 示例代码: `helloworld.py`
 
-```
+```Python
 # -*- coding: utf-8 -*-
 
 # 如果需要引入依赖，import xxxx 即可， 但在使用时，此依赖必须在python环境中存在
@@ -273,7 +273,7 @@ def out_list(params, assets, context_info):
 
 以`helloworld.art`作为示例，详细的语句可以参考 `art-template`
 
-```
+```HTML
 <div class="ant-table ant-table-default ant-table-bordered">
    <div class="ant-table-content">
        <div class="ant-table-body">
