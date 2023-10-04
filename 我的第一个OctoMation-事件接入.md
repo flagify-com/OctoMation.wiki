@@ -1,9 +1,13 @@
 这个页面的内容：OctoMation接收一条外部事件，识别出是特定事件类型后，自动触发对应的事件处置剧本。
 
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/745f96f5-7e54-478b-a48c-5120377835b3)
+
+
 # 通过Kafka接收外部事件
 首先，我们假设有一条用户登录失败的安全事件，文本内容是：
 
 ```
+# 内容最终会换成一条标准的SIEM 暴力破解告警消息，而不是syslog原始日志。
 192.168.2.250:Failed password for user root from 173.249.50.120 port 38142 ssh2
 ```
 现在该事件被SIEM厂商直接发送到了Kafka消息队列，OctoMation即将消费到事件消息进行处置。
