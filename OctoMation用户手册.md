@@ -18,8 +18,12 @@
 
 目前OctoMation产品支持以Syslog、Kafka消息队列的方式接收外部事件的输入。如果您的系统不支持Syslog或者Kafka消息队列外发事件，那么我们推荐：
 
-1. 使用Logstash完成事件的收集，支持：syslog、jdbc、文件、tcp/udp、filebeat或logstash级联等方式
+1. 使用Logstash完成事件的收集，支持：Syslog、JDBC、文件、TCP/UDP、Filebeat或Logstash级联等方式
 2. 由Logstash完成事件的转发，发送到OctoMation自带的Kafka消息队列（推荐用户自备Kafka消息队列）
+
+### 事件接入示例
+
+参考：[[我的第一个OctoMation 事件接入]]
 
 
 # 作战室
