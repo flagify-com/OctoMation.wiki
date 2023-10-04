@@ -4,9 +4,9 @@
 
 OctoMation 为用户与第三方设备、平台等协作提供了一个运行环境， 应用开发者只需要按照规范开发并且上传于第三方对接的App即可完成对第三方工具、设备、平台的调用。
 
-应用的开发可以使用Python进行开发。
+应用的开发可以使用**Python3**（推荐Python3.10+）进行开发。
 
-> OctoMation 的 应用 和 HoneyGuide 的 应用 是互通的。
+> OctoMation 的 应用 和 HoneyGuide SOAR的 应用 是互通的。
 
 ## 名词解释
 
