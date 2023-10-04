@@ -68,3 +68,16 @@ OctoMation是面向事件的编排自动化产品，当收到外部系统发来�
 
 用户可以在作战室中：针对当前事件进行协同沟通处置，执行剧本或动作，邀请其他人员参加……
 <img width="1435" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/fec22e21-78b6-4890-aa54-27e8e1c789ac">
+
+# CEF
+
+CEF是Common Event Format的缩写，最早由SIEM厂商ArcSight设计，是一总通用的日志格式描述规范。完整的CEF规范，包含数百个基于设备、Agent、源、目标、目的、类别等分组的数百个事件描述字段，如：
+- DeviceName
+- DeviceAddress
+- destinationIPAddress
+- sourceMACAddress
+- targetUserName
+- categoryObject
+...
+
+在OctoMation，用户可以按需定义自己需要的字段名称，但我们更建议遵从行业最佳实践和标准去设置和使用字段。
