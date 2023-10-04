@@ -8,7 +8,7 @@ Welcome to the OctoMation wiki!
 - 🐙[[我的第一个OctoMation 应用APP开发]]
 
 # 关键文档
-- [[OctoMation专用术语]]
+- ✅[[OctoMation专用术语]]
 - [[OctoMation安装部署手册]]
 - [[OctoMation用户手册]]
 - [[OctoMation应用开发手册]]
