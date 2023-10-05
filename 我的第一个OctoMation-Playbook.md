@@ -1,42 +1,45 @@
-本页将带你完成一个初步的剧本设计。
+本页将带你完成一个初步的剧本设计，展开右侧导航栏观看效果更好 ->_->
+
 # 构思逻辑
 
-这个剧本的人逻辑非常简单，只要给Playbook一个输入（IP地址），那么剧本将同时通过两个渠道帮用户查询IP地址的归属地。如果IP归属地属于境外，则发送一条消息到钉钉群组。
+这个剧本的逻辑非常简单：只要给Playbook一个输入（IP地址），那么剧本将同时通过两个渠道去查询IP地址的归属地。如果IP归属地属于境外，则发送一条消息到钉钉群组。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/146505187/20646490-6890-43f7-87f7-e52efcc96e70)
 
 
 # 创建剧本草稿
+
 在OctoMation剧本管理页，新建剧本，填写必要的名称和描述，然后通过拖拽方式设计剧本逻辑。本剧本主要涉及到“动作”和“规则”两种节点，按需选择。
 
 <img width="1412" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/24039b50-b85a-4821-871d-1b55eb91f74a">
 
 
 🐙💡💡💡
-> 双击画布中的节点卡片，进入草稿模式，可以填写描述信息
+> **双击**画布中的节点卡片，进入草稿模式填写描述信息。
 
 <img width="1120" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/ae76539b-d087-4d52-b1c3-d9b34f7c653c">
 
-按照构思的剧本逻辑，逐项拖拽生成剧本草稿后，点击【保存草稿】按钮。
+按照前面构思好的剧本逻辑，逐项拖拽生成剧本主框架，点击【保存草稿】按钮。
 
 ## 动作编排
 
-在剧本草稿一节，我们重点用到了三个应用动作卡片，分别对应：QQ纯真IP数据库、MaxmindIP数据库和IM工具钉钉。接下来，我们将在剧本编排中逐个使用，将节点从草稿变成真实的应用。
+在剧本草稿一节，我们重点用到了三个应用动作卡片，分别对应：QQ纯真IP数据库、MaxmindIP数据库和IM工具钉钉。接下来，我们将在剧本编排中逐个落实，将节点从草稿变成真实的应用。
 
 ### 设置QQ纯真数据库查IP
-继续编辑剧本，点击第一个卡片【QQ纯真数据库查IP】，在弹出的应用列表抽屉的【所用应用】中搜索“QQ”：
+
+继续编辑剧本，点击第一个卡片【QQ纯真数据库查IP】，在弹出的应用列表抽屉的【所用应用】输入框中搜索“QQ”：
 
 <img width="1159" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6f6d000f-b45f-4941-a45d-8644703af030">
 
-找到应用`IP归属地-QQ纯真IP`，点击图标，在弹出的动作列表中选择：`获取ip归属地信息`，然后在弹出的参数页，为`ip地址`选择一个信息来源字段。
+找到应用`IP归属地-QQ纯真IP`，点击图标，在弹出的动作列表中选择：`获取ip归属地信息`，然后在弹出的参数页，为`ip地址`指定一个信息来源字段。
 
 <img width="837" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/47257d36-630a-485c-8bee-2cc75eb7c1ac">
 
-按照剧本逻辑，此处选择【通用字段】中的`sourceAddress`作如入参。
+按照剧本逻辑，此处选择【通用字段】中的`sourceAddress`作为入参。
 
 <img width="495" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9e7e8a5b-ea74-40d3-82d4-7d0dda75a6c7">
 
-选择后，保存卡片信息，进入下一个节点的编排
+完成选择后，保存卡片信息，进入下一个节点的编排
 
 <img width="1102" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/824cacd0-bd7a-47bb-9ca4-d8d20add318f">
 
@@ -44,7 +47,7 @@
 
 操作过程如上，搜索应用【GeoLite2】或【Maxmind】，点选相关动作即可，具体步骤同上，省略。
 
-> 🔔注意动作配置界面，没个动作既有输入参数，也有输出参数。
+> 🔔注意动作配置界面，每个应用动作既有输入参数，也有输出参数。
 
 <img width="845" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/34ee0c5d-9b81-4107-9584-5f84b84392ea">
 
@@ -61,6 +64,8 @@
 
 🚨注意，在这个动作卡片要求必须选择执行资源，也就是调用钉钉发送消息，具体发送到那个群？如果你是首次使用钉钉群消息发送功能，可以通过【新增资源】按钮配置一个钉钉群消息发送参数，主要是Webhook的URL、Token和Secret。
 
+*[钉钉群消息机器人](https://open.dingtalk.com/document/robots/custom-robot-access)*
+
 
 ## 使用规则
 
@@ -74,7 +79,7 @@
 
 <img width="1044" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b5cdc883-69f0-4a3f-97d0-f549414e0aae">
 
-判断条件选择`不等于`字符串“中国”，然后增加一个【并且】的条件【Maxmind查询IP】节点卡片的出参【国家】`不等于`字符串“中国”，保存该规则；
+判断条件选择`不等于`字符串“中国”，然后增加一个【并且】的条件：【Maxmind查询IP】节点卡片的出参【国家】`不等于`字符串“中国”，保存该规则；
 
 <img width="1037" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0c4af670-c4a4-4d0b-8b22-78e5e9b87d0b">
 
@@ -82,10 +87,11 @@
 
 <img width="1005" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1d0142f2-7992-452a-8951-26a71cf5500b">
 
+简单模式下，满足匹配条件的第一条规则的输出值为`1`，系统会按照匹配条件执行剧本后续节点。
 
 # 剧本发布与测试
 
-至此，我们完成了一个剧本草稿的实质配置。
+至此，我们完成了一个剧本草稿的实质性配置。
 
 ## 发布剧本
 
@@ -97,15 +103,15 @@
 
 ## 作战室执行剧本
 
-让我们回到OctoMation作战室，新建一个安全事件处置的作战室，名称为：“IP地理信息查询测试，计划在这里执行一个剧本。”；
+让我们回到OctoMation作战室，新建一个安全事件处置的作战室，名称为：“IP地理信息查询测试”；
 
 <img width="969" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/3b7e0853-1753-473a-a7e9-a76de1162d90">
 
-在新建作战室的输入框左下角选择小册子按钮执行剧本；
+在新建作战室的输入框左下角选择“小册子”按钮执行剧本；
 
 <img width="610" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1d183014-eb7a-4dd5-947d-97d61f1f1738">
 
-在弹出的剧本列表抽屉搜索选择【IP地址位置增强查询】，预览剧本流程图并选择执行，参数填写为示例IP地址：“8.8.8.8”；
+在弹出的剧本列表抽屉搜索选择【IP地址位置增强查询】，预览剧本流程图（可选）并选择执行，参数填写为示例IP地址：“8.8.8.8”；
 
 <img width="999" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/08b2d7f8-7e2c-4fe0-bd1f-9f17dceda30a">
 
@@ -123,7 +129,7 @@
 <img width="796" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0117f1ac-5ed4-4b4d-8ed0-0e4b24bf7a3a">
 
 
-🎉🎉🎉恭喜你！终于完成了自己的第一个剧本，并顺利执行。接下来请继续探索OctoMation剧本编排的高级使用技巧吧：）
+🎉🎉🎉恭喜你！终于完成了自己的第一个剧本，并顺利执行了该剧本。接下来请继续探索OctoMation剧本编排的高级使用技巧吧：）
 
 # 小结一下
 
