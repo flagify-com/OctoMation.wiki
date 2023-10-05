@@ -23,7 +23,7 @@
 
 在剧本草稿一节，我们重点用到了三个应用动作卡片，分别对应：QQ纯真IP数据库、MaxmindIP数据库和IM工具钉钉。接下来，我们将在剧本编排中逐个使用，将节点从草稿变成真实的应用。
 
-### 设置节点：QQ纯真数据库查IP
+### 设置QQ纯真数据库查IP
 继续编辑剧本，点击第一个卡片【QQ纯真数据库查IP】，在弹出的应用列表抽屉的【所用应用】中搜索“QQ”：
 
 <img width="1159" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6f6d000f-b45f-4941-a45d-8644703af030">
@@ -64,9 +64,31 @@
 
 ## 使用规则
 
-## 操作审批
+好的，恭喜你完成了三个动作节点的设置，接下来让我们继续对剧本中的判断规则节点进行配置吧。
+
+首先，单击规则节点卡片，在弹出的菜单中选择【简单模式】，然后点击【新建规则】；
+
+<img width="1183" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f9b6434f-abe3-4031-b911-08c01cd0aa7b">
+
+点击条件判断中第一条的【请选择参数】，选择【QQ纯真数据库查IP】这个应用动作的出参里的【国家】。
+
+<img width="1044" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b5cdc883-69f0-4a3f-97d0-f549414e0aae">
+
+<img width="1037" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0c4af670-c4a4-4d0b-8b22-78e5e9b87d0b">
+
+<img width="1005" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1d0142f2-7992-452a-8951-26a71cf5500b">
+
 
 # 剧本发布与测试
+
+## 发布剧本
+
+<img width="1424" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/42348d89-1738-495b-a80d-962a1172fc18">
+
+
+## 作战室执行剧本
+
+
 
 # 教学视频
 
