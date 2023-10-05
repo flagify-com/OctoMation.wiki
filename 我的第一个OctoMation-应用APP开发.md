@@ -1,4 +1,4 @@
-完整地介绍一个应用开发的整个过程，并提供参考视频。
+完整地介绍一个应用开发的整个过程。打开右侧导航栏，阅读效果更好->_->
 
 # 应用APP开发思路
 
@@ -41,17 +41,142 @@
 
 <img width="842" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6b53388b-481a-438e-a02f-108b4a679390">
 
-
 ## 设置应用动作及初入参
 
-## 渲染应用输出结果
+每一个应用有一个或者多个动作，接下来我们将创建一个查询IP地理信息的动作：`ip_geolocation`。
+<img width="796" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/93ae78b9-20f6-45d9-8ef8-f79384d4aa31">
 
-## 编写应用APP文档
 
-## 在线测试应用开发结果
+该动作有一个必填的入参：`ip`和多个出参：`ip`、`国家`、`区域`、`城市`、`坐标`、`组织`、`邮编`、`时区`等。
 
-## 编写单元测试（增强）
+<img width="1175" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b19e2d15-c55f-4b4f-8269-62aeec8813a3">
+
+点击预览配置文件（`config.json`），可以查看工具自动生成的配置文件。您也可以按需编辑配置文件。
+
+<img width="1153" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f371a45d-8c92-4bcd-b08b-1af58f6ae580">
+
+
+# 生成APP主文件
+
+点击应用APP开发界面右上角的按钮【生成主文件】，开发工具将自动生成主文件`ipinfo.py`
+
+<img width="351" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/20bc8d3d-6699-491a-8b82-c9ab1147a1f9">
+
+# 编写APP逻辑
+
+系统初始生成的主文件很简单，需要你根据实际需求，用详细的Python代码实现具体逻辑。
+
+<img width="800" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/3b573f83-4a4b-4b7c-90dd-210317fd204c">
+
+此处是根据IPinfo官方网站API接口编写的应用查询动作逻辑，代码如下：
+
+```python
+# -*- coding: utf-8 -*-
+import requests
+import json
+
+def get_ip_geolocation(params, assets, context_info):
+    """查询IP地址的地理位置"""
+
+    # API Token
+    token = assets["token"]
+    # IP地址（支持IPv4、IPv6）
+    ip = "8.8.8.8" if "ip" not in params.keys() or params["ip"] == "" else params["ip"]
+
+    # 返回值
+    json_ret = {"code": 200, "msg": "","data": {"ip": "", "city": "", "region": "", "country": "", "loc": "", "org": "", "timezone": "", "postal": ""}}
+
+    '''添加函数实现
+    
+    '''
+    url = f"https://ipinfo.io/{ip}?dataset=geolocation&token={token}"
+    try:
+        response = requests.get(url)
+        if response.status_code == 200:
+            json_info = response.json()
+            if 'ip' in json_info.keys():
+                json_ret['data']['ip'] = json_info['ip']
+            if 'city' in json_info.keys():
+                json_ret['data']['city'] = json_info['city']
+            if 'region' in json_info.keys():
+                json_ret['data']['region'] = json_info['region']
+            if 'country' in json_info.keys():
+                json_ret['data']['country'] = json_info['country']
+            if 'loc' in json_info.keys():
+                json_ret['data']['loc'] = json_info['loc']
+            if 'org' in json_info.keys():
+                json_ret['data']['org'] = json_info['org']
+            if 'postal' in json_info.keys():
+                json_ret['data']['postal'] = json_info['postal']
+            if 'timezone' in json_info.keys():
+                json_ret['data']['postal'] = json_info['timezone']
+    except Exception as e:
+        json_ret['msg'] = str(e)
+
+    return json_ret 
+
+```
+# 测试APP
+
+完成代码编写后，点击右侧【测试】按钮，可以快速测试应用是否可以在系统中运行。
+
+测试通过后，点击按钮【下载应用】，即可获得应用APP的zip包：`shakespeare-action-python-IPinfo.zip`。
 
 # 打包上传应用APP
 
-# 作战室测试应用APP
+## 上传应用APP
+
+访问应用APP管理界面`https://192.168.0.1/apps`，点击【上传应用】按钮，选择文件`shakespeare-action-python-IPinfo.zip`上传。
+<img width="940" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/36443848-efc9-491c-8f05-08bfb1272ef4">
+
+## 配置应用APP
+
+在应用列表中找到IPinfo，点击该应用，为其创建一个资源（对应的API Token）。
+
+<img width="1122" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9844feb7-a04f-44ff-ac1c-9f3de4734160">
+
+用户也可以根据需要编辑、删除该资源，或配置多个不同的资源。
+
+<img width="1136" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/d243e99d-c04b-4a59-87b3-d10dbb8c8a79">
+
+# 作战室和剧本中使用应用APP
+
+大功告成，现在你可以在作战室或者剧本中使用自己开发的应用了！
+
+> 因为你，刚刚上传了新的应用APP，浏览器缓存可能没有更新，建议此时刷新一下作战室和剧本编排界面，再开始下面的工作。
+
+## 作战室中使用应用APP
+
+在作战室输入框左下角，点击【闪电符号】，执行应用动作。搜索IPinfo即可找到。
+
+<img width="725" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/98bc85a0-e215-4bcb-8981-e027bab8ae09">
+
+点击应用动作【查询IP地址的地理位置】，输入IP参数，点击【执行】。
+
+<img width="640" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/a9f31353-1411-49a9-a2cf-4681175a9adc">
+
+应用执行完成后，在作战室中可以查看执行的结果。
+
+<img width="739" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/c1758e78-8b9d-4f5b-b94b-e1f30d575e10">
+
+如果你的APP没有经过渲染，那么你看到的很可能是下面的原始数据。
+
+<img width="703" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b57e129d-eef0-4643-b0d1-b632011dd6de">
+
+
+## 剧本编排中使用应用APP
+
+在剧本编排过程中，也可以选择IPinfo应用参与事件响应。
+
+<img width="1147" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/e42b6e9d-85d3-4b7a-99a4-f47c144223f8">
+
+🎉🎉🎉恭喜你！终于完成了自己的第一个OctoMation 应用APP开发！
+
+***
+
+# 高级技巧
+
+## 编写应用APP文档
+## 在线测试应用开发结果
+## 渲染应用输出结果
+## 编写单元测试（增强）
