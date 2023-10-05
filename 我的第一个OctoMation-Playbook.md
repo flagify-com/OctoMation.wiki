@@ -21,6 +21,22 @@
 
 ## 动作编排
 
+在剧本草稿一节，我们重点用到了三个应用动作卡片，分别对应：QQ纯真IP数据库、MaxmindIP数据库和IM工具钉钉。接下来，我们将在剧本编排中逐个使用，将节点从草稿变成真实的应用。
+继续编辑剧本，点击第一个卡片【QQ纯真数据库查IP】，在弹出的应用列表抽屉的【所用应用】中搜索“QQ”：
+
+<img width="1159" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6f6d000f-b45f-4941-a45d-8644703af030">
+
+找到应用`IP归属地-QQ纯真IP`，点击图标，在弹出的动作列表中选择：`获取ip归属地信息`，然后在弹出的参数页，为`ip地址`选择一个信息来源字段。
+
+<img width="837" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/47257d36-630a-485c-8bee-2cc75eb7c1ac">
+
+按照剧本逻辑，此处选择【通用字段】中的`源地址src`作如入参。
+
+<img width="480" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/906ae4a4-20d5-4c85-ba95-c66e1658adcf">
+
+选择后，保存卡片信息。
+
+
 ## 使用规则
 
 ## 操作审批
