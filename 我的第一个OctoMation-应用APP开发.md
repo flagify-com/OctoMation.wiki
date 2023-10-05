@@ -1,8 +1,8 @@
-完整地介绍一个应用开发的整个过程。打开右侧导航栏，阅读效果更好->_->
+完整地介绍一个应用开发的整个过程。**展开右侧导航栏，阅读体验更好->_->**
 
 # 应用APP开发思路
 
-在你正式编写一款OctoMation应用APP之前，请你想好以下几个问题：
+在你正式编写一款OctoMation应用APP之前，请思考以下几个问题：
 - 我的应用对接的是何种产品？
 - 应用具备哪些动作？
 - 应用动作有没有查询、写入和通知的特征？
@@ -12,7 +12,8 @@
 - 应用会不会出错，如何告诉系统？
 - ……
 
-接下来，我们以编写一款IPinfo.io的IP地址地理信息（Geolocation）查询应用为例，介绍如何快速完成你的第一个OctoMation应用APP开发。
+接下来，我们以编写一款[IPinfo.io](https://ipinfo.io)的IP地址地理信息（Geolocation）查询应用为例，介绍如何快速完成你的第一个OctoMation应用APP开发。
+
 > IPinfo——值得信赖的 IP 地址数据源。
 > IPinfo 于 2013 年由前 Facebook 工程师本-道林（Ben Dowling）创立，它以成为目前最可靠、最准确、最深入的 IP 地址数据源而自豪。IPinfo处理数 TB 的数据，生成定制的 IP 地理定位、公司、运营商和 IP 类型数据集。
 
@@ -20,30 +21,30 @@
 
 <img width="1167" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/16fe5a43-e792-49ad-8fd2-a22ec6e2b8a2">
 
-
 # 应用开发辅助工具
 
-让我们正式开始吧！假设OctoMation的地址是`https://192.168.0.1/`，在你成功登录后使用浏览器访问：`https://192.168.0.1/dev`即可直接进入图形化应用开发工具的界面。
+让我们正式开始吧！假设OctoMation的地址是`https://192.168.0.1/`，在你成功登录后使用浏览器访问：`https://192.168.0.1/dev`即可进入图形化应用开发工具的界面，这是OctoMation项目团队专门为你准备的辅助工具。
 
 ## 填写应用基本信息
 
-首先需要我们填写该应用有关的基本信息、应用版本、主文件（此处自定义为：`ipinfo.py`）和Logo图片等。
+首先需要我们填写该应用有关的基本信息：名称、描述、应用版本、主文件（此处自定义为：`ipinfo.py`）和Logo图片等。
 
 <img width="1451" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/135821ed-50ef-4361-a439-f5c3fe02102e">
 
-
 ## 设置应用资源配置参数
 
-要使用IPinfo网站查询的API必须提供一个身份认证的Token，所以我们在资源配置处增加一个token字段。
+要使用IPinfo网站查询API，您必须拥有一个身份认证的Token，所以我们在资源配置处增加一个token字段。
+
 <img width="1047" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/fbf3cacf-6bd4-4edd-a581-f2609813f7cb">
 
-请注意，该字段属于敏感信息，我们选择其类型为`password`，且`必须填写`。
+请注意，该字段属于敏感信息，我们指定其类型为`password`，且`必须填写`。
 
 <img width="842" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6b53388b-481a-438e-a02f-108b4a679390">
 
 ## 设置应用动作及初入参
 
-每一个应用有一个或者多个动作，接下来我们将创建一个查询IP地理信息的动作：`ip_geolocation`。
+每个应用都有一个或者多个动作，接下来我们将创建一个查询IP地理信息的动作：`ip_geolocation`。
+
 <img width="796" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/93ae78b9-20f6-45d9-8ef8-f79384d4aa31">
 
 
@@ -54,7 +55,6 @@
 点击预览配置文件（`config.json`），可以查看工具自动生成的配置文件。您也可以按需编辑配置文件。
 
 <img width="1153" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f371a45d-8c92-4bcd-b08b-1af58f6ae580">
-
 
 # 生成APP主文件
 
@@ -118,16 +118,17 @@ def get_ip_geolocation(params, assets, context_info):
 ```
 # 测试APP
 
-完成代码编写后，点击右侧【测试】按钮，可以快速测试应用是否可以在系统中运行。
+完成代码编写后，点击右侧【测试】按钮，可以快速测试应用是否可以被OctoMation系统正常调用。
 <img width="805" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/449db70a-63d2-4478-96c5-ac2a52824537">
-
-测试通过后，点击按钮【下载应用】，即可获得应用APP的zip包：`shakespeare-action-python-IPinfo.zip`。
 
 # 打包上传应用APP
 
+测试通过后，点击按钮【下载应用】，即可获得应用APP的zip包：`shakespeare-action-python-IPinfo.zip`。
+
 ## 上传应用APP
 
-访问应用APP管理界面`https://192.168.0.1/apps`，点击【上传应用】按钮，选择文件`shakespeare-action-python-IPinfo.zip`上传。
+访问应用APP管理界面`https://192.168.0.1/apps`，点击【上传应用】按钮，选择文件`shakespeare-action-python-IPinfo.zip`进行上传。
+
 <img width="940" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/36443848-efc9-491c-8f05-08bfb1272ef4">
 
 ## 配置应用APP
@@ -148,7 +149,7 @@ def get_ip_geolocation(params, assets, context_info):
 
 ## 作战室中使用应用APP
 
-在作战室输入框左下角，点击【闪电符号】，执行应用动作。搜索IPinfo即可找到。
+在作战室输入框左下角，点击【闪电符号⚡️】，执行应用动作。搜索IPinfo即可找到。
 
 <img width="725" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/98bc85a0-e215-4bcb-8981-e027bab8ae09">
 
@@ -160,23 +161,24 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="739" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/c1758e78-8b9d-4f5b-b94b-e1f30d575e10">
 
-如果你的APP没有经过渲染，那么你看到的很可能是下面的原始数据。
+如果你的APP动作输出还没有经过渲染，那么你看到的很可能是下面的原始数据。*别着急，后面会教你怎么渲染。*
 
 <img width="703" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b57e129d-eef0-4643-b0d1-b632011dd6de">
 
 ## 剧本编排中使用应用APP
 
-在剧本编排过程中，也可以选择IPinfo应用参与事件响应。
+在剧本编排过程中，也可以选择IPinfo应用参与事件响应过程的编排调度。
 
 <img width="1147" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/e42b6e9d-85d3-4b7a-99a4-f47c144223f8">
 
-🎉🎉🎉恭喜你！终于完成了自己的第一个OctoMation 应用APP开发！
+🎉🎉🎉恭喜你！终于完成了自己的第一个OctoMation 应用APP开发！去探索更多的可能吧！
 
 ***
 
 # 应用APP开发进阶版
 
 ## 编写应用APP说明文档
+
 好的应用APP必须配备好的说明文档，让他人在使用时了解该应用的开发背景、注意事项、使用方法等。在应用APP顶级目录里，有`readme.md`和`readme.html`。默认为`readme.md`，您也可以通过`config.json`文件修订。
 
 <img width="924" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1c5dfb57-2ff2-4759-a692-85e09f3513a7">
@@ -188,8 +190,8 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="1195" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/df4444f4-9b95-4398-8ea3-2989b57195ad">
 
-
 例如`get_ip_geolocation`输出内容为如下JOSN：
+
 ```json
 {
   "code": 200,
@@ -265,6 +267,7 @@ def get_ip_geolocation(params, assets, context_info):
 ```
 
 经过渲染之后，上述返回值的结果可以通过表格方式展示。
+
 <img width="1425" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/670801c3-9d8b-45c2-a5ac-2ecee4d9ec30">
 
 ## 编写单元测试（增强）
