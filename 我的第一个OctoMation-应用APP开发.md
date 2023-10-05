@@ -1,6 +1,6 @@
 完整地介绍一个应用开发的整个过程。**展开右侧导航栏，阅读体验更好->_->**
 
-# 应用APP开发思路
+# 1. 应用APP开发思路
 
 在你正式编写一款OctoMation应用APP之前，请思考以下几个问题：
 - 我的应用对接的是何种产品？
@@ -21,17 +21,17 @@
 
 <img width="1167" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/16fe5a43-e792-49ad-8fd2-a22ec6e2b8a2">
 
-# 应用开发辅助工具
+# 2. 应用开发辅助工具
 
 让我们正式开始吧！假设OctoMation的地址是`https://192.168.0.1/`，在你成功登录后使用浏览器访问：`https://192.168.0.1/dev`即可进入图形化应用开发工具的界面，这是OctoMation项目团队专门为你准备的辅助工具。
 
-## 填写应用基本信息
+## 2.1 填写应用基本信息
 
 首先需要我们填写该应用有关的基本信息：名称、描述、应用版本、主文件（此处自定义为：`ipinfo.py`）和Logo图片等。
 
 <img width="1451" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/135821ed-50ef-4361-a439-f5c3fe02102e">
 
-## 设置应用资源配置参数
+## 2.2 设置应用资源配置参数
 
 要使用IPinfo网站查询API，您必须拥有一个身份认证的Token，所以我们在资源配置处增加一个token字段。
 
@@ -41,7 +41,7 @@
 
 <img width="842" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6b53388b-481a-438e-a02f-108b4a679390">
 
-## 设置应用动作及初入参
+## 2.3 设置应用动作及出入参数
 
 每个应用都有一个或者多个动作，接下来我们将创建一个查询IP地理信息的动作：`ip_geolocation`。
 
@@ -56,13 +56,13 @@
 
 <img width="1153" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f371a45d-8c92-4bcd-b08b-1af58f6ae580">
 
-# 生成APP主文件
+# 3. 生成APP主文件
 
 点击应用APP开发界面右上角的按钮【生成主文件】，开发工具将自动生成主文件`ipinfo.py`
 
 <img width="351" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/20bc8d3d-6699-491a-8b82-c9ab1147a1f9">
 
-# 编写APP逻辑
+# 4. 编写APP逻辑
 
 系统初始生成的主文件很简单，需要你根据实际需求，用详细的Python代码实现具体逻辑。
 
@@ -116,22 +116,22 @@ def get_ip_geolocation(params, assets, context_info):
     return json_ret 
 
 ```
-# 测试APP
+# 5. 测试APP
 
 完成代码编写后，点击右侧【测试】按钮，可以快速测试应用是否可以被OctoMation系统正常调用。
 <img width="805" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/449db70a-63d2-4478-96c5-ac2a52824537">
 
-# 打包上传应用APP
+# 6. 打包上传应用APP
 
 测试通过后，点击按钮【下载应用】，即可获得应用APP的zip包：`shakespeare-action-python-IPinfo.zip`。
 
-## 上传应用APP
+## 6.1 上传应用APP
 
 访问应用APP管理界面`https://192.168.0.1/apps`，点击【上传应用】按钮，选择文件`shakespeare-action-python-IPinfo.zip`进行上传。
 
 <img width="940" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/36443848-efc9-491c-8f05-08bfb1272ef4">
 
-## 配置应用APP
+## 6.2 配置应用APP
 
 在应用列表中找到IPinfo，点击该应用，为其创建一个资源（对应的API Token）。
 
@@ -141,13 +141,13 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="1136" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/d243e99d-c04b-4a59-87b3-d10dbb8c8a79">
 
-# 作战室和剧本中使用应用APP
+# 7. 作战室和剧本中使用应用APP
 
 大功告成，现在你可以在作战室或者剧本中使用自己开发的应用了！
 
 > 因为你，刚刚上传了新的应用APP，浏览器缓存可能没有更新，建议此时刷新一下作战室和剧本编排界面，再开始下面的工作。
 
-## 作战室中使用应用APP
+## 7.1 作战室中使用应用APP
 
 在作战室输入框左下角，点击【闪电符号⚡️】，执行应用动作。搜索IPinfo即可找到。
 
@@ -165,7 +165,7 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="703" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b57e129d-eef0-4643-b0d1-b632011dd6de">
 
-## 剧本编排中使用应用APP
+## 7.2 剧本编排中使用应用APP
 
 在剧本编排过程中，也可以选择IPinfo应用参与事件响应过程的编排调度。
 
@@ -175,15 +175,15 @@ def get_ip_geolocation(params, assets, context_info):
 
 ***
 
-# 应用APP开发进阶版
+# 8. 应用APP开发进阶版
 
-## 编写应用APP说明文档
+## 8.1 编写应用APP说明文档
 
 好的应用APP必须配备好的说明文档，让他人在使用时了解该应用的开发背景、注意事项、使用方法等。在应用APP顶级目录里，有`readme.md`和`readme.html`。默认为`readme.md`，您也可以通过`config.json`文件修订。
 
 <img width="924" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1c5dfb57-2ff2-4759-a692-85e09f3513a7">
 
-## 渲染应用输出结果
+## 8.2 渲染应用输出结果
 
 每一个应用APP的动作默认输出结果都是JSON格式的原始数据，如果你想对应用APP动作的输出进行格式化，按照一定的方式进行展示，可以使用模板语言进行渲染。
 在应用开发过程中，可以通过APP动作配置界面为动作绑定一个具体的数据结果渲染模板。
@@ -270,7 +270,7 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="1425" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/670801c3-9d8b-45c2-a5ac-2ecee4d9ec30">
 
-## 编写单元测试（增强）
+## 8.3 编写单元测试（增强）
 
 在应用APP顶级目录下创建单元测试代码，方便未来测试团队使用自动化测试工具进行回测。
 
