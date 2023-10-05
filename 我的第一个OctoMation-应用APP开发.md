@@ -205,8 +205,10 @@ def get_ip_geolocation(params, assets, context_info):
     "postal": "America/Los_Angeles"
   }
 }
-``
-get_ip_geolocation对应的渲染模板文件`ip_geolocation.art`内容为：
+```
+
+应用动作**get_ip_geolocation**对应的渲染模板文件`ip_geolocation.art`内容为：
+
 ```html
 <div class="ant-table ant-table-default ant-table-bordered">
     <div class="ant-table-content">
