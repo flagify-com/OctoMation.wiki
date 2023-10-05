@@ -22,6 +22,8 @@
 ## 动作编排
 
 在剧本草稿一节，我们重点用到了三个应用动作卡片，分别对应：QQ纯真IP数据库、MaxmindIP数据库和IM工具钉钉。接下来，我们将在剧本编排中逐个使用，将节点从草稿变成真实的应用。
+
+### 设置节点：QQ纯真数据库查IP
 继续编辑剧本，点击第一个卡片【QQ纯真数据库查IP】，在弹出的应用列表抽屉的【所用应用】中搜索“QQ”：
 
 <img width="1159" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/6f6d000f-b45f-4941-a45d-8644703af030">
@@ -34,7 +36,30 @@
 
 <img width="495" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9e7e8a5b-ea74-40d3-82d4-7d0dda75a6c7">
 
-选择后，保存卡片信息。
+选择后，保存卡片信息，进入下一个节点的编排
+
+<img width="1102" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/824cacd0-bd7a-47bb-9ca4-d8d20add318f">
+
+### 设置Maxmind查询IP
+
+操作过程如上，搜索应用【GeoLite2】或【Maxmind】，点选相关动作即可，具体步骤同上，省略。
+
+> 🔔注意动作配置界面，没个动作既有输入参数，也有输出参数。
+
+<img width="845" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/34ee0c5d-9b81-4107-9584-5f84b84392ea">
+
+
+### 设置钉钉群消息发送
+
+过程如上，在钉钉应用发送消息界面，可以设置消息发送的内容。
+
+> 🔔高级技巧：除了系统帮你选定的变量，你还可以在输入框中填写其它文本与魔术变量占位符一起组合使用。
+
+此处，向钉钉发送消息的内容为：“`发现境外攻击者IP地址：${CEF.src}`”，其中`${CEF.src}`在正式发送之前会被替换成源地址对应的真实IP地址。
+
+<img width="1242" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0c68d1bf-3a70-4e15-b700-1e3a155cf600">
+
+🚨注意，在这个动作卡片要求必须选择执行资源，也就是调用钉钉发送消息，具体发送到那个群？如果你是首次使用钉钉群消息发送功能，可以通过【新增资源】按钮配置一个钉钉群消息发送参数，主要是Webhook的URL、Token和Secret。
 
 
 ## 使用规则
