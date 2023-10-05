@@ -177,9 +177,10 @@ def get_ip_geolocation(params, assets, context_info):
 # 应用APP开发进阶版
 
 ## 编写应用APP说明文档
-好的应用APP必须配备好的说明文档，让他人在使用时了解该应用的开发背景、注意事项、使用方法等。在应用APP顶级目录里，有`readme.md`和`readme.html`，推荐编写`readme.md`。
+好的应用APP必须配备好的说明文档，让他人在使用时了解该应用的开发背景、注意事项、使用方法等。在应用APP顶级目录里，有`readme.md`和`readme.html`。默认为`readme.md`，您也可以通过`config.json`文件修订。
 
-## 在线测试应用开发结果
+<img width="924" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1c5dfb57-2ff2-4759-a692-85e09f3513a7">
+
 ## 渲染应用输出结果
 
 每一个应用APP的动作默认输出结果都是JSON格式的原始数据，如果你想对应用APP动作的输出进行格式化，按照一定的方式进行展示，可以使用模板语言进行渲染。
