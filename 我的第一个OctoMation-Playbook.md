@@ -30,9 +30,9 @@
 
 <img width="837" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/47257d36-630a-485c-8bee-2cc75eb7c1ac">
 
-按照剧本逻辑，此处选择【通用字段】中的`源地址src`作如入参。
+按照剧本逻辑，此处选择【通用字段】中的`sourceAddress`作如入参。
 
-<img width="480" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/906ae4a4-20d5-4c85-ba95-c66e1658adcf">
+<img width="495" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9e7e8a5b-ea74-40d3-82d4-7d0dda75a6c7">
 
 选择后，保存卡片信息。
 
