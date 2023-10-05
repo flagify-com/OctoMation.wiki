@@ -93,10 +93,44 @@
 
 <img width="1424" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/42348d89-1738-495b-a80d-962a1172fc18">
 
+对比一下之前的剧本草稿图，你会发现，节点卡片中的所有⚠️警告信息已经消失了。你一定迫不及待地想要执行这个剧本了吧？
 
 ## 作战室执行剧本
 
+让我们回到OctoMation作战室，新建一个安全事件处置的作战室，名称为：“IP地理信息查询测试，计划在这里执行一个剧本。”；
 
+<img width="969" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/3b7e0853-1753-473a-a7e9-a76de1162d90">
+
+在新建作战室的输入框左下角选择小册子按钮执行剧本；
+
+<img width="610" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1d183014-eb7a-4dd5-947d-97d61f1f1738">
+
+在弹出的剧本列表抽屉搜索选择【IP地址位置增强查询】，预览剧本流程图并选择执行，参数填写为示例IP地址：“8.8.8.8”；
+
+<img width="999" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/08b2d7f8-7e2c-4fe0-bd1f-9f17dceda30a">
+
+之后，在作战室可以查看到剧本的执行情况。
+
+<img width="913" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/2fcbccec-5d0a-4f7e-ba2e-e3128858ef54">
+
+点击剧本执行状态图可以查看可视化的剧本执行过程。
+
+<img width="1174" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f74e33d9-969b-40fd-a85e-a9e912b0731e">
+
+
+根据该剧本逻辑：8.8.8.8属于海外IP地址，告警消息已经同步发送到了钉钉群。
+
+<img width="796" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0117f1ac-5ed4-4b4d-8ed0-0e4b24bf7a3a">
+
+
+🎉🎉🎉恭喜你！终于完成了自己的第一个剧本，并顺利执行。接下来请继续探索OctoMation剧本编排的高级使用技巧吧：）
+
+# 小结一下
+
+本文档帮助您完成了OctoMation上第一个剧本的编排和执行，希望对你的学习有帮助。
+
+通过上述剧本的编排和使用，我们已经该收到了剧本编排带来的好处：重复执行，标准化操作，节约时间，提升效率，降低对人员（技能、熟练度、记忆力，精力）的过度依赖，可以帮助事件运营团队将响应能力和运营水平始终维持在较高的水准上！
 
 # 教学视频
 
+我们正在准备，稍后奉上。
