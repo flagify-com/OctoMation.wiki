@@ -70,18 +70,26 @@
 
 <img width="1183" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/f9b6434f-abe3-4031-b911-08c01cd0aa7b">
 
-点击条件判断中第一条的【请选择参数】，选择【QQ纯真数据库查IP】这个应用动作的出参里的【国家】。
+点击条件判断中第一条的【请选择参数】，从【QQ纯真数据库查IP】这个动作节点的所有出参中选择【国家/地区】；
 
 <img width="1044" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b5cdc883-69f0-4a3f-97d0-f549414e0aae">
 
+判断条件选择`不等于`字符串“中国”，然后增加一个【并且】的条件【Maxmind查询IP】节点卡片的出参【国家】`不等于`字符串“中国”，保存该规则；
+
 <img width="1037" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/0c4af670-c4a4-4d0b-8b22-78e5e9b87d0b">
+
+点击【下一步】，保存规则节点信息。
 
 <img width="1005" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/1d0142f2-7992-452a-8951-26a71cf5500b">
 
 
 # 剧本发布与测试
 
+至此，我们完成了一个剧本草稿的实质配置。
+
 ## 发布剧本
+
+点击剧本画布右上角【发布】按钮，即可正式发布该剧本。
 
 <img width="1424" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/42348d89-1738-495b-a80d-962a1172fc18">
 
