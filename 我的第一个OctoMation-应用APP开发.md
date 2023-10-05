@@ -119,6 +119,7 @@ def get_ip_geolocation(params, assets, context_info):
 # 测试APP
 
 完成代码编写后，点击右侧【测试】按钮，可以快速测试应用是否可以在系统中运行。
+<img width="805" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/449db70a-63d2-4478-96c5-ac2a52824537">
 
 测试通过后，点击按钮【下载应用】，即可获得应用APP的zip包：`shakespeare-action-python-IPinfo.zip`。
 
@@ -163,7 +164,6 @@ def get_ip_geolocation(params, assets, context_info):
 
 <img width="703" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/b57e129d-eef0-4643-b0d1-b632011dd6de">
 
-
 ## 剧本编排中使用应用APP
 
 在剧本编排过程中，也可以选择IPinfo应用参与事件响应。
@@ -174,9 +174,94 @@ def get_ip_geolocation(params, assets, context_info):
 
 ***
 
-# 高级技巧
+# 应用APP开发进阶版
 
-## 编写应用APP文档
+## 编写应用APP说明文档
+好的应用APP必须配备好的说明文档，让他人在使用时了解该应用的开发背景、注意事项、使用方法等。在应用APP顶级目录里，有`readme.md`和`readme.html`，推荐编写`readme.md`。
+
 ## 在线测试应用开发结果
 ## 渲染应用输出结果
+
+每一个应用APP的动作默认输出结果都是JSON格式的原始数据，如果你想对应用APP动作的输出进行格式化，按照一定的方式进行展示，可以使用模板语言进行渲染。
+在应用开发过程中，可以通过APP动作配置界面为动作绑定一个具体的数据结果渲染模板。
+
+<img width="1195" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/df4444f4-9b95-4398-8ea3-2989b57195ad">
+
+
+例如`get_ip_geolocation`输出内容为如下JOSN：
+```json
+{
+  "code": 200,
+  "msg": "",
+  "data": {
+    "ip": "8.8.8.8",
+    "city": "Mountain View",
+    "region": "California",
+    "country": "US",
+    "loc": "37.4056,-122.0775",
+    "org": "AS15169 Google LLC",
+    "timezone": "",
+    "postal": "America/Los_Angeles"
+  }
+}
+``
+get_ip_geolocation对应的渲染模板文件`ip_geolocation.art`内容为：
+```html
+<div class="ant-table ant-table-default ant-table-bordered">
+    <div class="ant-table-content">
+        <div class="ant-table-body">
+            <table>
+                <thead class="ant-table-thead">
+                    <tr>
+                        <th>
+                            <span class="ant-table-header-column">
+                                <div>
+                                    <span class="ant-table-column-title">描述</span>
+                                    <span class="ant-table-column-sorter"></span>
+                                </div>
+                            </span>
+                        </th>
+                        <th>
+                            <span class="ant-table-header-column">
+                                <div>
+                                    <span class="ant-table-column-title">值</span>
+                                    <span class="ant-table-column-sorter"></span>
+                                </div>
+                            </span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="ant-table-tbody">
+                    {{each action_results action_result}}
+                    <tr class="ant-table-row">
+                        <td>IP</td>
+                        <td>{{ action_result.data.ip }}</td>
+                    </tr>
+                    <tr class="ant-table-row">
+                        <td>位置</td>
+                        <td>{{action_result.data.country }}/{{action_result.data.region }}/{{action_result.data.city }}</td>
+                    </tr>
+                    <tr class="ant-table-row">
+                        <td>经纬度</td>
+                        <td>{{action_result.data.loc}}</td>
+                    </tr>
+                  	<tr class="ant-table-row">
+                        <td>时区</td>
+                        <td>{{action_result.data.timezone}}</td>
+                    </tr>
+                  	<tr class="ant-table-row">
+                        <td>邮编</td>
+                        <td>{{action_result.data.postal}}</td>
+                    </tr>
+                    {{/each}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+```
+
+经过渲染之后，上述返回值的结果可以通过表格方式展示。
+<img width="1425" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/670801c3-9d8b-45c2-a5ac-2ecee4d9ec30">
+
 ## 编写单元测试（增强）
