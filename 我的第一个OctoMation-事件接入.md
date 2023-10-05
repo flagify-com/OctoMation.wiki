@@ -7,7 +7,7 @@
 首先，我们假设一条来自上游SIEM产品的安全告警事件，文本内容是：
 
 ```
-192.168.2.250 is under attack of brute force for user root from 173.249.50.120 port 38142 ssh2
+192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2
 ```
 
 现在该事件被SIEM产品通过Kafka发送到了OctoMation，OctoMation即将消费到事件消息进行处置。
@@ -30,8 +30,8 @@
 - 服务器：192.168.2.251:9092
 - 解析类型：Grok
     - 正则名：Regex_Brute_Force
-    - 正则：`%{IP:dst_ip} is under attack of brute force for user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
-    - 日志样例：`192.168.2.250 is under attack of brute force for user root from 173.249.50.120 port 38142 ssh2`
+    - 正则：`%{IP:dst_ip} is under attack of brute force to user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
+    - 日志样例：`192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2`
 
 
 点击【下一步】。如果正则和日志样本匹配正常，进入字段映射界面。此处，安全人员需要将原始事件里的关键信息，映射到通用日志格式CEF对应的字段，如：
@@ -78,7 +78,7 @@
 这里，通过Kafka Client做一个测试，以SIEM身份向消息队列里发送一条测试的事件。
 
 ```
-192.168.2.250 is under attack of brute force for user root from 173.249.50.120 port 38142 ssh2
+192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2
 ```
 
 
