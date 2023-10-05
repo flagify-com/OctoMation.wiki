@@ -266,3 +266,7 @@ get_ip_geolocation对应的渲染模板文件`ip_geolocation.art`内容为：
 <img width="1425" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/670801c3-9d8b-45c2-a5ac-2ecee4d9ec30">
 
 ## 编写单元测试（增强）
+
+在应用APP顶级目录下创建单元测试代码，方便未来测试团队使用自动化测试工具进行回测。
+
+<img width="957" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/00c68f96-5e2e-4abe-9ceb-8ade9269de0b">
