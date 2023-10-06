@@ -18,30 +18,34 @@
 - 消息队列名称：BRUTE_FORCE_TOPIC
 
 
-登录OctoMation后台，进入【事件管理】｜【事件接入】菜单，新建接入规则。
-
-
-
-填写相关字段，包括：
+登录OctoMation后台，进入【事件管理】｜【事件接入】菜单，新建接入规则。填写相关字段，包括：
 
 - 配置名：Pre_Brute_Force
 - 描述：暴力破解事件接入规则
-- 消息队列：BRUTE_FORCE_TOPIC
+- 消息队列：SIEM_ALERT
 - 服务器：192.168.2.251:9092
+
+<img width="1447" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/a4798f4f-eaac-441e-8921-f215ac357452">
+
+
 - 解析类型：Grok
     - 正则名：Regex_Brute_Force
-    - 正则：`%{IP:dst_ip} is under attack of brute force to user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
+    - 正则：`%{IP:dst_ip} is under attack of %{DATA:attack_type} to user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
     - 日志样例：`192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2`
+
+<img width="833" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/783b8ce9-d8e1-499b-8ebf-7b89c96e8aab">
 
 
 点击【下一步】。如果正则和日志样本匹配正常，进入字段映射界面。此处，安全人员需要将原始事件里的关键信息，映射到通用日志格式CEF对应的字段，如：
 
+<img width="847" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/30d38a02-30dc-45cb-81f8-f38549b505e5">
 
 - 消息：msg
 - 源地址：src
 - 源端口：spt
 - 目的地址：dst
 - 目的用户：duser
+- 类型：type
 
 完成映射后，点击【下一步】。
 
