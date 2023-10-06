@@ -18,7 +18,7 @@
       bash xxx.sh
 
 安装程序开始进行安装。
-# 首次登录
+# 首次登录OctoMation
 ## 修改默认密码
 安装完成后，使用web浏览器访问https://ip 进行登录，登录页面如下所示：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/9482e1a4-fad8-4e1f-b11d-a155c40ceab4)
