@@ -4,64 +4,71 @@
 
 
 # 1. 通过Kafka接收外部事件
-首先，我们假设一条来自上游SIEM产品的安全告警事件，文本内容是：
+首先，我们假设有一条来自上游SIEM产品的安全告警事件，文本内容是：
 
 ```
 192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2
 ```
 
-现在该事件被SIEM产品通过Kafka发送到了OctoMation，OctoMation即将消费到事件消息进行处置。
+现在该事件被SIEM产品通过Kafka发送到了OctoMation，OctoMation即将消费该事件消息并进行处置。
 
 假定，Kafka消息队列的连接信息如下：
 
 - Bootstrap地址：192.168.2.251:9092
-- 消息队列名称：BRUTE_FORCE_TOPIC
+- 消息队列名称：SIEM_ALERT_TOPIC
 
+## 事件源配置
 
-登录OctoMation后台，进入【事件管理】｜【事件接入】菜单，新建接入规则。填写相关字段，包括：
+登录OctoMation后台，进入【事件管理】｜【事件接入】菜单，新建接入规则。填写基础信息，包括：
 
-- 配置名：Pre_Brute_Force
-- 描述：暴力破解事件接入规则
-- 消息队列：SIEM_ALERT
+- 配置名：PRE_SIEM_ALERT
+- 描述：SIEM告警事件接入
+- 消息队列：SIEM_ALERT_TOPIC
 - 服务器：192.168.2.251:9092
 
-<img width="1447" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/a4798f4f-eaac-441e-8921-f215ac357452">
+<img width="1189" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/5afee90c-46b2-44ee-841a-1012bae30fbf">
 
 
-- 解析类型：Grok
-    - 正则名：Regex_Brute_Force
-    - 正则：`%{IP:dst_ip} is under attack of %{DATA:attack_type} to user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
-    - 日志样例：`192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2`
+接下来，需要用户给出一个日志样例。OctoMation支持多种事件日志解析方式，包括：`Grok`，`CEF`，`JSON`，`分隔符`，`键值对（Key/Value）`。此处，我们选择Grok正则表达式方式识别。在输入框填写一段日志样本：`192.168.2.250 is under attack of brute force to user root from 173.249.50.120 port 38142 ssh2`。
 
-<img width="833" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/783b8ce9-d8e1-499b-8ebf-7b89c96e8aab">
+<img width="829" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/82336ca1-7948-4de9-8738-75b50fa9798e">
 
+## 事件字段提取与映射
 
-点击【下一步】。如果正则和日志样本匹配正常，进入字段映射界面。此处，安全人员需要将原始事件里的关键信息，映射到通用日志格式CEF对应的字段，如：
+点击【下一步】进入Grok正则匹配和字段映射，为了快速看到效果，此处选择【手动编辑】。根据本条告警事件类型所需要关注的关键信息，使用下述Grok正则表达式：
+
+`%{IP:dst_ip} is under attack of %{DATA:attack_type} to user %{USERNAME:dst_user} from %{IP:src_ip} port %{NUMBER:src_port} ssh2`
+
+<img width="831" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/dc7c81d8-c8a6-471c-b635-7efe3ae4c208">
+
+> 如果您对Grok不熟悉，可以点击帮助按钮，获取更多信息。
+
+编写完成后，点击【解析】按钮，对通过Grok正则匹配识别的字段进行映射：绑定到CEF通用字段，或者用自定义的字段。建议尽可能使用业界最佳实践，减少自定义字段的使用。
 
 <img width="847" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/30d38a02-30dc-45cb-81f8-f38549b505e5">
 
-- 消息：msg
+- 原始事件：rawEvent
 - 源地址：src
 - 源端口：spt
 - 目的地址：dst
 - 目的用户：duser
 - 类型：type
 
+<img width="826" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/a6f1cf13-30a1-496f-bc46-877cd4b14888">
+
 完成映射后，点击【下一步】。
 
+## 关联事件类型
 
+进入规则设置页面，此处针对已经格式化后的事件信息字段进行一定的判断，以确定事件对应的事件类型。点击【新建关联规则】，
 
-进入规则设置页面，此处针对已经格式化后的安全事件信息字段进行一定的判断，以设置该事件对应的事件类型。
+<img width="850" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/dd819272-24f8-4b7c-bc6b-5fdd26c364a1">
 
+使用【简单模式】创建规则：“事件类型 等于 brute force && 源地址 不为空”，如果满足条件，将该事件类型设置为`SIEM告警的暴力破解攻击事件`。
 
+<img width="1027" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/41e2c3c2-c0e6-453d-89ec-8361d6744192">
 
-点击【新增】创建规则，通过勾选方式，设置规则内容，此处规则逻辑如下：
-
-如果格式化后的事件信息字段msg中包含“brute force”这个字符串，那么设置【执行结果】的【风险等级】为“1”（**该字段必须设置，且必须大于0**），设置【执行结果】的【事件类型名称】为“暴力破解”。
-
-
-
-点击【校验】通过后，保存该规则，完成规则创建。
+当然，您还可以根据需要，增加更多的匹配规则，关联不同的事件类型。点击【保存】按钮，完成事件接入配置。
 
 # 2. 收到事件后触发剧本
 
