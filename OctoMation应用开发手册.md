@@ -351,9 +351,9 @@ def out_list(params, assets, context_info):
 https://xxx.xxx.xx.xx/dev 进入到 `应用生成器` 页面
 ![image](https://github.com/flagify-com/OctoMation/assets/108713091/c2f50f49-efa9-4960-9d6a-269772545aac)
 
+`应用生成器`使用视频
+(视频)
+
 ### 别忘了单元测试
 
 合格的应用APP还包括单元测试代码🧪🧪🧪
-
-使用视频
-(视频)
