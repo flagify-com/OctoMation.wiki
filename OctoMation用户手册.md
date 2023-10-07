@@ -117,13 +117,13 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/02c4931e-afcc-4341-ac81-d81c06113f00)
 
-1. 选择需要添加的应用和动作
+2. 选择需要添加的应用和动作
 
 通过关键字搜索应用或者滑动条选择应用，如下图，选择钉钉应用\>\>选择动作：发送消息。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/66407e08-4f12-41be-932f-861948b16d77)
 
-1. 配置节点标题、参数、执行资源
+3. 配置节点标题、参数、执行资源
 
 节点标题：\*必填项，可用于快速识别该节点能力和作用。
 
@@ -147,7 +147,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/25860c85-58e1-4aa4-a7f4-a0373c2777a7)
 
-1. 配置规则
+2. 配置规则
 
 **规则节点支持两种配置模式：**
 
@@ -164,30 +164,30 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 注：执行结果的数值是必选字段，如果该规则没有命中，默认的执行结果的数值为0。
 
-1. 专家模式示例：
+5. 专家模式示例：
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/02de3c51-7d5b-4688-90a1-a5a2fd788adf)
 
-1. 简单模式示例：
+6. 简单模式示例：
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/4c97d93c-2d18-47cf-95f7-27dcfadc9805)
 
-1. 专家模式配置条件输出
+7. 专家模式配置条件输出:
 
-1. 条件：规则节点中规则的执行结果，以实现根据规则的执行结果确定执行流程
-2. 条件标题：\*必填项，条件执行结果描述。
-3. 条件参数：需和规则配置的保持一致
-4. 值类型：需和规则配置的保持一致
-5. 值：需和规则配置的保持一致
+1）条件：规则节点中规则的执行结果，以实现根据规则的执行结果确定执行流程
+2）条件标题：\*必填项，条件执行结果描述。
+3）条件参数：需和规则配置的保持一致
+4）值类型：需和规则配置的保持一致
+5）值：需和规则配置的保持一致
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/1eb59a9b-39c3-430d-9bf6-a97a8cb13a14)
 
-1. 简单模式配置条件输出
+8. 简单模式配置条件输出
 
 该模式下默认是自动赋值：
 
-1. 数值=1：表示命中规则输出。
-2. 数值=0：表示没有命中规则输出。
+1）数值=1：表示命中规则输出。
+2）数值=0：表示没有命中规则输出。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/3fdfe424-1bc8-47a2-9d0d-a088eaf3afea)
 
@@ -203,7 +203,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/80162e89-7a2c-4c6d-b6b9-fd0af8bce7e7)
 
-1. 配置剧本
+2. 配置剧本
 
 剧本入参：标签页可以配置嵌套剧本的入参，参数配置方法与动作节点参数的配置方法一致。
 
@@ -217,7 +217,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/bbcd33b0-aacf-4a26-a078-7a23393c3d14)
 
-1. 配置聚合参数
+2. 配置聚合参数
 
 条件标题：\*必填项，聚合信息描述。
 
@@ -233,12 +233,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/85eab152-6af8-45db-b5fb-c94a615fe5fc)
 
-1. 配置审批
+2. 配置审批
 
-1. 节点标题：\*必填项，审批信息描述。
-2. 审批人员：审批人员按需求可多选。
-3. 过期时间：从审批节点开始执行计时，超过过期时间，审批失效，审批节点后面的节点将不再执行。
-4. 是否通知：可通过发送消息的动作应用对审批人进行通知，如：微信，钉钉，邮件，飞书等。
+1). 节点标题：\*必填项，审批信息描述。
+2). 审批人员：审批人员按需求可多选。
+3). 过期时间：从审批节点开始执行计时，超过过期时间，审批失效，审批节点后面的节点将不再执行。
+4). 是否通知：可通过发送消息的动作应用对审批人进行通知，如：微信，钉钉，邮件，飞书等。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/97c48c39-e0e2-4896-8118-f0cb8ee9b39e)
 
@@ -262,7 +262,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/329f796e-5fdb-4397-8238-663e8629afba)
 
-1. 配置虚拟节点参数
+2. 配置虚拟节点参数
 
 节点标题：\*必填项，审批信息描述。
 
@@ -284,11 +284,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 一般用于执行耗时的动作，轮询节点可自动轮询探测节点执行状态，获取执行结果。（例如在漏洞扫描剧本中，使用轮询节点获取漏洞扫描任务的扫描结果）。
 
-**1**  **新建轮询节点**
+1.新建轮询节点
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/7cafdb64-249e-40c1-ad2c-733b63fbcb87)
 
-**2**  **选取执行动作**
+2.选取执行动作
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/550e0e37-fdd6-4d19-bf38-0f085dd5ef0a)
 
@@ -306,31 +306,31 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 规定时间收集某些信息，通过配置执行人员可对其发起系统通知，收集需要的信息（例如收集日报、周报等信息）。
 
-**1**  **新建收集节点**
+1.新建收集节点
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/db052ca4-7be0-427d-814d-9adfdfcebb82)
 
-**2**  **填写配置参数**
+2.填写配置参数
 
 节点标题、提示语、过期时间为必填选项，是否通知勾选栏可通过配置通知动作（例：飞书、钉钉）进行通知发送。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/e531c5cc-a13a-4039-a535-c33fb65d275c)
 
 ## 新建剧本
-以下使用一个常见的安全剧本为例，介绍安全剧本的编排过程。
+以一个常见的安全剧本为例，介绍安全剧本的编排过程。
 
 1. 剧本目标
 
 对来自海外的恶意攻击IP地址进行自动封堵。
 
-1. 涉及到的系统和动作
+2. 涉及到的系统和动作
 
-1. ip2\_region（获取IP归属地信息）
-2. IP地址归属地判断
-3. fortigate（将IP加入封禁名单）
-4. 钉钉（钉钉消息通知）
+1) ip2\_region（获取IP归属地信息）
+2) IP地址归属地判断
+3) fortigate（将IP加入封禁名单）
+4) 钉钉（钉钉消息通知）
 
-1. 具体操作过程如下：
+3. 具体操作过程如下：
 
 新建一个安全剧本剧本基本配置信息：
 
@@ -339,7 +339,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 | 剧本名 | 海外恶意IP地址自动封禁 |
 | 类型 | 普通 |
 
-1. 添加第一个节点：获取IP归属地信息
+4. 添加第一个节点：获取IP归属地信息
 
 - 添加动作节点
 - 点击（单击）动作节点
@@ -353,7 +353,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/961161ce-5696-45b5-80b3-727880fd69ce)
 
-1. 添加第二个节点：IP归属地判断
+5. 添加第二个节点：IP归属地判断
 
 节点描述：IP归属地判断
 
@@ -363,7 +363,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/b1a4a713-8706-47ed-86bc-d027c4685a74)
 
-1. 添加第三个节点：管理员审批
+6. 添加第三个节点：管理员审批
 
 - 节点描述：管理员审批
 - 审批人员：测试账号
@@ -372,7 +372,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/9fdb9c38-b5d4-4aa8-b8bf-3c35c1f986e1)
 
-1. 添加第四个节点：防火墙封禁
+7. 添加第四个节点：防火墙封禁
 
 - 选择应用：防火墙-Fortigate
 - 选择动作：block\_ip
@@ -384,7 +384,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/cba7e650-6a7e-4eee-b3ba-3e5be476834e)
 
-1. 添加第五个节点：钉钉消息通知
+8. 添加第五个节点：钉钉消息通知
 
 - 选择应用：dingtalk
 - 选择动作：sendMessage
@@ -397,21 +397,42 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/23fe3433-bb8f-4c3d-901d-c9ac70bd6337)
 
-1. 剧本发布
+9. 剧本发布
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/4f9a8bdb-316b-41b0-aa22-a42f25f98757)
 
-### 剧本编排配置框
-
-通过剧本编排配置框，设置剧本名称、剧本描述信息、剧本类型、剧本标签等。
-
-![](RackMultipart20231006-1-keuumq_html_cf78da40a580bfe7.png)
 
 ### 节点复制
 
 路径：【安全剧本】| 编辑，节点复制的时候，以前的配置信息也会复制过来。
 
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/03648f0c-dd55-45ec-8e8a-7e3704e5280e)
+
+## 剧本测试
+
+1. 剧本测试环境
+
+1) 打开作战室，选择执行剧本：恶意IP地址封禁
+2) 参数集名：剧本测试（随意输入）
+3) src：2.2.2.2 （测试IP地址）
+
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/2f491ff6-c139-4e02-9941-bba5af88d51e)
+
+2. 执行过程：等待审批
+
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/30add194-65e8-4206-a696-3c48a89651ae)
+
+3. 执行过程：审批
+
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/6411d67d-6f22-4267-916b-2cec43abcb68)
+
+4. 剧本执行结果：成功
+
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/b9b37c18-5cf5-4b8a-80d4-133be96b6ed3)
+
+5. 剧本执行状态
+
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/29b4c094-5fd8-41d5-946a-91f8a21fd174)
 
 # 剧本执行与监控
 ## 手工执行
