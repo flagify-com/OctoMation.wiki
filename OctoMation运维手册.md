@@ -1,11 +1,17 @@
 本文档介绍OctoMation日常使用过程中运维相关知识。
-#容器查看
+# 容器管理
 查看镜像列表
+
     docker images
+
 查看容器列表
+
     docker ps
+
 进入容器
-    docker exec -it _容器ID_ /bin/bash
+    
+    docker exec -it 容器ID /bin/bash
+
 # 服务启停
 ## 启停所有服务
     docker-compose -f /opt/shakespeare/docker-compose.yml down
@@ -28,7 +34,8 @@
 
 # 系统运行日志如何查看
 查看容器日志
-docker logs -f --tail="100" _容器ID_
+
+    docker logs -f --tail="100" 容器ID
 
 # 健康性检查
 
