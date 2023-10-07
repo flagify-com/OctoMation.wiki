@@ -93,7 +93,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 ## 节点类型介绍
 
 | **序号** | **动作** | **描述** |
-| --- | --- | --- |
+| --- | ----- | --- |
 | 1 | 动作节点 | 剧本编排的基本元素，即应用中已经定义的动作 |
 | 2 | 规则节点 | 根据编排的业务逻辑进行规则判断 |
 | 3 | 剧本节点 | 剧本编排中嵌套已经定义的剧本，即子剧本 |
@@ -115,7 +115,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个动作节点
 
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/567f7cc1-1584-4153-981b-033635f53562)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/02c4931e-afcc-4341-ac81-d81c06113f00)
 
 1. 选择需要添加的应用和动作
 
@@ -145,7 +145,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个规则节点
 
-![](RackMultipart20231006-1-keuumq_html_98fd5e6fb8f44ef7.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/25860c85-58e1-4aa4-a7f4-a0373c2777a7)
 
 1. 配置规则
 
@@ -166,11 +166,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 专家模式示例：
 
-![](RackMultipart20231006-1-keuumq_html_9a69561b4003b896.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/02de3c51-7d5b-4688-90a1-a5a2fd788adf)
 
 1. 简单模式示例：
 
-![](RackMultipart20231006-1-keuumq_html_e8b4d52f46d285ee.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/4c97d93c-2d18-47cf-95f7-27dcfadc9805)
 
 1. 专家模式配置条件输出
 
@@ -180,7 +180,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 4. 值类型：需和规则配置的保持一致
 5. 值：需和规则配置的保持一致
 
-![](RackMultipart20231006-1-keuumq_html_27307f683add5f0.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/1eb59a9b-39c3-430d-9bf6-a97a8cb13a14)
 
 1. 简单模式配置条件输出
 
@@ -189,11 +189,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 1. 数值=1：表示命中规则输出。
 2. 数值=0：表示没有命中规则输出。
 
-![](RackMultipart20231006-1-keuumq_html_a02a8d9bf38ff46c.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/3fdfe424-1bc8-47a2-9d0d-a088eaf3afea)
 
 注：简单模式条件标题可双击标题修改配置。
 
-![](RackMultipart20231006-1-keuumq_html_2a8e379dfc81268c.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/abbee634-949c-44d0-984d-c1a2ec98db17)
 
 ### 剧本节点
 
@@ -201,13 +201,13 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个剧本节点
 
-![](RackMultipart20231006-1-keuumq_html_dfc7e3a3a9b46923.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/80162e89-7a2c-4c6d-b6b9-fd0af8bce7e7)
 
 1. 配置剧本
 
 剧本入参：标签页可以配置嵌套剧本的入参，参数配置方法与动作节点参数的配置方法一致。
 
-![](RackMultipart20231006-1-keuumq_html_52d6fef6635ef4c4.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/126bc6a8-8e30-4402-9631-f1e146864b7e)
 
 ### 聚合节点
 
@@ -215,7 +215,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个聚合节点
 
-![](RackMultipart20231006-1-keuumq_html_6f195d7c6edce284.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/bbcd33b0-aacf-4a26-a078-7a23393c3d14)
 
 1. 配置聚合参数
 
@@ -223,7 +223,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 选择聚合参数：前置节点的入参和出参都可以作为聚合参数
 
-![](RackMultipart20231006-1-keuumq_html_941c87c8cf6fe9a3.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/7d495da4-28ff-4a78-93e4-f88e1f6d8be0)
 
 ### 审批节点
 
@@ -231,7 +231,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个审批节点
 
-![](RackMultipart20231006-1-keuumq_html_fe88e0d68c919923.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/85eab152-6af8-45db-b5fb-c94a615fe5fc)
 
 1. 配置审批
 
@@ -240,7 +240,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 3. 过期时间：从审批节点开始执行计时，超过过期时间，审批失效，审批节点后面的节点将不再执行。
 4. 是否通知：可通过发送消息的动作应用对审批人进行通知，如：微信，钉钉，邮件，飞书等。
 
-![](RackMultipart20231006-1-keuumq_html_cb3e79ca1ed51a2d.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/97c48c39-e0e2-4896-8118-f0cb8ee9b39e)
 
 1. 外链审批
 
@@ -248,14 +248,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 配置方式：通知动作内容取值\>\>执行外部链接\>\>保存完成配置。
 
-![](RackMultipart20231006-1-keuumq_html_eb4acca4a75aa541.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/e66fa218-ef7e-489b-98bd-b28475633950)
 
 以钉钉通知为例，执行效果如下：
 
-![](RackMultipart20231006-1-keuumq_html_b375a7093bc2c33d.png)
-
-![](RackMultipart20231006-1-keuumq_html_c5756e868a2dea2f.png)
-
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/986e4a54-95e8-4c46-bdc8-73aa798f2ef8)
 
 ### 虚拟节点
 
@@ -263,7 +260,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 1. 新建一个虚拟节点
 
-![](RackMultipart20231006-1-keuumq_html_8559a74bc8a8cd1a.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/329f796e-5fdb-4397-8238-663e8629afba)
 
 1. 配置虚拟节点参数
 
@@ -281,7 +278,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 注：虚拟节点的外链配置和效果参考收集节点章节。
 
-![](RackMultipart20231006-1-keuumq_html_43af96c2d63feeb6.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/ba6a269d-a127-4f86-a7e4-9dfe432bc687)
 
 ### 轮询节点
 
@@ -289,11 +286,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 **1**  **新建轮询节点**
 
-![](RackMultipart20231006-1-keuumq_html_4342c686006a9c7.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/7cafdb64-249e-40c1-ad2c-733b63fbcb87)
 
 **2**  **选取执行动作**
 
-![](RackMultipart20231006-1-keuumq_html_a112284d8b1e41a8.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/550e0e37-fdd6-4d19-bf38-0f085dd5ef0a)
 
 **3**  **配置参数**
 
@@ -311,16 +308,13 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 **1**  **新建收集节点**
 
-![](RackMultipart20231006-1-keuumq_html_e9ce788e9b15d329.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/db052ca4-7be0-427d-814d-9adfdfcebb82)
 
 **2**  **填写配置参数**
 
 节点标题、提示语、过期时间为必填选项，是否通知勾选栏可通过配置通知动作（例：飞书、钉钉）进行通知发送。
 
-![](RackMultipart20231006-1-keuumq_html_5f310b05fae041c3.png)
-
-
-
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/e531c5cc-a13a-4039-a535-c33fb65d275c)
 
 ## 新建剧本
 以下使用一个常见的安全剧本为例，介绍安全剧本的编排过程。
@@ -344,10 +338,6 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 | --- | --- |
 | 剧本名 | 海外恶意IP地址自动封禁 |
 | 类型 | 普通 |
-| 场景 | 日常安全运营（可以自定义场景，参考：场景配置） |
-| 标签 | 封禁（可以自定义标签） |
-
-![](RackMultipart20231006-1-keuumq_html_90610ae10d8c9f2f.png)
 
 1. 添加第一个节点：获取IP归属地信息
 
@@ -361,17 +351,17 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 执行资源：默认
 - 保存
 
-![](RackMultipart20231006-1-keuumq_html_74b03aeefecd21b9.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/961161ce-5696-45b5-80b3-727880fd69ce)
 
 1. 添加第二个节点：IP归属地判断
 
 节点描述：IP归属地判断
 
-![fig:](RackMultipart20231006-1-keuumq_html_6cb4c443fc5e5180.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/4dc8b14f-19f4-4307-8b44-9cc14abd8050)
 
 新建规则："获取IP归属地的出参：国家/地址" 不等于 "中国"
 
-![](RackMultipart20231006-1-keuumq_html_48348bd8f6163139.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/b1a4a713-8706-47ed-86bc-d027c4685a74)
 
 1. 添加第三个节点：管理员审批
 
@@ -380,7 +370,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 过期时间：10分钟
 - 是否通知：选择钉钉消息通知
 
-![](RackMultipart20231006-1-keuumq_html_47d3a8d781cb0f5a.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/9fdb9c38-b5d4-4aa8-b8bf-3c35c1f986e1)
 
 1. 添加第四个节点：防火墙封禁
 
@@ -392,7 +382,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 执行资源：WZ\_FW
 - 保存
 
-![](RackMultipart20231006-1-keuumq_html_921cfe3fd70e8561.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/cba7e650-6a7e-4eee-b3ba-3e5be476834e)
 
 1. 添加第五个节点：钉钉消息通知
 
@@ -405,11 +395,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 执行资源：elton\_test
 - 保存
 
-![](RackMultipart20231006-1-keuumq_html_8fc26ec3d9c1f860.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/23fe3433-bb8f-4c3d-901d-c9ac70bd6337)
 
 1. 剧本发布
 
-![](RackMultipart20231006-1-keuumq_html_374cb9f96f288016.png)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/4f9a8bdb-316b-41b0-aa22-a42f25f98757)
 
 ### 剧本编排配置框
 
@@ -417,25 +407,11 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ![](RackMultipart20231006-1-keuumq_html_cf78da40a580bfe7.png)
 
-### 全局变量
-
-路径：【安全剧本】，设置全局变量，设置个性化剧本。例如添加时间、类型变量等。
-
-![](RackMultipart20231006-1-keuumq_html_450f4cd0305674bf.png)
-
 ### 节点复制
 
 路径：【安全剧本】| 编辑，节点复制的时候，以前的配置信息也会复制过来。
 
-![](RackMultipart20231006-1-keuumq_html_438962fabcda54f9.png)
-
-### 节点关注
-
-勾选五角星可对剧本中某个节点进行关注
-
-![](RackMultipart20231006-1-keuumq_html_7f172e027b0cefba.png)
-
-
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/03648f0c-dd55-45ec-8e8a-7e3704e5280e)
 
 # 剧本执行与监控
 ## 手工执行
