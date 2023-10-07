@@ -326,22 +326,30 @@ def out_list(params, assets, context_info):
 
 > 如果上传成功，则会显示 `上传成功` 的字样
 
-(图片)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/e86711e0-e632-4ec4-8dd4-df8d81b1a8ce)
 
-(应用图片)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/434fe666-ea6d-424c-b3f6-7552bd403939)
+
 
 #### 测试
 
 如果应用存在资源， 则需要点击应用 - 切换到资源 - 新建 ， 对资源进行配置， 配置完成后点击保存即可。
-(图片)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/e86e6b1b-9b5f-4f47-9549-8c08c1255db5)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/94ca9e5b-4e8c-4111-a2c7-5fab5c36cd35)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/dad9bd0e-14c9-4606-9727-775d54f6d3c5)
+
 进入到作战室 - 执行动作 - 选择上传的应用 - 选择要执行的动作 - 配置好参数（如果存在）- 点击立即执行。
-(图片)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/72d4323f-70b7-4024-8280-94a762640c13)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/5a001625-0a9f-479b-8027-529dc37f43ab)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/a3e155db-3a89-4f9e-ba9b-6e177786912c)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/8b563e0b-95fe-4a02-bcc4-3a20ea7d417d)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/618149a2-4293-435c-8e13-a6b9eff68f8a)
 
 ### 应用生成器
 
 为了方便开发人员快速开发应用，我们在 OctoMation 中内置了一个 `应用生成器`， 可以用来快速生成应用，
 https://xxx.xxx.xx.xx/dev 进入到 `应用生成器` 页面
-(图片)
+![image](https://github.com/flagify-com/OctoMation/assets/108713091/c2f50f49-efa9-4960-9d6a-269772545aac)
 
 ### 别忘了单元测试
 
