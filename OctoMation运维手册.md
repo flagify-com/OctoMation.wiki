@@ -17,9 +17,13 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
     docker images
 
-查看当前运行的容器：
+查看当前所有运行的容器：
 
     docker ps
+
+查看某个容器：
+
+    docker ps | grep 容器名
 
 进入容器
     
@@ -36,8 +40,8 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 # 系统运行日志如何查看
 查看服务(容器)运行日志
-
-    docker logs -f --tail="100" 容器名
+    docker logs -f  容器名
+    docker logs -f --tail="100" 容器名    /只显示最后100行
 
 # 健康性检查
 
