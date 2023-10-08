@@ -39,7 +39,12 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 
 # 系统运行日志查看
-查看服务(容器)运行日志
+
+## OctoMation服务的日志保存在以下路径，可进入查看
+
+    /opt/shakespeare/logs
+
+## 容器运行日志查看
 
     docker logs -f  容器名
     docker logs -f --tail="100" 容器名                   //只显示最后100行
