@@ -531,9 +531,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 # 通用集合（集合管理）
 菜单路径：【通用集合】|【+新建】
-通用集合常用于定义业务参数，包含集合名、中文名、描述选项。例如资产类型、闲置虚拟机白名单、特殊事件等等。
+通用集合常用于定义业务参数，包含集合名、中文名、描述选项。例如黑白名单、特殊账号等等。
+## 新建集合
 集合元素支持新建、删除，点击【元素管理】|【+新建】
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/96c21e20-58a8-4d20-8cd8-be2ffcab61b4)
+
+## 使用集合
 使用剧本编排的规则节点时，配置规则选择【专家模式】|【新增规则】，条件判断中可以使用集合，集合可以使用“包含”、“不包含”、“不存在于”、“存在于”等条件判断方式。
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/b079db5e-6432-4972-8ff3-1c1dc3e949f6)
 例如添加规则：
@@ -541,12 +544,25 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/d6d23061-cdd0-4471-b30a-e29c9f7b05b0)
 
 ## 函数
+函数管理功能包含新建、编辑、删除、查询；
+函数支持的语言：java、Python，系统支持编写和校验函数；
+函数用途：剧本编排的动作节点入参支持使用函数方式对数据进行处理，比如数据类型转换、数据格式化等
+
+### 新建函数
+菜单路径：【基础数据】|【函数】，新建/编辑函数：
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/2738812c-e11c-4140-b2cd-25aab1579338)
+
+### 函数使用
+剧本编排中的动作节点，入参可以选择“使用函数”，编写函数对非标准化的数据进行处理，如下图，通过函数对软件版本进行对比：
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/f84d4e92-4ebd-4922-ac6f-5a3d680c350a)
 
 # 高级技巧
 ## 变量字符串
+
 ## 嵌套剧本
+
 ## 使用循环
-## 使用函数
+
 
 # 系统设置
 ## 账号与角色
@@ -556,14 +572,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 ### 账号管理
 账号管理包括账号创建、编辑、删除、密码修改、账号有效期、绑定登录IP地址等
 菜单路径：【系统管理】|【账号管理】，新建/编辑账号:
-
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/a6fb3e39-536c-4e4c-b49b-fe5c7791e65c)
 
 ### 角色管理
 角色管理包括角色的创建、编辑、查看、删除等功能，菜单路径：【系统管理】|【角色管理】，新建/编辑角色:
-
 ![image](https://github.com/flagify-com/OctoMation/assets/147019236/c3fb1af3-5b90-4c77-af48-f2b1f90be877)
 
 ## 审计日志
 用户登录后的所有操作及结果均可以通过审计日志进行查询，审计日志支持针对用户、ip地址、操作类型、时间进行查询，菜单路径：【系统管理】|【审计日志】，如下图：
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/16d8679f-1ce1-4091-a87c-4a7ad57b59a1)
+![image](https://github.com/flagify-com/OctoMation/assets/147019236/3ba99157-9a2f-461d-94c2-1e574f1e999c)
