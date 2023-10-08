@@ -38,11 +38,35 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
     docker-compose -f /opt/shakespeare/docker-compose.yml  start 容器名
 
 
-# 系统运行日志查看
+# 日志管理
 
-## OctoMation服务日志保存在以下路径，可进入查看
+## OctoMation服务日志保存在以下路径
 
     /opt/shakespeare/logs
+
+## 日志保留时间和大小设置
+修改/opt/shakespeare/app.sh文件可进行日志保留参数配置
+1）修改基础服务日志保留天数
+
+    #add log save time
+    export BIN_LOG_SAVE_TIME="1"
+    #KAFKA_SAVE_TIME是用来存 elasticsearch的日志保留天数的值
+    export KAFKA_SAVE_TIME="3"
+    #KAFKA_SAVE_HOUR是用来存kafka zookeeper的日志保留小时数
+    export KAFKA_SAVE_HOUR="72"
+    # NGINX_SAVE_TIME用来存nginx和shakespeare的日志保留天数的值
+    export NGINX_SAVE_TIME="3"
+    #add log save time end
+
+2）修改服务日志保留天数和大小
+
+    ##log config begin###
+    export LOG_MAX_HISTORY=3
+    export LOG_MAX_FILE_SIZE=100MB
+    export TOTAL_SIZE_CAP="10GB"
+    ##log config end###
+
+修改完成后，需重启所有服务生效。
 
 ## 容器运行日志查看
 
@@ -50,6 +74,9 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
     docker logs -f --tail="100" 容器名                   //只显示最后100行
 
 # 健康性检查
+
+##查看各个服务运行情况
+进入Web管理页面，
 
 # 审计日志查看
 
