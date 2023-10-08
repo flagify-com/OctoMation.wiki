@@ -1,4 +1,4 @@
-- [雾帜智能](https://flagify.com)
+- [雾帜智能官网](https://flagify.com)
 - **QuickBook新手速成**
   - 🐙[[我的第一个OctoMation Playbook]]
   - 🐙[[我的第一个OctoMation 事件接入]]
