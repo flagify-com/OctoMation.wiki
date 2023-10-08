@@ -38,19 +38,18 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
     docker-compose -f /opt/shakespeare/docker-compose.yml  start 容器名
 
 
-# 系统运行日志如何查看
+# 系统运行日志查看
 查看服务(容器)运行日志
 
     docker logs -f  容器名
     docker logs -f --tail="100" 容器名                   //只显示最后100行
 
+# 健康性检查
+
+# 审计日志查看
 
 # OctoMation服务卸载
 
     sh /opt/shakespeare/uninstall.sh
-
-# 健康性检查
-
-# 审计日志查看
 
 # 典型故障与解决方案
