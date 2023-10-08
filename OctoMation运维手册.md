@@ -1,25 +1,5 @@
-本文档介绍OctoMation日常使用过程中运维相关知识。
-# 容器管理
-查看容器镜像：
-
-    docker images
-
-查看当前运行的容器：
-
-    docker ps
-
-进入容器
-    
-    docker exec -it 容器ID /bin/bash
-
-# 服务启停
-## 启停所有服务
-    docker-compose -f /opt/shakespeare/docker-compose.yml down
-    docker-compose -f /opt/shakespeare/docker-compose.yml up -d
-## 启停单个服务
-    docker-compose -f /opt/shakespeare/docker-compose.yml  stop 服务名
-    docker-compose -f /opt/shakespeare/docker-compose.yml  start 服务名
-服务名列表：
+OctoMation使用容器方式部署运行，每个服务组件对应一个容器。
+容器名（服务名）列表：
 * shakespeare-static
 * shakespeare-action
 * shakespeare-rule-mgmt
@@ -32,14 +12,38 @@
 * shakespeare-mariadb
 * shakespeare-java-exe-python
 
-# 系统运行日志如何查看
-查看容器日志
+# 容器管理
+查看容器镜像：
 
-    docker logs -f --tail="100" 容器ID
+    docker images
+
+查看当前运行的容器：
+
+    docker ps
+
+进入容器
+    
+    docker exec -it 容器名 /bin/bash
+
+# 服务启停
+## 启停所有服务
+    docker-compose -f /opt/shakespeare/docker-compose.yml down
+    docker-compose -f /opt/shakespeare/docker-compose.yml up -d
+## 启停单个服务
+    docker-compose -f /opt/shakespeare/docker-compose.yml  stop 容器名
+    docker-compose -f /opt/shakespeare/docker-compose.yml  start 容器名
+
+
+# 系统运行日志如何查看
+查看服务(容器)运行日志
+
+    docker logs -f --tail="100" 容器名
 
 # 健康性检查
 
+# OctoMation服务卸载
 
+    sh /opt/shakespeare/uninstall.sh
 
 # 审计日志查看
 
