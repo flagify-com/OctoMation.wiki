@@ -77,7 +77,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 # 健康性检查
 
-##查看各个服务运行情况
+## 查看组件运行情况
 
 进入Web管理页面，点击“系统配置——系统状态”，可查看当前各个组件的运行情况：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/c80564e0-eddc-44c8-9d2f-4ec730b6adf5)
