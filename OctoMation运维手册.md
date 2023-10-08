@@ -40,7 +40,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 # 系统运行日志查看
 
-## OctoMation服务的日志保存在以下路径，可进入查看
+## OctoMation服务日志保存在以下路径，可进入查看
 
     /opt/shakespeare/logs
 
