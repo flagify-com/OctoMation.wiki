@@ -19,7 +19,12 @@
 下载[OctoMation安装文件](http://xxx/xxx.sh)到需要安装的服务器，执行以下命令进行安装：
 
 ```bash
-wget https://github.com/flagify-com/OctoMation/install.sh &&
+# 默认安装
+wget https://github.com/flagify-com/OctoMation/install.sh && \
+sudo bash install.sh
+
+# 网络加速版
+wget https://ghproxy.com/https://github.com/flagify-com/OctoMation/install.sh && \
 sudo bash install.sh
 ```
 
