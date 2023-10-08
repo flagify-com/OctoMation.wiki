@@ -18,7 +18,10 @@
 ## 在线一键安装
 下载[OctoMation安装文件](http://xxx/xxx.sh)到需要安装的服务器，执行以下命令进行安装：
 
-      bash xxx.sh
+```bash
+wget https://github.com/flagify-com/OctoMation/install.sh &&
+sudo bash install.sh
+```
 
 安装程序开始进行安装。
 # 首次登录OctoMation
