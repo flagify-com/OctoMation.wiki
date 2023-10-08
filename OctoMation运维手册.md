@@ -45,7 +45,9 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
     /opt/shakespeare/logs
 
 ## 日志保留时间和大小设置
-修改/opt/shakespeare/app.sh文件可进行日志保留参数配置
+
+修改/opt/shakespeare/app.sh文件可进行日志保留参数配置。
+
 1）修改基础服务日志保留天数
 
     #add log save time
@@ -76,9 +78,16 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 # 健康性检查
 
 ##查看各个服务运行情况
-进入Web管理页面，
+
+进入Web管理页面，点击“系统配置——系统状态”，可查看当前各个组件的运行情况：
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/c80564e0-eddc-44c8-9d2f-4ec730b6adf5)
+
+
 
 # 审计日志查看
+进入Web管理页面，点击“系统配置——审计日志”，可查看当前系统审计日志，如用户登入登出、配置修改等。
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/28d2debb-1726-4c12-aa6a-a8a1cbe854b1)
+
 
 # OctoMation服务卸载
 
