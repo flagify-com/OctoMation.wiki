@@ -1,5 +1,5 @@
 - [雾帜智能官网](https://flagify.com)
-- **QuickBook新手速成**
+- **QuickBook快速上手🚀**
   - 🐙[[我的第一个OctoMation Playbook]]
   - 🐙[[我的第一个OctoMation 事件接入]]
   - 🐙[[我的第一个OctoMation 应用APP开发]]
