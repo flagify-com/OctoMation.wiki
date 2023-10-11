@@ -4,10 +4,10 @@
   - 🐙[[我的第一个OctoMation 应用APP开发]]
   
 - **完整手册**
-  - [专用术语](OctoMation专用术语.md)
-  - [安装部署](OctoMation安装部署手册.md)
-  - [用户手册](OctoMation用户手册.md)
-  - [应用开发](OctoMation应用开发手册.md)
-  - [运维手册](OctoMation运维手册.md)
+  - [专用术语](OctoMation专用术语)
+  - [安装部署](OctoMation安装部署手册)
+  - [用户手册](OctoMation用户手册)
+  - [应用开发](OctoMation应用开发手册)
+  - [运维手册](OctoMation运维手册)
 
 - [雾帜智能官网](https://flagify.com)
