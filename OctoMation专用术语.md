@@ -71,7 +71,7 @@ OctoMation是面向事件的编排自动化产品，当收到外部系统发来�
 
 # CEF
 
-CEF是Common Event Format的缩写，最早由SIEM厂商ArcSight设计，是一总通用的日志格式描述规范。完整的CEF规范，包含数百个基于设备、Agent、源、目标、目的、类别等分组的数百个事件描述字段，如：
+CEF是Common Event Format的缩写，最早由SIEM厂商ArcSight设计，是一种通用的日志格式描述规范。完整的CEF规范，包含数百个基于设备、Agent、源、目标、目的、类别等分组的数百个事件描述字段，如：
 - DeviceName
 - DeviceAddress
 - destinationIPAddress
