@@ -10,4 +10,5 @@
   - [应用开发](OctoMation应用开发手册)
   - [运维手册](OctoMation运维手册)
 
-- [雾帜智能官网](https://flagify.com)
+- 其它
+  - [社区应用APP项目](https://github.com/flagify-com/OctoMationApps)
