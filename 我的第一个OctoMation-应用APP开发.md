@@ -1,5 +1,7 @@
 完整地介绍一个应用开发的整个过程。**展开右侧导航栏，阅读体验更好->_->**
 
+> 如果你需要下载，使用或参与贡献社区应用APP，请访问🚀[OctoMationApps](https://github.com/flagify-com/OctoMationApps)🚀这个项目。
+
 # 1. 应用APP开发思路
 
 在你正式编写一款OctoMation应用APP之前，请思考以下几个问题：
