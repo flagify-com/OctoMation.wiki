@@ -33,7 +33,7 @@ sudo bash install.sh
 ## 修改默认密码
 安装完成后，使用web浏览器访问https://ip 进行登录，登录页面如下所示：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/9482e1a4-fad8-4e1f-b11d-a155c40ceab4)
-默认管理员账号密码：admin/WZk2@902
+默认管理员账号密码：admin/octomation
 为安全起见，系统会强制要求修改密码，按照提示修改后重新登录即可。
 ## 导入许可文件
 在许可页面，点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation.
