@@ -102,6 +102,14 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
     sudo /usr/bin/systemctl start firewalld
 
 
+## shakespeare-executor启动较慢，之后显示安装失败错误信息
+安装过程中shakespeare-executor服务启动时间较长，如下图所示
+<img width="726" alt="08a0c420c4dda6b3c6125683ad8f2a04" src="https://github.com/flagify-com/OctoMation/assets/146854783/dc17d0cd-5839-4d12-a728-cc34ec9d5011">
+之后显示安装失败
+<img width="729" alt="b012cb66077c10d48a5ec45f0659cfc4" src="https://github.com/flagify-com/OctoMation/assets/146854783/e20f0233-0975-41a4-b7e9-ea0b2d64e3a6">
+
+该问题与代码加密服务有关系，需重新执行安装程序。
+
 
     
 
