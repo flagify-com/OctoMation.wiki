@@ -40,5 +40,16 @@ sudo bash install.sh
 在许可页面，点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation.
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/8f7ee919-6e87-44b2-af34-a671103e0293)
 
+# 安装部署常见问题
+## /opt所属的磁盘空间不够
+OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安装脚本时可加-i参数指定其他安装目录。
+例如：
+
+    mkdir /home/octomation
+    octomation_community_docker_install_1.0.0.sh -i /home/octomation
+
+
+
+    
 
 
