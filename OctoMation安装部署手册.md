@@ -48,8 +48,25 @@ sudo bash install.sh
 OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安装脚本时可加-i参数指定其他安装目录。
 例如：
 
-    mkdir /home/octomation
-    octomation_community_docker_install_1.0.0.sh -i /home/octomation
+```bash
+mkdir /home/octomation
+octomation_community_docker_install_1.0.0.sh -i /home/octomation
+
+``````
+## 如何查看磁盘分区及空间使用情况
+
+执行命令`df -h`即可查看`/`和`/opt`的存储空间情况。
+
+```bash
+root@iZj6ce5tnbjr6kx5xz180xZ:~# df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           729M  988K  728M   1% /run
+/dev/vda3       197G  2.3G  187G   2% /
+tmpfs           3.6G     0  3.6G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda2       197M  6.1M  191M   4% /boot/efi
+tmpfs           729M  4.0K  729M   1% /run/user/1000
+```
 
 
 
