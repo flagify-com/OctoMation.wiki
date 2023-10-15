@@ -15,11 +15,46 @@
 
 ***务必使用干净、未安装其他软件的新系统环境安装OctoMation！！！***
 
-> 💡为保证安装过程顺利，强烈建议CN用户使用国内镜像源进行安装。
 
 ## 网络要求
+
 因安装过程需要从互联网yum源服务器获取容器镜像等文件，请确保安装的主机能够访问互联网。
+
+> 💡为保证安装过程顺利，强烈建议CN用户使用国内镜像源(yum、docker等)进行安装。
+
+## 环境检查
+
+### 查看磁盘分区及空间使用情况
+
+执行命令`df -h`即可查看`/`和`/opt`的存储空间情况，确保`/opt`空间足够！
+
+```bash
+root@iZj6ce5tnbjr6kx5xz180xZ:~# df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           729M  988K  728M   1% /run
+/dev/vda3       197G  2.3G  187G   2% /
+tmpfs           3.6G     0  3.6G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda2       197M  6.1M  191M   4% /boot/efi
+tmpfs           729M  4.0K  729M   1% /run/user/1000
+```
+
+### 检查防火墙firewalld的运行状态
+
+执行命令`firewall-cmd --state`确认`firewalld`正在运行
+
+```bash
+[root@iZj6ce5tnbjr6kx5xz180xZ ~]# firewall-cmd --state
+running
+```
+
+如果没有启用，请自行安装`firewalld`并启用。
+
+> 注意，启动防火墙前，别忘了开放SSH端口，防止自己掉线！
+
+
 # 安装步骤
+
 ## 离线安装
 下载[OctoMation安装文件](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到需要安装的服务器，执行以下命令进行安装：
 
@@ -57,23 +92,9 @@ OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安
 ```bash
 mkdir /home/octomation
 octomation_community_docker_install_1.0.0.sh -i /home/octomation
-
 ```
 
-## 如何查看磁盘分区及空间使用情况
 
-执行命令`df -h`即可查看`/`和`/opt`的存储空间情况。
-
-```bash
-root@iZj6ce5tnbjr6kx5xz180xZ:~# df -h
-Filesystem      Size  Used Avail Use% Mounted on
-tmpfs           729M  988K  728M   1% /run
-/dev/vda3       197G  2.3G  187G   2% /
-tmpfs           3.6G     0  3.6G   0% /dev/shm
-tmpfs           5.0M     0  5.0M   0% /run/lock
-/dev/vda2       197M  6.1M  191M   4% /boot/efi
-tmpfs           729M  4.0K  729M   1% /run/user/1000
-```
 
 
 
