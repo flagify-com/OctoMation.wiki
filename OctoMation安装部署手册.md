@@ -9,6 +9,7 @@
 * 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
 * Docker-compose版本：不低于1.29.2
+* 系统防火墙`firewalld`需要处于运行状态
 
 如系统未安装Docker或Docker-compose，安装脚本将自动在线安装。
 
@@ -24,12 +25,12 @@
 
 ```bash
 # 默认安装
-curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh && \
+curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
 # 网络加速版
-curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh && \
+curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 ```
