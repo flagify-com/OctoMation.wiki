@@ -4,12 +4,15 @@
 * 指令架构：X86_64
 * 内存：8GB+
 * 硬盘：300GB+  **（默认安装在Linux系统的/opt目录）**
+
 ## 软件要求
-* 操作系统：Redhat/Centos 7.x/8.X
+* 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
 * Docker-compose版本：不低于1.29.2
+
 如系统未安装Docker或Docker-compose，安装脚本将自动在线安装。
-建议使用干净、未安装其他软件的系统。
+
+***务必使用干净、未安装其他软件的新系统环境安装OctoMation！！！***
 
 > 💡为保证安装过程顺利，强烈建议CN用户使用国内镜像源进行安装。
 
@@ -21,18 +24,20 @@
 
 ```bash
 # 默认安装
-wget https://github.com/flagify-com/OctoMation/install.sh && \
-sudo bash install.sh
+curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh && \
+chmod +x octomation_install.sh && \
+./octomation_install.sh
 
 # 网络加速版
-wget https://ghproxy.com/https://github.com/flagify-com/OctoMation/install.sh && \
-sudo bash install.sh
+curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh && \
+chmod +x octomation_install.sh && \
+./octomation_install.sh
 ```
 
 安装程序开始进行安装。
 # 首次登录OctoMation
 ## 修改默认密码
-安装完成后，使用web浏览器访问https://ip 进行登录，登录页面如下所示：
+安装完成后，使用web浏览器访问https://<OCTOMATION_SERVER_IP> 进行登录，登录页面如下所示：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/9482e1a4-fad8-4e1f-b11d-a155c40ceab4)
 默认管理员账号密码：admin/octomation
 为安全起见，系统会强制要求修改密码，按照提示修改后重新登录即可。
@@ -52,7 +57,8 @@ OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安
 mkdir /home/octomation
 octomation_community_docker_install_1.0.0.sh -i /home/octomation
 
-``````
+```
+
 ## 如何查看磁盘分区及空间使用情况
 
 执行命令`df -h`即可查看`/`和`/opt`的存储空间情况。
