@@ -3,7 +3,7 @@
 * CPU：4核+
 * 指令架构：X86_64
 * 内存：8GB+
-* 硬盘：200GB+
+* 硬盘：300GB+
 ## 软件要求
 * 操作系统：Redhat/Centos 7.x/8.X
 * Docker版本：不低于20.10.12
@@ -16,7 +16,7 @@
 ## 网络要求
 因安装过程需要从互联网yum源服务器获取容器镜像等文件，请确保安装的主机能够访问互联网。
 # 安装步骤
-## 在线一键安装
+## 离线安装
 下载[OctoMation安装文件](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到需要安装的服务器，执行以下命令进行安装：
 
 ```bash
