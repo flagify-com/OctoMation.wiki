@@ -5,7 +5,7 @@
 * 内存：8GB+
 * 硬盘：300GB+  **（默认安装在Linux系统的/opt目录）**
 
-## 软件要求
+## 操作系统及软件要求
 * 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
 * Docker-compose版本：不低于1.29.2
@@ -75,8 +75,9 @@ chmod +x octomation_install.sh && \
 ## 修改默认密码
 安装完成后，使用web浏览器访问https://<OCTOMATION_SERVER_IP> 进行登录，登录页面如下所示：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/9482e1a4-fad8-4e1f-b11d-a155c40ceab4)
-默认管理员账号密码：admin/octomation
+默认管理员账号密码：`admin/octomation`
 为安全起见，系统会强制要求修改密码，按照提示修改后重新登录即可。
+
 ## 导入许可文件
 登录成功后显示如下许可页面
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/6857f948-287f-4d80-a3d2-f2ef6fd593c3)
@@ -93,11 +94,3 @@ OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安
 mkdir /home/octomation
 octomation_community_docker_install_1.0.0.sh -i /home/octomation
 ```
-
-
-
-
-
-    
-
-
