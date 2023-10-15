@@ -1,3 +1,21 @@
+- [安装要求](#安装要求)
+  - [硬件要求](#硬件要求)
+  - [操作系统及软件要求](#操作系统及软件要求)
+  - [网络要求](#网络要求)
+  - [环境检查](#环境检查)
+    - [查看磁盘分区及空间使用情况](#查看磁盘分区及空间使用情况)
+    - [检查防火墙firewalld的运行状态](#检查防火墙firewalld的运行状态)
+- [安装步骤](#安装步骤)
+  - [在线安装（方案一）](#在线安装方案一)
+  - [离线安装（方案二）](#离线安装方案二)
+- [首次登录OctoMation](#首次登录octomation)
+  - [修改默认密码](#修改默认密码)
+  - [导入许可文件](#导入许可文件)
+- [安装部署常见问题](#安装部署常见问题)
+  - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
+  - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
+  - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
+
 # 安装要求
 ## 硬件要求
 * CPU：4核+
@@ -55,8 +73,10 @@ running
 
 # 安装步骤
 
-## 离线安装
-下载[OctoMation安装文件](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到需要安装的服务器，执行以下命令进行安装：
+考虑到CN用户的网络质量，强烈建议使用方案二：离线安装。
+
+## 在线安装（方案一）
+下载[OctoMation安装文件octomation_community_docker_install_<version>.sh](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到目标服务器，以`root`身份执行安装：
 
 ```bash
 # 默认安装
@@ -68,6 +88,19 @@ chmod +x octomation_install.sh && \
 curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
+```
+
+## 离线安装（方案二）
+
+访问阿里云盘，下载安装文件，然后以`root`身份执行离线安装脚本`octomation_community_docker_install_offline_<version>.sh`。
+
+> https://www.aliyundrive.com/s/2bnXenxEhAA 提取码: 4o0s
+
+```bash
+# 以root身份执行离线安装脚本
+chmod +x octomation_community_docker_install_offline_1.0.0.sh
+./octomation_community_docker_install_offline_1.0.0.sh
+
 ```
 
 安装程序开始进行安装。
@@ -100,8 +133,9 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
 <img width="976" alt="lQLPJwxghwCUFgTM0M0HoLCKnlo60JVvPgUecQcdZIkA_1952_208" src="https://github.com/flagify-com/OctoMation/assets/146854783/1262384d-f7fb-486e-8361-75541e123348">
 执行如下命令开启防火墙后，重新执行安装脚本即可。
 
-    sudo /usr/bin/systemctl start firewalld
-
+```bash
+sudo /usr/bin/systemctl start firewalld
+```
 
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
