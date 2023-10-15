@@ -3,7 +3,7 @@
 * CPU：4核+
 * 指令架构：X86_64
 * 内存：8GB+
-* 硬盘：300GB+
+* 硬盘：300GB+  **（默认安装在Linux系统的/opt目录）**
 ## 软件要求
 * 操作系统：Redhat/Centos 7.x/8.X
 * Docker版本：不低于20.10.12
@@ -37,8 +37,11 @@ sudo bash install.sh
 默认管理员账号密码：admin/octomation
 为安全起见，系统会强制要求修改密码，按照提示修改后重新登录即可。
 ## 导入许可文件
-在许可页面，点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation.
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/8f7ee919-6e87-44b2-af34-a671103e0293)
+登录成功后显示如下许可页面
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/6857f948-287f-4d80-a3d2-f2ef6fd593c3)
+点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation。
+导入成功后页面将显示各个功能的许可信息：
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/01e8f74b-aa15-44f0-a9e0-59abe9d1f73c)
 
 # 安装部署常见问题
 ## /opt所属的磁盘空间不够
