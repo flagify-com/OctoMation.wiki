@@ -94,7 +94,12 @@ mkdir /home/octomation
 octomation_community_docker_install_1.0.0.sh -i /home/octomation
 ```
 
+## 安装时未开启防火墙服务，导致安装失败
+如安装时未开启防火墙服务，执行安装脚本将出现如下提示：
+<img width="976" alt="lQLPJwxghwCUFgTM0M0HoLCKnlo60JVvPgUecQcdZIkA_1952_208" src="https://github.com/flagify-com/OctoMation/assets/146854783/1262384d-f7fb-486e-8361-75541e123348">
+执行如下命令开启防火墙后，重新执行安装脚本即可。
 
+    sudo /usr/bin/systemctl start firewalld
 
 
 
