@@ -224,7 +224,6 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
 sudo /usr/bin/systemctl start firewalld
 ```
 
-该问题与代码加密服务有关系，请重新执行安装脚本。
 
 
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
