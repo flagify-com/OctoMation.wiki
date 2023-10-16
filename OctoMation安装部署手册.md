@@ -74,7 +74,7 @@ tmpfs           729M  4.0K  729M   1% /run/user/1000
 
 ### 检查Swap空间
 
-执行命令`freem -h`，查看Swap分区，并确保空间至少8GB。
+执行命令`free -h`，查看Swap分区，并确保空间至少8GB。
 
 ```bash
 [root@VM-16-7-centos ~]# free -h
