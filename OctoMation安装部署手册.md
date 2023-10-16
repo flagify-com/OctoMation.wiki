@@ -6,8 +6,14 @@
     - [查看磁盘分区及空间使用情况](#查看磁盘分区及空间使用情况)
     - [检查防火墙firewalld的运行状态](#检查防火墙firewalld的运行状态)
 - [安装步骤](#安装步骤)
-  - [在线安装（方案一）](#在线安装方案一)
-  - [离线安装（方案二）](#离线安装方案二)
+  - [离线安装（方案一，推荐优选）](#离线安装方案一推荐优选)
+    - [启动防火墙firewalld](#启动防火墙firewalld)
+    - [下载并执行安装脚本](#下载并执行安装脚本)
+  - [在线安装（方案二）](#在线安装方案二)
+    - [更新系统](#更新系统)
+    - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
+    - [启动防火墙firewalld](#启动防火墙firewalld-1)
+    - [下载并执行安装脚本](#下载并执行安装脚本-1)
 - [首次登录OctoMation](#首次登录octomation)
   - [修改默认密码](#修改默认密码)
   - [导入许可文件](#导入许可文件)
@@ -76,7 +82,65 @@ running
 
 考虑到CN用户的网络质量，强烈建议使用方案二：离线安装。
 
-## 在线安装（方案一）
+## 离线安装（方案一，推荐优选）
+
+### 启动防火墙firewalld
+
+```bash
+systemctl start firewalld
+systemctl enable firewalld
+firewall-cmd --state
+```
+
+### 下载并执行安装脚本
+
+访问阿里云盘，下载安装文件，然后以`root`身份执行离线安装脚本`octomation_community_docker_install_offline_<version>.sh`。
+
+> https://www.aliyundrive.com/s/2bnXenxEhAA 提取码: 4o0s
+
+```bash
+# 以root身份执行离线安装脚本
+chmod +x octomation_community_docker_install_offline_<VERSION>.sh
+./octomation_community_docker_install_offline_<VERSION>.sh
+
+```
+
+## 在线安装（方案二）
+
+### 更新系统
+
+```bash
+# Root身份执行
+yum update -y
+```
+
+### 安装 Docker & Docker Compose
+
+```bash
+# Root身份执行
+yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo 
+yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+docker -v
+# Docker version 24.0.6, build ed223bc
+
+
+# curl -L https://github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+curl -L https://ghproxy.com/github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+chmod +x /usr/local/bin/docker-compose 
+docker-compose -v
+Docker Compose version v2.20.2
+
+```
+
+### 启动防火墙firewalld
+
+```bash
+systemctl start firewalld
+systemctl enable firewalld
+firewall-cmd --state
+```
+### 下载并执行安装脚本
+
 下载[OctoMation安装文件octomation_community_docker_install_<version>.sh](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到目标服务器，以`root`身份执行安装：
 
 ```bash
@@ -90,21 +154,8 @@ curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 ```
+耐心等待，直到您看到OctoMation安装成功！中间如果因为其他问题出错，可以重新运行安装脚本。
 
-## 离线安装（方案二）
-
-访问阿里云盘，下载安装文件，然后以`root`身份执行离线安装脚本`octomation_community_docker_install_offline_<version>.sh`。
-
-> https://www.aliyundrive.com/s/2bnXenxEhAA 提取码: 4o0s
-
-```bash
-# 以root身份执行离线安装脚本
-chmod +x octomation_community_docker_install_offline_1.0.0.sh
-./octomation_community_docker_install_offline_1.0.0.sh
-
-```
-
-安装程序开始进行安装。
 # 首次登录OctoMation
 ## 修改默认密码
 安装完成后，使用web浏览器访问https://<OCTOMATION_SERVER_IP> 进行登录，登录页面如下所示：
