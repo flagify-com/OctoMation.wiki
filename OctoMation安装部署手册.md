@@ -15,6 +15,7 @@
   - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
+  - [如何更换CentOS Yum安装源为国内服务器](#如何更换centos-yum安装源为国内服务器)
 
 # 安装要求
 ## 硬件要求
@@ -150,6 +151,12 @@ sudo /usr/bin/systemctl start firewalld
 该问题与代码加密服务有关系，请重新执行安装脚本。
 
 
-    
+## 如何更换CentOS Yum安装源为国内服务器
+
+推荐Github项目[LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) -- GNU/Linux 一键更换系统软件源脚本，使用方法：
+
+```bash
+bash <(curl -sSL https://linuxmirrors.cn/main.sh)
+```
 
 
