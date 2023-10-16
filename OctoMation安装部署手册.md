@@ -203,7 +203,8 @@ chmod +x octomation_install.sh && \
 ```
 OctoMation安装成功完成！
 访问https://x.x.x.x 可登录管理界面
-在线帮助文档：https://github.com/flagify-com/OctoMation/wiki
+在线帮助文档：
+[https://github.com/flagify-com/OctoMation/wiki](https://github.com/flagify-com/OctoMation/wiki)
 ```
 
 # 首次登录OctoMation
