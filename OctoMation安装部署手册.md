@@ -17,6 +17,7 @@
 - [首次登录OctoMation](#首次登录octomation)
   - [修改默认密码](#修改默认密码)
   - [导入许可文件](#导入许可文件)
+- [激活和导入剧本和应用包](#激活和导入剧本和应用包)
 - [安装部署常见问题](#安装部署常见问题)
   - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
@@ -178,6 +179,13 @@ OctoMation安装成功完成！
 点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation。
 导入成功后页面将显示各个功能的许可信息：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/01e8f74b-aa15-44f0-a9e0-59abe9d1f73c)
+
+# 激活和导入剧本和应用包
+
+- [申请免费版License](https://github.com/flagify-com/OctoMation#%E5%85%8D%E8%B4%B9%E6%BF%80%E6%B4%BB)
+
+- [导入社区剧本和应用](https://github.com/flagify-com/OctoMation#%E5%AF%BC%E5%85%A5%E7%A4%BE%E5%8C%BA%E5%89%A7%E6%9C%AC%E5%92%8C%E5%BA%94%E7%94%A8%E6%8C%89%E9%9C%80)
+
 
 # 安装部署常见问题
 ## /opt所属的磁盘空间不够
