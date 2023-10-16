@@ -23,6 +23,8 @@
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [如何更换CentOS Yum安装源为国内服务器](#如何更换centos-yum安装源为国内服务器)
 
+***别着急，请耐心并仔细地看文文档再动手！**
+
 # 安装要求
 ## 硬件要求
 * CPU：4核+
@@ -123,12 +125,13 @@ yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-co
 docker -v
 # Docker version 24.0.6, build ed223bc
 
-
+# 原始安装
 # curl -L https://github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+# CN加速
 curl -L https://ghproxy.com/github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
 chmod +x /usr/local/bin/docker-compose 
 docker-compose -v
-Docker Compose version v2.20.2
+#Docker Compose version v2.20.2
 
 ```
 
@@ -155,6 +158,12 @@ chmod +x octomation_install.sh && \
 ./octomation_install.sh
 ```
 耐心等待，直到您看到OctoMation安装成功！中间如果因为其他问题出错，可以重新运行安装脚本。
+
+```
+OctoMation安装成功完成！
+访问https://x.x.x.x 可登录管理界面
+在线帮助文档：https://github.com/flagify-com/OctoMation/wiki
+```
 
 # 首次登录OctoMation
 ## 修改默认密码
