@@ -188,6 +188,14 @@ OctoMation安装成功完成！
 
 
 # 安装部署常见问题
+## 如何更换CentOS Yum安装源为国内服务器
+
+推荐Github项目[LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) -- GNU/Linux 一键更换系统软件源脚本，使用方法：
+
+```bash
+bash <(curl -sSL https://linuxmirrors.cn/main.sh)
+```
+
 ## /opt所属的磁盘空间不够
 OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安装脚本时可加-i参数指定其他安装目录。
 例如：
@@ -217,14 +225,5 @@ sudo /usr/bin/systemctl start firewalld
 
 
 该问题与代码加密服务有关系，请重新执行安装脚本。
-
-
-## 如何更换CentOS Yum安装源为国内服务器
-
-推荐Github项目[LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) -- GNU/Linux 一键更换系统软件源脚本，使用方法：
-
-```bash
-bash <(curl -sSL https://linuxmirrors.cn/main.sh)
-```
 
 
