@@ -18,7 +18,7 @@
 - [首次登录OctoMation](#首次登录octomation)
   - [修改默认密码](#修改默认密码)
   - [导入许可文件](#导入许可文件)
-- [激活和导入剧本和应用包](#激活和导入剧本和应用包)
+- [激活和导入剧本\&应用包](#激活和导入剧本应用包)
 - [安装部署常见问题](#安装部署常见问题)
   - [如何更换CentOS Yum安装源为国内服务器](#如何更换centos-yum安装源为国内服务器)
   - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
@@ -220,7 +220,7 @@ OctoMation安装成功完成！
 导入成功后页面将显示各个功能的许可信息：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/01e8f74b-aa15-44f0-a9e0-59abe9d1f73c)
 
-# 激活和导入剧本和应用包
+# 激活和导入剧本&应用包
 
 - [申请免费版License](https://github.com/flagify-com/OctoMation#%E5%85%8D%E8%B4%B9%E6%BF%80%E6%B4%BB)
 
