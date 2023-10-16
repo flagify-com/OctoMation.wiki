@@ -88,6 +88,58 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 进入Web管理页面，点击“系统配置——系统状态”，可查看当前各个组件的运行情况：
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/c80564e0-eddc-44c8-9d2f-4ec730b6adf5)
 
+# JVM大小调整
+为提升系统性能，可根据服务器物理内存大小调整OctoMation各个服务的JVM大小。
+
+以下以调整服务的JVM大小为例
+
+1、修改docker-compose文件（python相关服务的docker-compose文件在/opt/honeyguide_docker_data目录下）
+
+    vi /opt/shakespeare/docker-compose.yml
+
+
+1）记录mgmt服务JVM启动参数修改的变量：S9E_MGMT_JAVA_OPTS
+
+2）根据需求修改mgmt容器的内存限制大小为： 4096M（这个值需要比jvm参数要大一个量级）
+
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/5dc4a570-75d1-4179-9099-a962a5ebc138)
+
+
+2、修改mgmt服务JVM的启动参数
+
+1）编辑环境变量app.sh文件，并增加以下环境变量
+
+    vi /etc/profile.d/app.sh
+
+##这个变量为上一步从compose文件获取到的，注意加引号
+
+    export S9E_MGMT_JAVA_OPTS="-Xms2048m -Xmx2048m -XX:MaxMetaspaceSize=512M -XX:MetaspaceSize=512M"
+
+2）source 环境变量
+
+    source /etc/profile.d/app.sh
+
+3）停止mgmt容器
+
+    docker-compose -f /opt/shakespeare/docker-compose.yml stop shakespeare-mgmt
+
+4）查看mgmt容器id，并删除
+
+    docker ps -a|grep shakespeare-mgmt
+    docker rm -f dbdeffa99c97
+
+5）启动mgmt容器
+
+    docker-compose -f /opt/shakespeare/docker-compose.yml up -d shakespeare-mgmt
+
+6）验证是否生效
+
+    docker exec -it shakespeare-mgmt /bin/bash
+    ps -ef|grep mgmt
+
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/5a4a024b-1610-4070-bd2c-2cce0dbccb57)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/93651c44-2ddf-453f-8bde-71315bb24955)
 
 
 # 审计日志查看
@@ -99,13 +151,15 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
     sh /opt/shakespeare/uninstall.sh
 
-# OctoMation开放端口说明
+# OctoMation默认开放端口说明
 
 | 协议 	| 端口 	|   监听  	|    用途   	| 备注 	|
 |------	| ----:	|:-------:	|:---------	|-----:	|
+| TCP  	|  80 	| 0.0.0.0 	| HTTP访问,自动跳转到HTTPS 	|      	|
 | TCP  	|  443 	| 0.0.0.0 	| HTTPS访问 	|      	|
 | TCP  	|  22  	| 0.0.0.0 	|  SSH访问  	|      	|
-
+| TCP  	|  9092	| 0.0.0.0 	| kafka方式接入事件|      	|
+| UDP  	|  31514| 0.0.0.0 	| syslog方式接入事件|      	|
 
 
 # 典型故障与解决方案
