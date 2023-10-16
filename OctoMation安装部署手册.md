@@ -72,14 +72,13 @@ tmpfs           729M  4.0K  729M   1% /run/user/1000
 
 ### 检查Swap空间
 
-查看Swap分区，并确保空间至少8GB。
+执行命令`freem -h`，查看Swap分区，并确保空间至少8GB。
 
 ```bash
-[root@iZuf6fh14p648b85emsxmpZ ~]# free -m
+[root@VM-16-7-centos ~]# free -h
               total        used        free      shared  buff/cache   available
-Mem:           7551        4391         184           1        2975        2862
-Swap:          8191           0        8191
-
+Mem:           7.5G        4.9G        156M        2.5M        2.5G        2.4G
+Swap:          8.0G          0B        8.0G
 ```
 
 ### 检查防火墙firewalld的运行状态
