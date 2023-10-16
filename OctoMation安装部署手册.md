@@ -26,6 +26,7 @@
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
   - [为云主机创建Swap分区](#为云主机创建swap分区)
+- [其它](#其它)
 
 ***别着急，请耐心并仔细地看文文档再动手！**
 
@@ -137,6 +138,8 @@ yum install yum-utils screen -y
 
 ```
 
+以下所有动作建议在screen窗口操作。
+
 ### 启动防火墙firewalld
 
 ```bash
@@ -171,7 +174,7 @@ docker-compose -v
 
 ```
 
-如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
+可选：如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
 
 ```bash
 sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
@@ -248,7 +251,8 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
 执行如下命令开启防火墙后，重新执行安装脚本即可。
 
 ```bash
-sudo /usr/bin/systemctl start firewalld
+systemctl start firewalld
+systemctl enable firewalld
 ```
 
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
@@ -297,7 +301,12 @@ free -h
 swapon --show
 ```
 
-添加`vm.swappiness = 1` 到 `/etc/sysctl.conf`
+修改或者添加`vm.swappiness = 1` 到 `/etc/sysctl.conf`
 ```
 vm.swappiness = 1
 ```
+修改完成后，执行命令`sysctl -p`查看结果。
+
+# 其它
+- 鸣谢[GitHub Proxy代理加速](https://ghproxy.com/)：GitHub 文件 , Releases , archive , gist , raw.githubusercontent.com 文件代理加速下载服务.
+- 阿里云CentOS 7.8、腾讯云CentOS 7.9已经充分验证
