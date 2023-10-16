@@ -124,7 +124,11 @@ yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/d
 yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 docker -v
 # Docker version 24.0.6, build ed223bc
-
+# 设置docker服务开机自启,并启动docker服务
+systemctl enable docker.service && systemctl start docker
+# 如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如/home分区的octomation目录，那需要设置一下docker服务的数据存储路径
+sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
+systemctl daemon-reload && systemctl restart docker
 # 原始安装
 # curl -L https://github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
 # CN加速
