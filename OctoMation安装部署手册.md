@@ -234,7 +234,7 @@ sudo /usr/bin/systemctl start firewalld
 
 接着显示安装失败
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/f03981b5-4e44-41fd-8417-e2b0fa1c29a9)
-
+该问题与代码加密服务有关系，请重新执行安装脚本。
 
 ## Failed to Setup IP tables: Unable to enable SKIP DNAT rule
 
