@@ -10,7 +10,7 @@
     - [启动防火墙firewalld](#启动防火墙firewalld)
     - [下载并执行安装脚本](#下载并执行安装脚本)
   - [在线安装（方案二）](#在线安装方案二)
-    - [更新系统](#更新系统)
+    - [更新系统并安装关键组件](#更新系统并安装关键组件)
     - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
     - [下载并执行安装脚本](#下载并执行安装脚本-1)
@@ -85,6 +85,8 @@ running
 
 考虑到CN用户的网络质量，强烈建议使用方案二：离线安装。
 
+根据每个服务软硬件和网络环境的不同，安装时间不同。为了防止长时间连接SSH中断，建议通过`screen`管理Linux终端会话。
+
 ## 离线安装（方案一，推荐优选）
 
 ### 启动防火墙firewalld
@@ -110,11 +112,13 @@ chmod +x octomation_community_docker_install_offline_<VERSION>.sh
 
 ## 在线安装（方案二）
 
-### 更新系统
+### 更新系统并安装关键组件
 
 ```bash
 # Root身份执行
 yum update -y
+yum install yum-utils screen -y
+
 ```
 
 ### 安装 Docker & Docker Compose
