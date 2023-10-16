@@ -12,8 +12,8 @@
     - [下载并执行安装脚本](#下载并执行安装脚本)
   - [在线安装（方案二）](#在线安装方案二)
     - [更新系统并安装关键组件](#更新系统并安装关键组件)
-    - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
+    - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
     - [下载并执行安装脚本](#下载并执行安装脚本-1)
 - [首次登录OctoMation](#首次登录octomation)
   - [修改默认密码](#修改默认密码)
@@ -136,19 +136,30 @@ yum install yum-utils screen -y
 
 ```
 
+### 启动防火墙firewalld
+
+```bash
+firewall-cmd --state
+systemctl start firewalld
+systemctl enable firewalld
+firewall-cmd --state
+```
+
 ### 安装 Docker & Docker Compose
 
 ```bash
 # Root身份执行
+
+### Docker
 yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo 
 yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 docker -v
 # Docker version 24.0.6, build ed223bc
 # 设置docker服务开机自启,并启动docker服务
-systemctl enable docker.service && systemctl start docker
-# 如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如/home分区的octomation目录，那需要设置一下docker服务的数据存储路径
-sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
-systemctl daemon-reload && systemctl restart docker
+systemctl start docker
+systemctl enable docker.service
+
+### Docker Compose
 # 原始安装
 # curl -L https://github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
 # CN加速
@@ -159,14 +170,14 @@ docker-compose -v
 
 ```
 
-### 启动防火墙firewalld
+如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
 
 ```bash
-firewall-cmd --state
-systemctl start firewalld
-systemctl enable firewalld
-firewall-cmd --state
+sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
+systemctl daemon-reload
+systemctl restart docker
 ```
+
 ### 下载并执行安装脚本
 
 下载[OctoMation安装文件octomation_community_docker_install_<version>.sh](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到目标服务器，以`root`身份执行安装：
