@@ -8,6 +8,8 @@ OctoMation 为用户与第三方设备、平台等协作提供了一个运行环
 
 > OctoMation 的 应用 和 HoneyGuide SOAR的 应用 是互通的。
 
+> [点击查看快速生成应用](https://github.com/flagify-com/OctoMation/wiki/OctoMation%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C#%E5%BA%94%E7%94%A8%E7%94%9F%E6%88%90%E5%99%A8)
+
 ## 名词解释
 
 1) App:与第三方设备、平台等对接的应用，并且在OctoMation 中可执行。
