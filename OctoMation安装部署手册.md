@@ -23,6 +23,7 @@
   - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
+  - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
 
 ***别着急，请耐心并仔细地看文文档再动手！**
 
@@ -147,6 +148,7 @@ docker-compose -v
 ### 启动防火墙firewalld
 
 ```bash
+firewall-cmd --state
 systemctl start firewalld
 systemctl enable firewalld
 firewall-cmd --state
@@ -222,6 +224,9 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
 sudo /usr/bin/systemctl start firewalld
 ```
 
+该问题与代码加密服务有关系，请重新执行安装脚本。
+
+
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/b09649b5-d1be-4459-9cd9-809b9ad5c194)
@@ -231,7 +236,25 @@ sudo /usr/bin/systemctl start firewalld
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/f03981b5-4e44-41fd-8417-e2b0fa1c29a9)
 
 
+## Failed to Setup IP tables: Unable to enable SKIP DNAT rule
 
-该问题与代码加密服务有关系，请重新执行安装脚本。
+安装包安装过程中，报错：“Error response from daemon: Failed to Setup IP tables: Unable to enable SKIP DNAT rule:  ”，原因是某些特殊情况下，docker服务启动时定义的自定义链DOCKER被清除了。
 
+```bash
+Note: check firewalld for docker
+✔ firewalld started
 
+Note: !!!!!防火墙已启动，后续不允许停止，否则可能导致docker服务异常!!!!
+
+Note: docker version: 24.0.6
+➜ check if docker started
+✔ docker started already
+➜ check honeyGuide  docker network
+➜ create HoneyGuide  docker network
+Error response from daemon: Failed to Setup IP tables: Unable to enable SKIP DNAT rule:  (iptables failed: iptables --wait -t nat -I DOCKER -i br-ce0256958c7e -j RETURN: iptables: No chain/target/match by that name.
+ (exit status 1))
+shakespeare install error,exit
+ OcoMation 安装失败 
+```
+
+解决方案是重启docker服务后重新执行安装脚本，重启docker的命令：`systemctl restart docker`。
