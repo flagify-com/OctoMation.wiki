@@ -25,6 +25,7 @@
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
+  - [为云主机创建Swap分区](#为云主机创建swap分区)
 
 ***别着急，请耐心并仔细地看文文档再动手！**
 
@@ -269,4 +270,24 @@ shakespeare install error,exit
  OcoMation 安装失败 
 ```
 
-解决方案是重启docker服务后重新执行安装脚本，重启docker的命令：`systemctl restart docker`。
+解决方案是：重启docker服务后重新执行安装脚本，重启docker的命令：`systemctl restart docker`。
+
+## 为云主机创建Swap分区
+
+假定，创建Swap分区空间为8GB，操作如下：
+
+```bash
+sudo dd if=/dev/zero of=/swapfile count=8192 bs=1MiB
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+free -h
+swapon --show
+
+```
+
+添加`vm.swappiness = 1` 到 `/etc/sysctl.conf`
+```
+vm.swappiness = 1
+```
