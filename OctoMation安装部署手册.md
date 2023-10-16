@@ -3,7 +3,8 @@
   - [操作系统及软件要求](#操作系统及软件要求)
   - [网络要求](#网络要求)
   - [环境检查](#环境检查)
-    - [查看磁盘分区及空间使用情况](#查看磁盘分区及空间使用情况)
+    - [查看磁盘空间使用情况](#查看磁盘空间使用情况)
+    - [检查Swap空间](#检查swap空间)
     - [检查防火墙firewalld的运行状态](#检查防火墙firewalld的运行状态)
 - [安装步骤](#安装步骤)
   - [离线安装（方案一，推荐优选）](#离线安装方案一推荐优选)
@@ -38,6 +39,7 @@
 * 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
 * Docker-compose版本：不低于1.29.2
+* `swap`分区空间不少于8GB
 * 系统防火墙`firewalld`需要处于运行状态
 
 如系统未安装Docker或Docker-compose，安装脚本将自动在线安装。
@@ -53,7 +55,7 @@
 
 ## 环境检查
 
-### 查看磁盘分区及空间使用情况
+### 查看磁盘空间使用情况
 
 执行命令`df -h`即可查看`/`和`/opt`的存储空间情况，确保`/opt`空间足够！
 
@@ -66,6 +68,18 @@ tmpfs           3.6G     0  3.6G   0% /dev/shm
 tmpfs           5.0M     0  5.0M   0% /run/lock
 /dev/vda2       197M  6.1M  191M   4% /boot/efi
 tmpfs           729M  4.0K  729M   1% /run/user/1000
+```
+
+### 检查Swap空间
+
+查看Swap分区，并确保空间至少8GB。
+
+```bash
+[root@iZuf6fh14p648b85emsxmpZ ~]# free -m
+              total        used        free      shared  buff/cache   available
+Mem:           7551        4391         184           1        2975        2862
+Swap:          8191           0        8191
+
 ```
 
 ### 检查防火墙firewalld的运行状态
