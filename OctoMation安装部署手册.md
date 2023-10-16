@@ -81,6 +81,7 @@ tmpfs           729M  4.0K  729M   1% /run/user/1000
 Mem:           7.5G        4.9G        156M        2.5M        2.5G        2.4G
 Swap:          8.0G          0B        8.0G
 ```
+如果您的swap空间还没有创建或空间不足，请参考：[为云主机创建Swap分区](#为云主机创建swap分区)
 
 ### 检查防火墙firewalld的运行状态
 
@@ -193,6 +194,7 @@ curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 ```
+
 耐心等待，直到您看到OctoMation安装成功！中间如果因为其他问题出错，可以重新运行安装脚本。
 
 ```
@@ -249,8 +251,6 @@ octomation_community_docker_install_1.0.0.sh -i /home/octomation
 sudo /usr/bin/systemctl start firewalld
 ```
 
-
-
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/b09649b5-d1be-4459-9cd9-809b9ad5c194)
@@ -295,7 +295,6 @@ sudo swapon /swapfile
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 free -h
 swapon --show
-
 ```
 
 添加`vm.swappiness = 1` 到 `/etc/sysctl.conf`
