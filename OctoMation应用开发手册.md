@@ -351,7 +351,9 @@ def out_list(params, assets, context_info):
 详细使用手册: [应用开发辅助工具](https://github.com/flagify-com/OctoMation/wiki/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AAOctoMation-%E5%BA%94%E7%94%A8APP%E5%BC%80%E5%8F%91#2-%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E8%BE%85%E5%8A%A9%E5%B7%A5%E5%85%B7)
 
 `应用生成器`使用视频
-(视频)
+
+https://github.com/flagify-com/OctoMation/assets/108713091/3f8b0e7e-a407-4f88-b550-22934406014f
+
 
 ### 别忘了单元测试
 
