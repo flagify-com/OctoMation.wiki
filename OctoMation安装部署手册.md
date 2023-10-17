@@ -7,10 +7,10 @@
     - [检查Swap空间](#检查swap空间)
     - [检查防火墙firewalld的运行状态](#检查防火墙firewalld的运行状态)
 - [安装步骤](#安装步骤)
-  - [离线安装（方案一，推荐优选）](#离线安装方案一推荐优选)
+  - [方案一：大文件，离线安装（推荐优选）](#方案一大文件离线安装推荐优选)
     - [启动防火墙firewalld](#启动防火墙firewalld)
     - [下载并执行安装脚本](#下载并执行安装脚本)
-  - [在线安装（方案二）](#在线安装方案二)
+  - [方案二：脚本，在线安装（需满足环境配置）](#方案二脚本在线安装需满足环境配置)
     - [更新系统并安装关键组件](#更新系统并安装关键组件)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
     - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
@@ -104,7 +104,7 @@ running
 
 根据每个服务软硬件和网络环境的不同，安装时间不同。为了防止长时间连接SSH中断，建议通过`screen`管理Linux终端会话。
 
-## 离线安装（方案一，推荐优选）
+## 方案一：大文件，离线安装（推荐优选）
 
 ### 启动防火墙firewalld
 
@@ -127,7 +127,7 @@ chmod +x octomation_community_docker_install_offline_<VERSION>.sh
 
 ```
 
-## 在线安装（方案二）
+## 方案二：脚本，在线安装（需满足环境配置）
 
 ### 更新系统并安装关键组件
 
@@ -307,6 +307,8 @@ swapon --show
 vm.swappiness = 1
 ```
 修改完成后，执行命令`sysctl -p`查看结果。
+
+返回[环境检查](#环境检查)
 
 # 其它
 - 鸣谢[GitHub Proxy代理加速](https://ghproxy.com/)：GitHub 文件 , Releases , archive , gist , raw.githubusercontent.com 文件代理加速下载服务.
