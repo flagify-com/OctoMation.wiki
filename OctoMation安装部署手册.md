@@ -21,7 +21,7 @@
 - [激活和导入剧本\&应用包](#激活和导入剧本应用包)
 - [安装部署常见问题](#安装部署常见问题)
   - [如何更换CentOS Yum安装源为国内服务器](#如何更换centos-yum安装源为国内服务器)
-  - [/opt所属的磁盘空间不够](#opt所属的磁盘空间不够)
+  - [/opt所属的磁盘空间不够，自定义安装目录](#opt所属的磁盘空间不够，自定义安装目录)
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
@@ -241,7 +241,7 @@ https://github.com/flagify-com/OctoMation/wiki
 bash <(curl -sSL https://linuxmirrors.cn/main.sh)
 ```
 
-## /opt所属的磁盘空间不够
+## /opt所属的磁盘空间不够，自定义安装目录
 OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安装脚本时可加-i参数指定其他安装目录。
 例如：
 
