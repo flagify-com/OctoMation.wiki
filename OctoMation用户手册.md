@@ -349,14 +349,17 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 配置方式：通知动作内容取值\>\>执行外部链接\>\>保存完成配置。  
 
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/01687d73-f64f-4564-bc99-95b533438fcf)
 
 以钉钉通知为例，执行效果如下：  
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/ab49f418-f825-4bc0-800f-bc21bff152b9)
 
 ### 虚拟节点
 剧本逻辑设计中，如果部分数据无法从线上获取，可以采用虚拟节点的人工提供数据，当执行到虚拟节点时，系统会通知相关执行人员处置，填写表单数据，执行人员可同意或者拒绝执行该类事件并备注原因。
 
 1. 新建一个虚拟节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/329f796e-5fdb-4397-8238-663e8629afba)
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/2b3b057e-1c25-426c-ae6e-8892239b373a)
 
 2. 配置虚拟节点参数
 * 节点标题：\*必填项，审批信息描述。
@@ -367,16 +370,19 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 * 自定义参数：这里可以按需求定义参数，参数可以供该节点后面的节点使用。
 
 注：虚拟节点的外链配置和效果参考收集节点章节。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/ba6a269d-a127-4f86-a7e4-9dfe432bc687)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/365e42ae-c988-42ab-8b26-ced312bf515b)
 
 ### 轮询节点
 一般用于执行耗时的动作，轮询节点可自动轮询探测节点执行状态，获取执行结果。（例如在漏洞扫描剧本中，使用轮询节点获取漏洞扫描任务的扫描结果）。  
 
 1.新建轮询节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/7cafdb64-249e-40c1-ad2c-733b63fbcb87)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/ecef36e9-b7ea-477b-bb13-fee5ea1cc2e1)
 
 2.选取执行动作  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/550e0e37-fdd6-4d19-bf38-0f085dd5ef0a)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/57a2dbce-138f-4e8a-847f-8f121396db8c)
 
  **配置参数**
 节点标题、执行资源、执行间隔、超过时间为必填选项：
@@ -389,11 +395,13 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 规定时间收集某些信息，通过配置执行人员可对其发起系统通知，收集需要的信息（例如收集日报、周报等信息）。
 
 1.新建收集节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/db052ca4-7be0-427d-814d-9adfdfcebb82)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/9104ef6d-0078-4254-9ac5-d4e6fd051626)
 
 2.填写配置参数  
 节点标题、提示语、过期时间为必填选项，是否通知勾选栏可通过配置通知动作（例：飞书、钉钉）进行通知发送。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/e531c5cc-a13a-4039-a535-c33fb65d275c)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/daffdc8b-18ef-4bf1-a11e-67d3216964e9)
 
 <a id="5、新建剧本"></a> 
 ## 5、新建剧本
@@ -429,21 +437,25 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 输入参数：CEF.src
 - 执行资源：默认
 - 保存
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/961161ce-5696-45b5-80b3-727880fd69ce)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/47c8e66f-74b8-463b-bff4-348ef09b6ba7)
 
 5. 添加第二个节点：IP归属地判断  
 节点描述：IP归属地判断  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/4dc8b14f-19f4-4307-8b44-9cc14abd8050)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/648c1497-ec3f-4d13-8a93-5067fb3845d2)
 
 新建规则："获取IP归属地的出参：国家/地址" 不等于 "中国"  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/b1a4a713-8706-47ed-86bc-d027c4685a74)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/5a799a23-f329-4733-8185-dfa068f2a876)
 
 6. 添加第三个节点：管理员审批
 - 节点描述：管理员审批
 - 审批人员：测试账号
 - 过期时间：10分钟
 - 是否通知：选择钉钉消息通知  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/9fdb9c38-b5d4-4aa8-b8bf-3c35c1f986e1)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/096aaba3-e029-43c5-85dd-5d2acf714279)
 
 7. 添加第四个节点：防火墙封禁
 - 选择应用：防火墙-Fortigate
@@ -453,7 +465,8 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 输入参数：CEF.src
 - 执行资源：WZ\_FW
 - 保存  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/cba7e650-6a7e-4eee-b3ba-3e5be476834e)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/263b6a01-ae0c-482c-8b68-7de641f84d6b)
 
 8. 添加第五个节点：钉钉消息通知
 - 选择应用：dingtalk
@@ -464,10 +477,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 封禁状态：成功
 - 执行资源：elton\_test
 - 保存  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/23fe3433-bb8f-4c3d-901d-c9ac70bd6337)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/9fe511aa-171c-4f60-8b78-c8240ac8df07)
 
 9. 剧本发布  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/4f9a8bdb-316b-41b0-aa22-a42f25f98757)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/2be85910-3ce6-40af-be63-cb797bd7fe6e)
 
 <a id="五、剧本执行与监控"></a> 
 # 五、剧本执行与监控
@@ -478,28 +493,34 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 * 打开作战室，选择执行剧本：恶意IP地址封禁
 * 参数集名：剧本测试（随意输入）
 * src：2.2.2.2 （测试IP地址）  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/2f491ff6-c139-4e02-9941-bba5af88d51e)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/8c58f060-2d15-4603-9793-e5987d60f43f)
 
 2. 执行过程：等待审批  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/30add194-65e8-4206-a696-3c48a89651ae)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/fbffcae7-051f-439f-85e6-309006db8df1)
 
 3. 执行过程：审批  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/6411d67d-6f22-4267-916b-2cec43abcb68)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/02e71467-3cf1-48e7-adb7-149ee7d0fe01)
 
 4. 剧本执行结果：成功  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/b9b37c18-5cf5-4b8a-80d4-133be96b6ed3)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/e7210a3a-ca1d-499a-8b5a-89cb7ce5194e)
 
 <a id="2、定时任务"></a> 
 ## 2、定时任务
 计划任务用于设置定时执行某些APP动作或剧本，例如每天执行巡检剧本，每周自动执行漏洞扫描动作等。在【系统任务】|【计划任务】，点击“新建定时任务”，可进行定时任务的设置，如图：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/583ce11e-51c5-4249-8d26-a2f212836cb1)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/4bf5f3ee-ec80-4aad-bc05-5e4391b64af4)
 
 定时表达式支持Cron表达式输入，也可点击 进行可视化的输入，执行类型支持APP应用动作或剧本。
 
 <a id="3、事件触发"></a> 
 ## 3、事件触发
 编辑“事件类型”，选择“自动执行的剧本”，系统支持同时触发多个剧本自动执行。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/14b61b83-885e-4fc1-a8cc-e9ac4c1adacb)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/83563a8f-a57f-412c-b6ba-460e30de1eb2)
 
 <a id="六、通用集合"></a>
 # 六、通用集合
@@ -510,15 +531,20 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 <a id="2、新建集合"></a>
 ## 新建集合
 集合元素支持新建、删除，点击【元素管理】|【+新建】  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/96c21e20-58a8-4d20-8cd8-be2ffcab61b4)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/cf1a004b-2613-4e64-8efd-c036f09622f7)
 
 <a id="3、使用集合"></a>
 ## 3、使用集合
 使用剧本编排的规则节点时，配置规则选择【专家模式】|【新增规则】，条件判断中可以使用集合，集合可以使用“包含”、“不包含”、“不存在于”、“存在于”等条件判断方式。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/b079db5e-6432-4972-8ff3-1c1dc3e949f6)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/f0a1b290-4e87-40d3-954f-27b3bc5809e8)
+
 例如添加规则：  
 剧本 （的获取IP地址归属信息 的入参：IP address） 不包含 （IP地址白名单） 中的任一项。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/d6d23061-cdd0-4471-b30a-e29c9f7b05b0)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/a18366aa-fe50-42c7-a3c8-12dc732b879f)
+
 
 <a id="七、函数"></a>
 # 七、函数
@@ -531,12 +557,14 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 <a id="2、新建函数"></a>
 ## 2、新建函数
 菜单路径：【基础数据】|【函数】，新建/编辑函数：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/2738812c-e11c-4140-b2cd-25aab1579338)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/d7e128f9-727e-4165-8b6a-d335fcd33102)
 
 <a id="3、函数使用"></a>
 ## 3、函数使用
 剧本编排中的动作节点，入参可以选择“使用函数”，编写函数对非标准化的数据进行处理，如下图，通过函数对软件版本进行对比：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/f84d4e92-4ebd-4922-ac6f-5a3d680c350a)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/a9678d13-bca3-486b-8566-95843856dca0)
 
 <a id="八、剧本高级技巧"></a>
 # 八、剧本高级技巧
@@ -565,13 +593,16 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 
 ### 账号管理
 账号管理包括账号创建、编辑、删除、密码修改、账号有效期、绑定登录IP地址等，菜单路径：【系统管理】|【账号管理】，新建/编辑账号:  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/a6fb3e39-536c-4e4c-b49b-fe5c7791e65c)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/ab4485b8-6dc4-4cfa-a41e-b64213155afb)
 
 ### 角色管理
 角色管理包括角色的创建、编辑、查看、删除等功能，菜单路径：【系统管理】|【角色管理】，新建/编辑角色:  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/c3fb1af3-5b90-4c77-af48-f2b1f90be877)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/ffbecd0e-6baa-4e0c-bea2-62fe3d47d0b3)
 
 <a id="2、审计日志"></a>
 ## 2、审计日志
 用户登录后的所有操作及结果均可以通过审计日志进行查询，审计日志支持针对用户、ip地址、操作类型、时间进行查询，菜单路径：【系统管理】|【审计日志】，如下图：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/3ba99157-9a2f-461d-94c2-1e574f1e999c)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/3b22d0cf-9ddb-492a-ac1d-3c62fa7ca892)
