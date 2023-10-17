@@ -319,7 +319,8 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 ### 聚合节点
 用于收集前置节点的输入输出参数，输出聚合后的结果。  
 1. 新建一个聚合节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/bbcd33b0-aacf-4a26-a078-7a23393c3d14)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146501890/01ac6bbc-ae91-4bda-bfbe-08a64eb9dea4)
 
 2. 配置聚合参数
 * 条件标题：\*必填项，聚合信息描述。
