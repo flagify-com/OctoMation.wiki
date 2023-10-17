@@ -61,15 +61,15 @@ OctoMation系统通过应用（APP）插件方式与第三方系统进行集成�
 
 ### 应用上传
 开发好的应用上传到OctoMation系统，新应用和应用更新都是通过上传应用实现，菜单路径：【应用管理】进入应用管理界面，点击**上传应用**按钮   
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/1a63e518-76eb-4a94-b7b9-9bcf7d1e37e8)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/39cf03e8-b99d-4b8e-a3d4-7ec8d540be7d)
 
 ### 应用删除
 菜单路径：【应用管理】进入应用管理界面，选择需要删除的应用，点击**删除**按钮   
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/26db8700-385c-44ae-a9c0-6243ee15d71b)
-
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/8495ca60-9980-4618-b8f3-7ea355b915c0)
 ### 应用分类
 选择需要进行分类的应用，查看、添加应用分类标签，例如"防火墙"、"态势感知"、"基础工具"等等。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/5e71d32f-6ea9-4466-995a-ac75555d7407)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/18fc975d-98b0-402e-99c0-43ca6aee142b)
 
 ### 应用资源配置
 
@@ -84,17 +84,17 @@ OctoMation系统通过应用（APP）插件方式与第三方系统进行集成�
 - 产品名称：飞塔防火墙
 - 资源参数配置：
 
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/df0739c5-a615-4b13-b1ab-39981b1678da)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/1d61b7f4-2402-4e59-8d40-840e18f12cd3)
 
 如下图：
 
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/2b699fbc-aa42-4f60-91f2-14ea1c135d6b)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/f777208e-1461-4ae4-bf82-b9a0d4985df4)
 
 ### 应用动作测试
 
 利用作战室执行应用动作的能力进行测试：打开作战室，选择需要测试的应用动作，例如飞塔防火墙动作：获取防火墙系统状态 ，如下图：  
 
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/ba9228d5-637c-4ce6-9ea2-0b19da690fba)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/27ce0526-4232-41a1-9284-866e1086152c)
 
 <a id="二、作战室"></a> 
 # 二、作战室
@@ -109,7 +109,8 @@ OctoMation系统通过应用（APP）插件方式与第三方系统进行集成�
 **协同作战交互区：** 当前工作人员在作战室与其他队友、机器人的交互过程  
 **指令输入区：** 安全人员发送指令、文字或图片的输入区  
 **协同人员管理区：** 参与当前安全事件处置的安全人员，最下方为：AI机器人（机器人名称可以自定义）  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/a9c81ad3-f52c-46e1-a576-2cf516666688)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/06fd051c-474a-4059-bd57-5b30e5a00322)
 
 <a id="2、使用作战室"></a> 
 ## 2、使用作战室
@@ -220,7 +221,9 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 | 8 | 收集节点 | 剧本执行过程中交互式收集信息 |
 
 如下图：  
-![节点类型](https://github.com/flagify-com/OctoMation/assets/147019236/3e46e791-aa7d-407c-a0d1-69416d1a97f2)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/320c32f6-80c6-4524-b1b0-5ddce5e85d59)
+
 
 <a id="4、节点操作说明"></a> 
 ## 4、节点操作说明
@@ -230,11 +233,13 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 动作节点即在剧本编排中插入应用动作，例如发送消息通知、获取防火墙系统信息、添加白名单等。
 
 1. 新建一个动作节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/02c4931e-afcc-4341-ac81-d81c06113f00)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/7941de03-96df-42bf-a804-30beeac5e6d6)
 
 2. 选择需要添加的应用动作  
 通过关键字搜索应用或者滑动条选择应用，如下图，选择钉钉应用\>\>选择动作：发送消息  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/66407e08-4f12-41be-932f-861948b16d77)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/56175b07-6c6b-4db7-a0d2-9fa1073d2d5d)
 
 3. 配置节点标题、参数、执行资源
 
@@ -242,10 +247,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 节点颜色：颜色主要是在展示的时候使用，例如对一些高危动作，可以用醒目的颜色
 - 输入参数：\*必填项，选择动作的参数，动作的参数通常有四种来源，第一是静态变量，即固定值，第二种来自日志解析出来的通用字段（CEF），第三种来自其他节点的执行结果，第四种是来自环境变量。
 - 执行资源：选择执行动作的资源，部分应用执行资源非必选可根据 "\*" 标识符判断是否为必选参数。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/b574cca2-958b-4e68-9d65-b68e46d75821)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/29bdcd4e-a0ec-4681-9c28-aa08d0e4983c)
 
 注：此处有个隐藏功能，输入参数可以引用前置节点出参或使用通用字段占位符拼接的方式完成，如：通用字段=\>源IP（${CEF.src}） 封禁IP=\>状态码（${node\_dec4...），即表示用执行结果的某一字段加上通用字段中的某一字段拼接而成，但是占位符中的值要是真实存在的。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/2bbededa-f6b8-4461-b550-a296ece5edde)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/fb40547d-96a7-4778-91ef-8060f0cb86fc)
 
 ### 规则节点
 
@@ -255,7 +262,8 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 - 判断结果：0或者1
 
 1. 新建一个规则节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/25860c85-58e1-4aa4-a7f4-a0373c2777a7)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/e80ac1e0-d427-4d83-88d9-467920d33bdc)
 
 2. 配置规则  
 **规则节点支持两种配置模式：**
@@ -271,10 +279,12 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 注：执行结果的数值是必选字段，如果该规则没有命中，默认的执行结果的数值为0。  
 
 5. 专家模式示例：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/02de3c51-7d5b-4688-90a1-a5a2fd788adf)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/62ba4669-7e31-4ca0-8e54-c018b8fb7a23)
 
 6. 简单模式示例：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/4c97d93c-2d18-47cf-95f7-27dcfadc9805)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/035da41f-f51f-4d90-8689-37c30a6eed7c)
 
 7. 专家模式配置条件输出  
 1）条件：规则节点中规则的执行结果，以实现根据规则的执行结果确定执行流程  
@@ -282,25 +292,29 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 3）条件参数：需和规则配置的保持一致  
 4）值类型：需和规则配置的保持一致  
 5）值：需和规则配置的保持一致  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/1eb59a9b-39c3-430d-9bf6-a97a8cb13a14)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/0428611b-b159-42c3-ae88-469f71e7f05b)
 
 8. 简单模式配置条件输出  
 该模式下默认是自动赋值：  
 1）数值=1：表示命中规则输出。  
 2）数值=0：表示没有命中规则输出。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/3fdfe424-1bc8-47a2-9d0d-a088eaf3afea)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/ade9a49c-dda8-417a-81ad-2f5f93690303)
 
 注：简单模式条件标题可双击标题修改配置。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/abbee634-949c-44d0-984d-c1a2ec98db17)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/0550636c-d254-4186-abeb-bb668ef0b3b1)
 
 ### 剧本节点
 剧本编排中支持嵌套其他剧本（子剧本），实现剧本复用，剧本更加简洁，容易维护。  
 1. 新建一个剧本节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/80162e89-7a2c-4c6d-b6b9-fd0af8bce7e7)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/130c2ae8-802c-4b90-aae6-baa6fc464706)
 
 2. 配置剧本  
 剧本入参：标签页可以配置嵌套剧本的入参，参数配置方法与动作节点参数的配置方法一致。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/126bc6a8-8e30-4402-9631-f1e146864b7e)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/8c5399d9-487c-4044-ad0a-2843ceddacaa)
 
 ### 聚合节点
 用于收集前置节点的输入输出参数，输出聚合后的结果。  
