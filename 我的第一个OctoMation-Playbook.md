@@ -4,7 +4,7 @@
 
 这个剧本的逻辑非常简单：只要给Playbook一个输入（IP地址），那么剧本将同时通过两个渠道去查询IP地址的归属地。如果IP归属地属于境外，则发送一条消息到钉钉群组。
 
-![image](https://github.com/flagify-com/OctoMation/assets/146505187/20646490-6890-43f7-87f7-e52efcc96e70)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/4a7946de-095c-4628-86da-8a5b42abd3c5)
 
 
 # 2. 创建剧本草稿
