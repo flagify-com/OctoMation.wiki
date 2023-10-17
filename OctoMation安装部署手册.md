@@ -213,16 +213,17 @@ https://github.com/flagify-com/OctoMation/wiki
 # 首次登录OctoMation
 ## 修改默认密码
 安装完成后，使用web浏览器访问https://<OCTOMATION_SERVER_IP> 进行登录，登录页面如下所示：
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/9482e1a4-fad8-4e1f-b11d-a155c40ceab4)
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/f51e42cd-6103-4dc3-8bd8-353ff6b6fd6a)
 默认管理员账号密码：`admin/octomation`
 为安全起见，系统会强制要求修改密码，按照提示修改后重新登录即可。
 
 ## 导入许可文件
 登录成功后显示如下许可页面
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/6857f948-287f-4d80-a3d2-f2ef6fd593c3)
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/e52cfbc9-57a0-4e14-b656-d96fc037ca89)
 点击右上角的导入License，将申请到的产品许可文件导入后，即可开始使用OctoMation。
 导入成功后页面将显示各个功能的许可信息：
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/01e8f74b-aa15-44f0-a9e0-59abe9d1f73c)
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/6aedd176-6f6d-4f3f-ac10-b233f07114e2)
+
 
 # 激活和导入剧本&应用包
 
@@ -261,11 +262,11 @@ systemctl enable firewalld
 
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/b09649b5-d1be-4459-9cd9-809b9ad5c194)
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/2a76acf3-9e4e-4f13-b809-819b331d31a9)
 
 
 接着显示安装失败
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/f03981b5-4e44-41fd-8417-e2b0fa1c29a9)
+![image](https://github.com/flagify-com/OctoMation/assets/146854783/968f0294-a69c-459d-baa4-719d94691444)
 该问题与代码加密服务有关系，请重新执行安装脚本。
 
 ## Failed to Setup IP tables: Unable to enable SKIP DNAT rule
