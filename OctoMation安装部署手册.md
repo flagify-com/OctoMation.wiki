@@ -161,7 +161,7 @@ docker -v
 # Docker version 24.0.6, build ed223bc
 # 设置docker服务开机自启,并启动docker服务
 systemctl start docker
-systemctl enable docker.service
+systemctl enable docker
 
 ### Docker Compose
 # 原始安装
