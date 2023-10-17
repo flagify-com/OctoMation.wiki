@@ -9,6 +9,7 @@
   - [用户手册](OctoMation用户手册)
   - [应用开发](OctoMation应用开发手册)
   - [运维手册](OctoMation运维手册)
+  - [疑难杂症](OctoMation疑难杂症)
 
 - 其它
   - [社区应用APP项目](https://github.com/flagify-com/OctoMationApps)
