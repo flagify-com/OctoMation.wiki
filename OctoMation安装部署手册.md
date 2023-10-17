@@ -263,8 +263,6 @@ systemctl enable firewalld
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/2a76acf3-9e4e-4f13-b809-819b331d31a9)
-
-
 接着显示安装失败
 ![image](https://github.com/flagify-com/OctoMation/assets/146854783/968f0294-a69c-459d-baa4-719d94691444)
 该问题与代码加密服务有关系，请重新执行安装脚本。
