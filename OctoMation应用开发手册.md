@@ -21,8 +21,7 @@ OctoMation 为用户与第三方设备、平台等协作提供了一个运行环
 ### 应用执行逻辑
 OctoMation剧本调度引擎会根据剧本逻辑，向执行引擎发送指令，启动某个指定的Python应用APP，同时向该应用传递执行参数和设备资源信息，从完成动作执行，并获取执行结果。
 
-![image](https://github.com/flagify-com/OctoMation/assets/146505187/e7f1a690-124d-40b9-aa45-cb8b456fdd37)
-
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/3c429c99-986e-40eb-8b86-e09267141f56)
 ### 应用输出逻辑
 
 应用APP根据入参和设备信息，调用目标设备资源，执行动作，并获取结果。默认结果为JSON格式，可以根据需要参照模板定义，进行输出渲染。
@@ -328,24 +327,27 @@ def out_list(params, assets, context_info):
 
 > 如果上传成功，则会显示 `上传成功` 的字样
 
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/e86711e0-e632-4ec4-8dd4-df8d81b1a8ce)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/14aaa5ca-1a22-4fcc-b819-accaba342ee2)
 
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/434fe666-ea6d-424c-b3f6-7552bd403939)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/03a7753a-458b-49c6-a885-0adc888b276b)
 
 
 #### 测试
 
 如果应用存在资源， 则需要点击应用 - 切换到资源 - 新建 ， 对资源进行配置， 配置完成后点击保存即可。
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/e86e6b1b-9b5f-4f47-9549-8c08c1255db5)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/94ca9e5b-4e8c-4111-a2c7-5fab5c36cd35)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/dad9bd0e-14c9-4606-9727-775d54f6d3c5)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/45a740c8-579d-4f8a-a0c2-a9079673efae)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/4850e86f-7002-4286-8a04-bb83b793d832)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/519f7849-2162-4a96-8fcd-0bfb6ec7b95a)
 
 进入到作战室 - 执行动作 - 选择上传的应用 - 选择要执行的动作 - 配置好参数（如果存在）- 点击立即执行。
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/72d4323f-70b7-4024-8280-94a762640c13)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/5a001625-0a9f-479b-8027-529dc37f43ab)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/a3e155db-3a89-4f9e-ba9b-6e177786912c)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/8b563e0b-95fe-4a02-bcc4-3a20ea7d417d)
-![image](https://github.com/flagify-com/OctoMation/assets/108713091/618149a2-4293-435c-8e13-a6b9eff68f8a)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/4ebda5fb-c25b-47d7-b578-e32fb5888f2a)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/6e58e39c-cd24-46c5-9664-37c04474c549)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/693f9e30-a8f7-4ace-93d5-e2eb1d3bebd2)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/070f0db1-5151-4ce1-9b91-54b21c3413bd)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/8adf96f9-e3a9-4409-83ed-66d69d81dacd)
+
 
 ### 应用生成器
 
