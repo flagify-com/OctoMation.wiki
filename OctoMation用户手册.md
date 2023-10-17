@@ -324,13 +324,15 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 2. 配置聚合参数
 * 条件标题：\*必填项，聚合信息描述。
 * 选择聚合参数：前置节点的入参和出参都可以作为聚合参数  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/7d495da4-28ff-4a78-93e4-f88e1f6d8be0)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/0f854855-e1c1-417f-85ce-0492eba110ad)
 
 ### 审批节点
 剧本逻辑设计中，如果业务管理需求或执行高风险操作，可以添加人工审批节点，审批完成后再执行后续动作，例如执行封禁IP前需要进行安全人员审批确认。
 
 1. 新建一个审批节点  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/85eab152-6af8-45db-b5fb-c94a615fe5fc)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/d1eb4b50-2666-4d8a-975c-1c2c7ae4ca97)
 
 2. 配置审批
 
@@ -338,7 +340,7 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 2). 审批人员：审批人员按需求可多选。
 3). 过期时间：从审批节点开始执行计时，超过过期时间，审批失效，审批节点后面的节点将不再执行。
 4). 是否通知：可通过发送消息的动作应用对审批人进行通知，如：微信，钉钉，邮件，飞书等。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/97c48c39-e0e2-4896-8118-f0cb8ee9b39e)
+
 
 1. 外链审批  
 **注**_配置外链审批前需要确保已经配置了“外链地址”，菜单路径：【系统配置】|【系统设置】，配置“外链地址”：设置为OctoMation服务器的IP地址和端口）_
@@ -346,10 +348,9 @@ OctoMation内置的编排工具支持多种节点类型，支持规则判断、�
 审批方式支持登录OctoMation系统进行审批，同时也支持系统发送外部链接给审批人员，审批人员可通过外部链接完成审批。  
 
 配置方式：通知动作内容取值\>\>执行外部链接\>\>保存完成配置。  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/e66fa218-ef7e-489b-98bd-b28475633950)
+
 
 以钉钉通知为例，执行效果如下：  
-![image](https://github.com/flagify-com/OctoMation/assets/147019236/986e4a54-95e8-4c46-bdc8-73aa798f2ef8)
 
 ### 虚拟节点
 剧本逻辑设计中，如果部分数据无法从线上获取，可以采用虚拟节点的人工提供数据，当执行到虚拟节点时，系统会通知相关执行人员处置，填写表单数据，执行人员可同意或者拒绝执行该类事件并备注原因。
