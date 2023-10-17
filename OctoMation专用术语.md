@@ -11,7 +11,7 @@
   - 0个或者多个嵌套的子剧本
 - 剧本结束节点
 
-<img width="1330" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/064db8e5-ede6-40c4-b61a-398a209e7e3b">
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/0f2ee5df-b842-463b-922e-36885930a6fd)
 
 **附加描述：**
 - 剧本可以有0个或者多个入参数
@@ -40,17 +40,17 @@
   - 查询一个域名的情报分析结果
   - 查询制定HASH值的威胁信誉度评分
   - ……
-<img width="1263" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/43281fea-5c32-4c1f-84e1-eb42d416b16b">
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/ea3c740c-11ac-42d9-88b5-6d974c9a423d)
 
 
 每个设备通常都有对应的配置参数，如：IP、URL、用户名、密码、API KEY等。
 
-<img width="854" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/9856ab86-df72-4812-8a0c-e060eda178fa">
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/dc3b7bcc-57f1-4946-b941-cac7a6d38b13)
 
 针对每个应用可以创建和绑定多个资源（设备），例如：钉钉应用可以支持绑定多个钉钉群，Fortigate防火墙可以绑定企业内部多个防火墙设备。
-<img width="1265" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/7fca0677-7b93-490c-af70-9811dee5d06f">
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/a534207b-8294-44e0-bc60-5957b768df95)
 
-<img width="776" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/e42652aa-d5c7-40a2-8bfd-157e8e1d2435">
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/254e2f8c-df51-497d-aab4-16e8704836dd)
 
 
 # 执行引擎
@@ -61,13 +61,16 @@
 每一个事件都有一个对应的沟通频道——作战室。
 
 OctoMation是面向事件的编排自动化产品，当收到外部系统发来的事件时，会先对事件文本进行格式化并识别出是何种事件类型，然后执行该事件类型所绑定的剧本。
-![image](https://github.com/flagify-com/OctoMation/assets/146505187/4dc5d54b-a31a-4e70-bd07-5c851816ee23)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/5543afce-9ef0-4d9c-b753-a1a6c62bf9d8)
 
 每一个进入系统的事件，都会在事件列表中展示，同时每一个事件都有一个对应的沟通频道——事件作战室。
-<img width="1267" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/aac0de5f-e388-4f18-901a-19d150e90494">
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/f7eb6912-619e-4d88-bb8a-22b4186048e4)
 
 用户可以在作战室中：针对当前事件进行协同沟通处置，执行剧本或动作，邀请其他人员参加……
-<img width="1435" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146505187/fec22e21-78b6-4890-aa54-27e8e1c789ac">
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/850f7bfa-0cc4-4daa-be74-22b38f183980)
 
 # CEF
 
