@@ -86,7 +86,8 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 ## 查看组件运行情况
 
 进入Web管理页面，点击“系统配置——系统状态”，可查看当前各个组件的运行情况：
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/c80564e0-eddc-44c8-9d2f-4ec730b6adf5)
+
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/3baa690e-60c8-4a9f-ae8d-55825e51adb3)
 
 # JVM大小调整
 为提升系统性能，可根据服务器物理内存大小调整OctoMation各个服务的JVM大小。
@@ -102,8 +103,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 2）根据需求修改mgmt容器的内存限制大小为： 4096M（这个值需要比jvm参数要大一个量级）
 
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/5dc4a570-75d1-4179-9099-a962a5ebc138)
-
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/296497c7-7354-4a84-b378-b6834bf4995e)
 
 2、修改mgmt服务JVM的启动参数
 
@@ -137,15 +137,13 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
     docker exec -it shakespeare-mgmt /bin/bash
     ps -ef|grep mgmt
 
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/5a4a024b-1610-4070-bd2c-2cce0dbccb57)
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/f57e8c89-8e19-430f-b5a3-4e71d856f0dc)
 
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/93651c44-2ddf-453f-8bde-71315bb24955)
-
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/d83883f7-d755-48d2-af23-2f8f07734869)
 
 # 审计日志查看
 进入Web管理页面，点击“系统配置——审计日志”，可查看当前系统审计日志，如用户登入登出、配置修改等。
-![image](https://github.com/flagify-com/OctoMation/assets/146854783/28d2debb-1726-4c12-aa6a-a8a1cbe854b1)
-
+![image](https://github.com/flagify-com/OctoMation/assets/146505187/8c91ed70-3bb8-4c18-a141-31572cdb2ae6)
 
 # OctoMation服务卸载
 
@@ -157,7 +155,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 |------	| ----:	|:-------:	|:---------	|-----:	|
 | TCP  	|  80 	| 0.0.0.0 	| HTTP访问,自动跳转到HTTPS 	|      	|
 | TCP  	|  443 	| 0.0.0.0 	| HTTPS访问 	|      	|
-| TCP  	|  22  	| 0.0.0.0 	|  SSH访问  	|      	|
+| TCP  	|  22  	| 0.0.0.0 	| SSH访问  	|      	|
 | TCP  	|  9092	| 0.0.0.0 	| kafka方式接入事件|      	|
 | UDP  	|  31514| 0.0.0.0 	| syslog方式接入事件|      	|
 
