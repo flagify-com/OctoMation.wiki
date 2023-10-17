@@ -356,7 +356,7 @@ def out_list(params, assets, context_info):
 
 `应用生成器`使用视频
 
-https://github.com/flagify-com/OctoMation/assets/108713091/3f8b0e7e-a407-4f88-b550-22934406014f
+https://github.com/flagify-com/OctoMation/assets/146501890/a7c37ddd-2959-4527-8ee1-b77c7e1813f5
 
 
 ### 别忘了单元测试
