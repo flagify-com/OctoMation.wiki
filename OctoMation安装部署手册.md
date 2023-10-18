@@ -166,20 +166,7 @@ systemctl start docker
 systemctl enable docker
 ```
 
-可选：如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
-执行`ls /etc/systemd/system/docker.service`或者`ls /usr/lib/systemd/system/docker.service`判断docker服务路径是否存在，如果存在则执行对应的脚本：
 
-```bash
-sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
-systemctl daemon-reload
-systemctl restart docker
-```
-或者
-```bash
-sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /usr/lib/systemd/system/docker.service
-systemctl daemon-reload
-systemctl restart docker
-```
 ### 安装 Docker Compose
 
 Root身份执行:
