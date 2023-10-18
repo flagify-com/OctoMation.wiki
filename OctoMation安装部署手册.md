@@ -13,7 +13,8 @@
   - [方案二：脚本，在线安装（需满足环境配置）](#方案二脚本在线安装需满足环境配置)
     - [更新系统并安装关键组件](#更新系统并安装关键组件)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
-    - [安装 Docker \& Docker Compose](#安装-docker--docker-compose)
+    - [安装 Docker](#安装-docker)
+    - [安装 Docker Compose](#安装-docker-compose)
     - [下载并执行安装脚本](#下载并执行安装脚本-1)
 - [首次登录OctoMation](#首次登录octomation)
   - [修改默认密码](#修改默认密码)
@@ -40,7 +41,7 @@
 ## 操作系统及软件要求
 * 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
-* Docker-compose版本：v1.29.0
+* Docker-compose版本：v1.29.2
 * `swap`分区空间不少于8GB
 * 系统防火墙`firewalld`需要处于运行状态
 
@@ -149,29 +150,20 @@ systemctl enable firewalld
 firewall-cmd --state
 ```
 
-### 安装 Docker & Docker Compose
+### 安装 Docker
+
+Root身份执行:
 
 ```bash
-# Root身份执行
-
-### Docker
+### Docker使用阿里云镜像加速（可选）
 yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo 
 yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 docker -v
 # Docker version 24.0.6, build ed223bc
-# 设置docker服务开机自启,并启动docker服务
+
+# 启动docker服务，并设置docker服务开机自启。
 systemctl start docker
 systemctl enable docker
-
-### Docker Compose
-# 原始安装
-# curl -L https://github.com/docker/compose/releases/download/1.29.0/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
-# CN加速
-curl -L https://ghproxy.com/https://github.com/docker/compose/releases/download/1.29.0/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
-chmod +x /usr/local/bin/docker-compose 
-docker-compose -v
-#Docker Compose version v1.29.0
-
 ```
 
 可选：如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区,比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
@@ -180,6 +172,22 @@ docker-compose -v
 sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
 systemctl daemon-reload
 systemctl restart docker
+```
+
+### 安装 Docker Compose
+
+Root身份执行:
+```bash
+# 原始安装
+# curl -L https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
+# chmod +x /usr/local/bin/docker-compose && \
+# docker-compose -v
+
+# CN加速
+curl -L https://ghproxy.com/https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose && \
+chmod +x /usr/local/bin/docker-compose && \
+docker-compose -v
+#Docker Compose version v1.29.2
 ```
 
 ### 下载并执行安装脚本
