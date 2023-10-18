@@ -42,7 +42,7 @@
 ## 操作系统及软件要求
 * 操作系统：**Redhat/Centos 7.8+**
 * Docker版本：不低于20.10.12
-* Docker-compose版本：v1.29.2
+* Docker-compose版本：1.29.2（最优）
 * `swap`分区空间不少于8GB
 * 系统防火墙`firewalld`需要处于运行状态
 
