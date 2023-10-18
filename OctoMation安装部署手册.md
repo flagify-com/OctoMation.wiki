@@ -83,6 +83,7 @@ tmpfs           5.0M     0  5.0M   0% /run/lock
 /dev/vda2       197M  6.1M  191M   4% /boot/efi
 tmpfs           729M  4.0K  729M   1% /run/user/1000
 ```
+如果您希望将OctoMation安装到其它分区，请参考：[/opt所在分区空间不够，自定义安装目录](#opt所在分区空间不够自定义安装目录)，并在正式运行安装脚本前进行目录指定。
 
 ### 检查Swap空间
 
@@ -267,11 +268,14 @@ sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /usr/
 systemctl daemon-reload
 systemctl restart docker
 ```
+
 执行安装脚本时可加-i参数指定其他安装目录如：`/home/octomation`。
 ```bash
 mkdir /home/octomation
 octomation_community_docker_install_<version>.sh -i /home/octomation
 ```
+
+返回[环境检查](#环境检查)。
 
 ## 安装时未开启防火墙服务，导致安装失败
 如安装时未开启防火墙服务，执行安装脚本将出现如下提示：
