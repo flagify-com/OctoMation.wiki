@@ -240,9 +240,21 @@ bash <(curl -sSL https://linuxmirrors.cn/main.sh)
 ```
 
 ## /opt所在分区空间不够，自定义安装目录
-OctoMation默认安装在/opt目录，如果所属磁盘空间不足，执行安装脚本时可加-i参数指定其他安装目录。
-例如：
+如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区(默认安装在/opt目录),比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
+执行`ls /etc/systemd/system/docker.service`或者`ls /usr/lib/systemd/system/docker.service`判断docker服务路径是否存在，如果存在则执行对应的脚本：
 
+```bash
+sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
+systemctl daemon-reload
+systemctl restart docker
+```
+或者
+```bash
+sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /usr/lib/systemd/system/docker.service
+systemctl daemon-reload
+systemctl restart docker
+```
+执行安装脚本时可加-i参数指定其他安装目录如：`/home/octomation`。
 ```bash
 mkdir /home/octomation
 octomation_community_docker_install_1.0.0.sh -i /home/octomation
