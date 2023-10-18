@@ -321,4 +321,5 @@ vm.swappiness = 1
 
 # 其它
 - 鸣谢[GitHub Proxy代理加速](https://ghproxy.com/)：GitHub 文件 , Releases , archive , gist , raw.githubusercontent.com 文件代理加速下载服务.
+- 鸣谢[阿里巴巴开源镜像站](https://developer.aliyun.com/mirror/)
 - 阿里云CentOS 7.8、腾讯云CentOS 7.9已经充分验证
