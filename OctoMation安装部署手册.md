@@ -189,12 +189,12 @@ docker-compose -v
 
 ```bash
 # ghproxy.com网络加速版（推荐CN用户使用）
-curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
+curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_<version>.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
 # # 默认安装(GitHub原始地址)
-# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
+# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_<version>.sh && \
 # chmod +x octomation_install.sh && \
 # ./octomation_install.sh
 ```
@@ -244,12 +244,14 @@ bash <(curl -sSL https://linuxmirrors.cn/main.sh)
 执行`ls /etc/systemd/system/docker.service`或者`ls /usr/lib/systemd/system/docker.service`判断docker服务路径是否存在，如果存在则执行对应的脚本：
 
 ```bash
+mkdir -p /home/octomation/docker_data
 sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /etc/systemd/system/docker.service
 systemctl daemon-reload
 systemctl restart docker
 ```
 或者
 ```bash
+mkdir -p /home/octomation/docker_data
 sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /usr/lib/systemd/system/docker.service
 systemctl daemon-reload
 systemctl restart docker
@@ -257,7 +259,7 @@ systemctl restart docker
 执行安装脚本时可加-i参数指定其他安装目录如：`/home/octomation`。
 ```bash
 mkdir /home/octomation
-octomation_community_docker_install_1.0.0.sh -i /home/octomation
+octomation_community_docker_install_<version>.sh -i /home/octomation
 ```
 
 ## 安装时未开启防火墙服务，导致安装失败
