@@ -64,9 +64,10 @@
 执行`cat /etc/redhat-release`查看操作系统版本，确保7.8以上
 
 ```bash
-cat /etc/redhat-release 
+cat /etc/redhat-release
 # CentOS Linux release 7.9.2009 (Core)
 ```
+>  如果命令无效果，请尝试[更过CentOS版本查看方法](https://blog.csdn.net/GGxiaobai/article/details/53505029)
 
 ### 查看磁盘空间使用情况
 
