@@ -40,7 +40,7 @@
 ## 操作系统及软件要求
 * 操作系统：**Redhat/Centos 7.x/8.X**
 * Docker版本：不低于20.10.12
-* Docker-compose版本：不低于1.29.2
+* Docker-compose版本：v1.29.0
 * `swap`分区空间不少于8GB
 * 系统防火墙`firewalld`需要处于运行状态
 
@@ -165,12 +165,12 @@ systemctl enable docker
 
 ### Docker Compose
 # 原始安装
-# curl -L https://github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+# curl -L https://github.com/docker/compose/releases/download/1.29.0/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
 # CN加速
-curl -L https://ghproxy.com/github.com/docker/compose/releases/download/v2.20.2/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+curl -L https://ghproxy.com/https://github.com/docker/compose/releases/download/1.29.0/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
 chmod +x /usr/local/bin/docker-compose 
 docker-compose -v
-#Docker Compose version v2.20.2
+#Docker Compose version v1.29.0
 
 ```
 
