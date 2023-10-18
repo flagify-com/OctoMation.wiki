@@ -195,18 +195,15 @@ docker-compose -v
 下载[OctoMation安装文件octomation_community_docker_install_<version>.sh](https://github.com/flagify-com/OctoMation/blob/6c0317e38cf5b97daf323d034ccd7057684b3fd0/octomation_community_docker_install_1.0.0.sh)到目标服务器，以`root`身份执行安装：
 
 ```bash
-# 网络加速版（推荐CN用户使用）
+# ghproxy.com网络加速版（推荐CN用户使用）
 curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
-# 默认安装(GitHub原始地址)
-curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
-chmod +x octomation_install.sh && \
-./octomation_install.sh
-
-
-
+# # 默认安装(GitHub原始地址)
+# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
+# chmod +x octomation_install.sh && \
+# ./octomation_install.sh
 ```
 
 耐心等待，直到您看到OctoMation安装成功！中间如果因为其他问题出错，可以重新运行安装脚本。
