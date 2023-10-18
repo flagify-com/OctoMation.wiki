@@ -30,7 +30,7 @@ OctoMation剧本调度引擎会根据剧本逻辑，向执行引擎发送指令�
 
 ### 目录结构
 
-以下是 一个标准的OctoMation `Python` 应用的工程目录结构:
+以下是一个标准的OctoMation `Python` 应用的工程目录结构:
 
 ```
 |-- shakespeare-app-helloworld
