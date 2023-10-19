@@ -201,12 +201,12 @@ docker-compose -v
 
 ```bash
 # ghproxy.com网络加速版（推荐CN用户使用）
-curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_<version>.sh && \
+curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
 # # 默认安装(GitHub原始地址)
-# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_<version>.sh && \
+# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.0.0.sh && \
 # chmod +x octomation_install.sh && \
 # ./octomation_install.sh
 ```
