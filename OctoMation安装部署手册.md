@@ -106,11 +106,7 @@ Swap:          8.0G          0B        8.0G
 [root@iZj6ce5tnbjr6kx5xz180xZ ~]# firewall-cmd --state
 running
 ```
-
-如果没有启用，请自行安装`firewalld`并启用。
-
-> 注意，启动防火墙前，别忘了开放SSH端口，防止自己掉线！
-
+如果fiewalld没有正常运行，请参考:[安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)。
 
 # 安装步骤
 
@@ -122,11 +118,7 @@ running
 
 ### 启动防火墙firewalld
 
-```bash
-systemctl start firewalld
-systemctl enable firewalld
-firewall-cmd --state
-```
+请参考:[安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)。
 
 ### 下载并执行安装脚本
 
@@ -156,12 +148,7 @@ yum install yum-utils screen -y
 
 ### 启动防火墙firewalld
 
-```bash
-firewall-cmd --state
-systemctl start firewalld
-systemctl enable firewalld
-firewall-cmd --state
-```
+请参考:[安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)。
 
 ### 安装 Docker
 
@@ -283,12 +270,18 @@ octomation_community_docker_install_<version>.sh -i /home/octomation
 
 <img width="1115" alt="image" src="https://github.com/flagify-com/OctoMation/assets/146501890/68e237c3-d056-4cc6-80ba-df0a3ba2a0f7">
 
-执行如下命令开启防火墙后，重新执行安装脚本即可。
+执行如下命令开启防火墙`firewalld`后，重新执行安装脚本即可。
 
 ```bash
+firewall-cmd --state
 systemctl start firewalld
 systemctl enable firewalld
+firewall-cmd --state
 ```
+
+> 注意，启动防火墙前，别忘了开放SSH端口，防止自己掉线！系统默认是开放的。
+
+返回[环境检查](#环境检查)。
 
 ## shakespeare-executor启动较慢，之后显示安装失败错误信息
 安装过程中shakespeare-executor服务启动时间较长，如下图所示
