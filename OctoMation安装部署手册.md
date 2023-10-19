@@ -28,6 +28,7 @@
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
   - [为云主机创建Swap分区](#为云主机创建swap分区)
+- [已经验证的安装环境](#已经验证的安装环境)
 - [其它](#其它)
 
 ***别着急，请耐心并仔细地看完文档再动手！***
@@ -340,6 +341,18 @@ vm.swappiness = 1
 修改完成后，执行命令`sysctl -p`查看结果。
 
 返回[环境检查](#环境检查)
+
+# 已经验证的安装环境
+
+持续更新请参考：[OctoMation环境跟踪记录](https://github.com/orgs/flagify-com/discussions/20)。经过人肉测试，以下环境安装部署OctoMation正常，供参考：
+
+| 平台  | 操作系统            | CPU | 内存  | 磁盘   | Docker | Docker Compose | 其它 |
+|-----|-----------------|-----|-----|------|--------|----------------|----|
+| 华为云 | CentOS 8.5.2111 | 2C  | 8GB | 80GB | 24.0.6 | 1.29.2         | /  |
+| 阿里云 | CentOS 7.8.2003 | 2C  | 8GB | 80GB | 24.0.6 | 1.29.2         | /  |
+| 腾讯云 | CentOS 7.9.2009| 2C  | 8GB | 80GB | 24.0.6 | 1.29.2         | /  |
+
+**以上环境仅仅是为了验证OctoMation可以安装部署，实际在使用过程中务必提高资源配额以满足生产使用需求**
 
 # 其它
 - 鸣谢[GitHub Proxy代理加速](https://ghproxy.com/)：GitHub 文件 , Releases , archive , gist , raw.githubusercontent.com 文件代理加速下载服务.
