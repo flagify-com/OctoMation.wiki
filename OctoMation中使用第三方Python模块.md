@@ -3,8 +3,9 @@ OctoMation内置了丰富的python模块供应用调用，可以在系统状态�
 ### **如果应用开发需要的模块系统没有内置该如何处理呢？**
 # 1. 在容器内安装模块
  **1. 进入Python服务容器**
- > `docker exec -it shakespeare-java-exe-python /bin/bash`
-** 2. 在容器内安装模块**
+ > `docker exec -it shakespeare-java-exe-python /bin/bash`  
+
+**2. 在容器内安装模块**
  > `pip install 模块名`
 # 2. 通过wheel在代码内自动安装
 **1. 下载对应的whl文件，并放到应用目录中**
