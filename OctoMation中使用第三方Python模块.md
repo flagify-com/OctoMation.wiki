@@ -14,7 +14,7 @@ OctoMation内置了丰富的python模块供应用调用，可以在系统状态�
 
 **2. init对象或者函数使用时，初始化模块导入 ，如：**   
 
- `  
+  
 
     def __init__(self, det: bool = False):
         try:
@@ -25,7 +25,6 @@ OctoMation内置了丰富的python模块供应用调用，可以在系统状态�
                 "onnxruntime-1.1.0-cp36-cp36m-manylinux1_x86_64.whl"
             )
             os.system(f"source /etc/profile; pip install {model_filename}")
-            import onnxruntime
-`  
+
 
 _如果whl文件与python文件不在同一目录时，`os.path.abspath(__file__)`需要变成相对于当前python文件的实际路径_
