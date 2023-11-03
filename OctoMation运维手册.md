@@ -18,19 +18,20 @@
   - [重置admin密码](#重置admin密码)
 
 # 容器说明
-OctoMation使用容器方式部署运行，每个服务组件对应一个容器。
-容器名（服务名）列表：
-* shakespeare-static
-* shakespeare-action
-* shakespeare-rule-mgmt
-* shakespeare-pre
-* shakespeare-executor
-* shakespeare-mgmt
-* shakespeare-zookeeper
-* shakespeare-kafka
-* shakespeare-es
-* shakespeare-mariadb
-* shakespeare-java-exe-python
+OctoMation使用容器方式部署运行，每个服务组件对应一个容器。容器名（服务名）列表：
+
+|  镜像 | 容器名称 | 备注 |
+| ------ | ------- | -- |
+|table wuzhizhineng/shakespeare-static:1.0.0_community|shakespeare-static|/|
+|table wuzhizhineng/shakespeare-executor:1.0.0_community|shakespeare-executor|/|
+|table wuzhizhineng/shakespeare-pre:1.0.0_community|shakespeare-pre|前置引擎|
+|table wuzhizhineng/shakespeare-action:1.0.0_community|shakespeare-action|执行引擎|
+|table wuzhizhineng/shakespeare-mgmt:1.0.0_community|shakespeare-mgmt|mgmt|
+|table wuzhizhineng/shakespeare-rule-mgmt:1.0.0_community|shakespeare-rule-mgmt|规则引擎|
+|table wuzhizhineng/shakespeare-kafka:1.0.0|hg_kafka|消息队列Kafka|
+|table wuzhizhineng/shakespeare-es:1.0.0|hg_es|ES数据库|
+|table wuzhizhineng/shakespeare-mariadb:1.0.0|hg_db|Maria数据库|
+|table wuzhizhineng/shakespeare-zookeeper:1.0.0|hg_zk|ZooKeeper|
 
 # 容器管理
 查看容器镜像：
@@ -202,8 +203,7 @@ echo $v11
 ```
 `exit`退出mgmt容器，进入mysql容器，重置密码
 ```bash
-docker exec -it shakespeare-mariadb /bin/bash
-# docker exec -it hg_db /bin/bash
+docker exec -it hg_db /bin/bash
 # 此处v1\v2\v11填写上一步获取到的返回值！！！
 v1="***替换成上一步内容***"
 v2="xxx替换成上一步内容xxx"
