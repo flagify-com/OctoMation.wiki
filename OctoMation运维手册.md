@@ -204,6 +204,7 @@ echo $v11
 ```bash
 docker exec -it shakespeare-mariadb /bin/bash
 # docker exec -it hg_db /bin/bash
+# 此处v1\v2\v11填写上一步获取到的返回值！！！
 v1="******"
 v2="xxxxxx"
 v11="~~~~~~"
