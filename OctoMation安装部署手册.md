@@ -55,6 +55,8 @@
 
 ## 网络要求
 
+<font color="red">请勿使用DHCP分配的IP地址，静态IP！静态IP！静态IP！</font>
+
 因安装过程需要从互联网源服务器获取容器镜像等文件，请确保安装的主机能够访问互联网。
 
 > 💡为保证安装过程顺利，强烈建议CN用户使用国内镜像源(yum、docker等)进行安装。
@@ -156,6 +158,15 @@ yum install yum-utils screen -y
 以下所有动作建议在screen窗口操作。
 
 ### 启动防火墙firewalld
+
+确保firewalld运行，再执行一次吧！
+
+```bash
+# Root身份执行
+systemctl start firewalld
+systemctl enable firewalld
+
+```
 
 请参考:[安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)。
 
