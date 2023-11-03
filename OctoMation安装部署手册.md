@@ -11,10 +11,12 @@
   - [方案一：大文件，离线安装（推荐优选）](#方案一大文件离线安装推荐优选)
     - [启动防火墙firewalld](#启动防火墙firewalld)
     - [下载并执行安装脚本](#下载并执行安装脚本)
-  - [方案二：脚本，在线安装（需满足环境配置）](#方案二脚本在线安装需满足环境配置)
+  - [方案二：脚本，在线安装（需满足安装环境和配置要求）](#方案二脚本在线安装需满足安装环境和配置要求)
+    - [更换CentOS YUM安装源镜像（推荐CN用户执行）](#更换centos-yum安装源镜像推荐cn用户执行)
     - [更新系统并安装关键组件](#更新系统并安装关键组件)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
     - [安装 Docker](#安装-docker)
+    - [设置Docker pull镜像源（推荐CN用户执行）](#设置docker-pull镜像源推荐cn用户执行)
     - [安装 Docker Compose](#安装-docker-compose)
     - [下载并执行安装脚本](#下载并执行安装脚本-1)
 - [首次登录OctoMation](#首次登录octomation)
@@ -22,7 +24,6 @@
   - [导入许可文件](#导入许可文件)
 - [激活和导入剧本\&应用包](#激活和导入剧本应用包)
 - [安装部署常见问题](#安装部署常见问题)
-  - [如何更换CentOS Yum安装源为国内服务器](#如何更换centos-yum安装源为国内服务器)
   - [/opt所在分区空间不够，自定义安装目录](#opt所在分区空间不够自定义安装目录)
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
@@ -133,7 +134,15 @@ chmod +x octomation_community_docker_install_offline_<VERSION>.sh
 
 ```
 
-## 方案二：脚本，在线安装（需满足环境配置）
+## 方案二：脚本，在线安装（需满足安装环境和配置要求）
+
+### 更换CentOS YUM安装源镜像（推荐CN用户执行）
+
+推荐Github项目[LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) -- GNU/Linux 一键更换系统软件源脚本，使用方法：
+
+```bash
+bash <(curl -sSL https://linuxmirrors.cn/main.sh)
+```
 
 ### 更新系统并安装关键组件
 
@@ -166,6 +175,21 @@ systemctl start docker
 systemctl enable docker
 ```
 
+### 设置Docker pull镜像源（推荐CN用户执行）
+
+Root身份修改或创建docker配置文件`/etc/docker/daemon.json`，增加国内镜像源：
+
+```json
+{
+  "registry-mirrors": [
+    "https://docker.nju.edu.cn",
+    "https://docker.mirrors.sjtug.sjtu.edu.cn",
+    "https://dockerproxy.com",
+    "https://docker.m.daocloud.io",
+    "https://hub-mirror.c.163.com"
+  ]
+}
+```
 
 ### 安装 Docker Compose
 
@@ -182,6 +206,9 @@ chmod +x /usr/local/bin/docker-compose && \
 docker-compose -v
 #Docker Compose version v1.29.2
 ```
+如果出现：`bash: docker-compose: command not found`，请将`/usr/local/bin`加入到环境变量**PATH**中。操作方法：
+1. 增加`export PATH=$PATH:/usr/local/bin`到`/etc/profile`
+2. 执行命令`source /etc/profile`
 
 ### 下载并执行安装脚本
 
@@ -231,13 +258,6 @@ https://github.com/flagify-com/OctoMation/wiki
 
 
 # 安装部署常见问题
-## 如何更换CentOS Yum安装源为国内服务器
-
-推荐Github项目[LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) -- GNU/Linux 一键更换系统软件源脚本，使用方法：
-
-```bash
-bash <(curl -sSL https://linuxmirrors.cn/main.sh)
-```
 
 ## /opt所在分区空间不够，自定义安装目录
 如果您的服务器磁盘分区中根分区磁盘空间不是很大,需要将octomation安装在其他磁盘空间更大的分区(默认安装在/opt目录),比如`/home/octomation`目录，那需要设置一下docker服务的数据存储路径。
