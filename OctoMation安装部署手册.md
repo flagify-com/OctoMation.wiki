@@ -13,7 +13,7 @@
     - [下载并执行安装脚本](#下载并执行安装脚本)
   - [方案二：脚本，在线安装（需满足安装环境和配置要求）](#方案二脚本在线安装需满足安装环境和配置要求)
     - [更换CentOS YUM安装源镜像（推荐CN用户执行）](#更换centos-yum安装源镜像推荐cn用户执行)
-    - [更新系统并安装关键组件](#更新系统并安装关键组件)
+    - [安装关键组件](#安装关键组件)
     - [启动防火墙firewalld](#启动防火墙firewalld-1)
     - [安装 Docker](#安装-docker)
     - [设置Docker pull镜像源（推荐CN用户执行）](#设置docker-pull镜像源推荐cn用户执行)
@@ -144,13 +144,13 @@ chmod +x octomation_community_docker_install_offline_<VERSION>.sh
 
 ```bash
 bash <(curl -sSL https://linuxmirrors.cn/main.sh)
+# 配置过程请：不要选择关闭防火墙
 ```
 
-### 更新系统并安装关键组件
+### 安装关键组件
 
 ```bash
 # Root身份执行
-yum update -y
 yum install yum-utils screen -y
 
 ```
