@@ -205,9 +205,9 @@ echo $v11
 docker exec -it shakespeare-mariadb /bin/bash
 # docker exec -it hg_db /bin/bash
 # 此处v1\v2\v11填写上一步获取到的返回值！！！
-v1="******"
-v2="xxxxxx"
-v11="~~~~~~"
+v1="***替换成上一步内容***"
+v2="xxx替换成上一步内容xxx"
+v11="~~替换成上一步内容~~~"
 mysql -hmysql.sp.com -u"${v2}" -p"?^^${v11}1w"  shakespeare_ae -e "update user_info set forbidden=0 ,password_error_times=0,password='dd7978182f4eda08fa1b34012e1bdc17' where username='admin' and etype=0;"
 ```
 `exit`退出数据库容器。
