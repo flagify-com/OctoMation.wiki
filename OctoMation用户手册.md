@@ -147,7 +147,7 @@ OctoMation系统通过应用（APP）插件方式与第三方系统进行集成�
 
 ### 事件接入的方式
 
-目前OctoMation产品支持以Syslog、Kafka消息队列的方式接收外部事件的输入。  
+目前OctoMation产品支持以Syslog(默认端口31514)、Kafka消息队列(默认端口9092)的方式接收外部事件的输入。  
 
 ℹ️ 如果您的系统不支持Syslog或者Kafka消息队列外发事件，那么我们推荐：  
 
