@@ -22,16 +22,16 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 |  镜像 | 容器名称 | 备注 |
 | ------ | ------- | -- |
-|table wuzhizhineng/shakespeare-static:1.0.0_community|shakespeare-static|/|
-|table wuzhizhineng/shakespeare-executor:1.0.0_community|shakespeare-executor|/|
-|table wuzhizhineng/shakespeare-pre:1.0.0_community|shakespeare-pre|前置引擎|
-|table wuzhizhineng/shakespeare-action:1.0.0_community|shakespeare-action|执行引擎|
-|table wuzhizhineng/shakespeare-mgmt:1.0.0_community|shakespeare-mgmt|mgmt|
-|table wuzhizhineng/shakespeare-rule-mgmt:1.0.0_community|shakespeare-rule-mgmt|规则引擎|
-|table wuzhizhineng/shakespeare-kafka:1.0.0|hg_kafka|消息队列Kafka|
-|table wuzhizhineng/shakespeare-es:1.0.0|hg_es|ES数据库|
-|table wuzhizhineng/shakespeare-mariadb:1.0.0|hg_db|Maria数据库|
-|table wuzhizhineng/shakespeare-zookeeper:1.0.0|hg_zk|ZooKeeper|
+|wuzhizhineng/shakespeare-static:1.0.0_community|shakespeare-static|/|
+|wuzhizhineng/shakespeare-executor:1.0.0_community|shakespeare-executor|/|
+|wuzhizhineng/shakespeare-pre:1.0.0_community|shakespeare-pre|前置引擎|
+|wuzhizhineng/shakespeare-action:1.0.0_community|shakespeare-action|执行引擎|
+|wuzhizhineng/shakespeare-mgmt:1.0.0_community|shakespeare-mgmt|mgmt|
+|wuzhizhineng/shakespeare-rule-mgmt:1.0.0_community|shakespeare-rule-mgmt|规则引擎|
+|wuzhizhineng/shakespeare-kafka:1.0.0|hg_kafka|消息队列Kafka|
+|wuzhizhineng/shakespeare-es:1.0.0|hg_es|ES数据库|
+|wuzhizhineng/shakespeare-mariadb:1.0.0|hg_db|Maria数据库|
+|wuzhizhineng/shakespeare-zookeeper:1.0.0|hg_zk|ZooKeeper|
 
 # 容器管理
 查看容器镜像：
