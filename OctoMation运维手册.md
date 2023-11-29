@@ -14,6 +14,7 @@
 - [审计日志查看](#审计日志查看)
 - [OctoMation服务卸载](#octomation服务卸载)
 - [OctoMation默认开放端口说明](#octomation默认开放端口说明)
+- [检查syslog开放端口是否可以接通](#检查syslog开放端口是否可以接通)
 - [典型故障与解决方案](#典型故障与解决方案)
   - [重置admin密码](#重置admin密码)
 
