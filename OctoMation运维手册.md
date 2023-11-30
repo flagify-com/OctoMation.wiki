@@ -29,6 +29,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 |wuzhizhineng/shakespeare-action:1.0.0_community|shakespeare-action|执行引擎|
 |wuzhizhineng/shakespeare-mgmt:1.0.0_community|shakespeare-mgmt|mgmt|
 |wuzhizhineng/shakespeare-rule-mgmt:1.0.0_community|shakespeare-rule-mgmt|规则引擎|
+|wuzhizhineng/shakespeare-java-exe-python:1.0.0_community|shakespeare-java-exe-python|python执行引擎
 |wuzhizhineng/shakespeare-kafka:1.0.0|hg_kafka|消息队列Kafka|
 |wuzhizhineng/shakespeare-es:1.0.0|hg_es|ES数据库|
 |wuzhizhineng/shakespeare-mariadb:1.0.0|hg_db|Maria数据库|
