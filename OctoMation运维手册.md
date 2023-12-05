@@ -56,13 +56,16 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 ## 停止所有服务
 
     docker-compose -f /opt/shakespeare/docker-compose.yml down
+    #shakespeare-java-exe-python服务使用下面脚本
     docker-compose -f /opt/honeyguide_docker_python/docker-compose.yml down
 
 ## 启动所有服务
     docker-compose -f /opt/shakespeare/docker-compose.yml up -d
+    #shakespeare-java-exe-python服务使用下面脚本
     docker-compose -f /opt/honeyguide_docker_python/docker-compose.yml up -d
 
 ## 启停单个服务
+    #除shakespeare-java-exe-python以外的服务
     docker-compose -f /opt/shakespeare/docker-compose.yml  stop 容器名
     docker-compose -f /opt/shakespeare/docker-compose.yml  start 容器名
 
