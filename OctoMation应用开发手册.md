@@ -216,7 +216,26 @@ OctoMation剧本调度引擎会根据剧本逻辑，向执行引擎发送指令�
     ]
 }
 ```
-
+#### TIPS:返回结果为JSON数组时如何设计输出参数的data_path
+```JSON
+{
+	"code":200,
+	"data":{
+		"result":[
+			{
+			"ip":"1.2.3.4",
+			"type":"ipv4"
+			},
+			{
+			"ip":"1.2.3.5",
+			"type":"ipv4"
+			}
+		]
+	}
+}
+```
+ip的data_path可以设计为：action_result.data.result.*.ip  
+_为什么这样设计路径：在设计剧本时，如果后续的节点选择ip作为参数，result中有多个对象，执行剧本时系统会自动取得result中所有的ip自动循环执行。_
 ### 代码文件
 
 示例代码: `helloworld.py`
