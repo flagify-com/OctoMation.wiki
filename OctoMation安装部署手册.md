@@ -207,9 +207,9 @@ Root身份修改或创建docker配置文件`/etc/docker/daemon.json`，增加国
 Root身份执行:
 ```bash
 # 原始安装
-# curl -L https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
-# chmod +x /usr/local/bin/docker-compose && \
-# docker-compose -v
+ curl -L https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
+ chmod +x /usr/local/bin/docker-compose && \
+ docker-compose -v
 
 # CN加速
 curl -L https://ghproxy.com/https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose && \
@@ -232,9 +232,9 @@ chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
 # # 默认安装(GitHub原始地址)
-# curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.0.sh && \
-# chmod +x octomation_install.sh && \
-# ./octomation_install.sh
+ curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.0.sh && \
+ chmod +x octomation_install.sh && \
+ ./octomation_install.sh
 ```
 
 耐心等待，直到您看到OctoMation安装成功！中间如果因为其他问题出错，可以重新运行安装脚本。
