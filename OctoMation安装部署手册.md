@@ -343,6 +343,20 @@ shakespeare install error,exit
 ```
 
 解决方案是：重启docker服务后重新执行安装脚本，重启docker的命令：`systemctl restart docker`。
+## 无明确报错信息直接显示安装失败
+开始安装时，在备份操作后无明确的错误信息直接显示Octomation安装失败，可能是由于profile中有错误导致source时异常
+解决方案：
+```bash
+echo -e "
+source /etc/profile
+echo $?
+set -e
+source /etc/profile
+echo $?" > test.sh
+
+bash test.sh
+```
+看上述结果是否返回0，如果不为0则profile有错，需要检查source的具体错误修复后安装。
 
 ## 为云主机创建Swap分区
 
