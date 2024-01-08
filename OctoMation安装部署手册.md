@@ -28,6 +28,7 @@
   - [安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)
   - [shakespeare-executor启动较慢，之后显示安装失败错误信息](#shakespeare-executor启动较慢之后显示安装失败错误信息)
   - [Failed to Setup IP tables: Unable to enable SKIP DNAT rule](#failed-to-setup-ip-tables-unable-to-enable-skip-dnat-rule)
+  - [无明确报错信息直接显示安装失败](#无明确报错信息直接显示安装失败)
   - [为云主机创建Swap分区](#为云主机创建swap分区)
 - [已经验证的安装环境](#已经验证的安装环境)
 - [其它](#其它)
@@ -357,7 +358,7 @@ echo $?" > test.sh
 
 bash test.sh
 ```
-看上述结果是否返回0，如果不为0则profile有错，需要检查source的具体错误修复后安装。
+看上述结果是否返回0，如果为0则profile有错，需要检查source的具体错误修复后安装。
 
 ## 为云主机创建Swap分区
 
