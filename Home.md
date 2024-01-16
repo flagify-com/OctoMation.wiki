@@ -14,7 +14,7 @@ Welcome to the OctoMation wiki!
 - [用户手册](OctoMation用户手册)
 - [应用开发](OctoMation应用开发手册)
 - [运维手册](OctoMation运维手册)
-- [开放接口](Octomation开放接口)
+- [OpenAPI](Octomation开放接口)
 
 # 补充素材
 ## SOAR学习资料
