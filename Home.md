@@ -15,6 +15,7 @@ Welcome to the OctoMation wiki!
 - [应用开发](OctoMation应用开发手册)
 - [运维手册](OctoMation运维手册)
 - [OpenAPI](Octomation开放接口)
+- [安装Python依赖](OctoMation中使用第三方Python模块)
 
 # 补充素材
 ## SOAR学习资料
