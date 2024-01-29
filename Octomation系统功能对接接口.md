@@ -101,7 +101,7 @@ POST
 ###### 请求参数
 |参数名称|	参数类型|	是否必须|	描述|示例|
 | ----  |---------|  ----  |----  |----|
-|preApiName|字符串（String）|	是|事件接入名称|在honeyguide中“事件接入”中创建的API方式的接入名称|
+|preApiName|字符串（String）|	是|事件接入名称|在Octomation中“事件接入”中创建的API方式的接入名称|
 |log|字符串（String）|	是|	body	|传入的日志	|需要传给系统的日志字符串|
 ###### 请求示例
 ```commandline
