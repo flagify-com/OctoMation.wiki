@@ -224,3 +224,9 @@ mysql -hmysql.sp.com -u"${v2}" -p"?^^${v11}1w"  shakespeare_ae -e "update user_i
 `exit`退出数据库容器。
 
 使用`admin/octomation`登录系统，并修改为一个复杂安全的密码。
+## 磁盘空间不足导致elasticsearch只读
+进入elasticsearch容器执行：
+```bash
+curl -XPUT -H "Content-Type: application/json" http://es.sp.com:9410/_all/_settings -d '{"index.blocks.read_only_allow_delete": null}' --user ${S9E_ELASTICSEARCH_USERNAME}:${S9E_ELASTICSEARCH_PASSWORD}
+```
+重启elasticsearch
