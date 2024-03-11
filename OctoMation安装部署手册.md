@@ -48,7 +48,7 @@
 * Docker-compose版本：1.29.2（最优）
 * `swap`分区空间不少于8GB
 * 系统防火墙`firewalld`需要处于运行状态
-* 系统umask必须为022
+* 系统umask必须为022 
 如系统未安装Docker或Docker-compose，安装脚本将自动在线安装。
 
 ***务必使用干净、未安装其他软件的新系统环境安装OctoMation！！！***
