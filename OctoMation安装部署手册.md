@@ -173,6 +173,10 @@ systemctl enable firewalld
 请参考:[安装时未开启防火墙服务，导致安装失败](#安装时未开启防火墙服务导致安装失败)。
 
 ### 安装 Docker
+有很多操作系统默认安装了podman，安装前需要先卸载
+```bash
+yum -y erase podman buildah
+```
 
 Root身份执行:
 
