@@ -15,8 +15,8 @@
 ### 点击最后的括号，添加第三条规则：ip地址不等于192.168.1.1
 ![image](https://github.com/flagify-com/OctoMation/assets/148321736/5f390cdb-2a54-456f-91b6-b32aa3fe850d)
 ![image](https://github.com/flagify-com/OctoMation/assets/148321736/62b781b9-3eb4-45d7-92bf-6433ac2d9dfd)
-![image](https://github.com/flagify-com/OctoMation/assets/148321736/7911ca13-01c3-4c6e-90e8-a8743ef49e66)
 ### 点击空规则前的操作符，删除空规则
+![image](https://github.com/flagify-com/OctoMation/assets/148321736/7911ca13-01c3-4c6e-90e8-a8743ef49e66)
 ![image](https://github.com/flagify-com/OctoMation/assets/148321736/8941bf7a-da6a-49ff-af4f-f9c2bdd2a33f)
 ## 步骤三：设置规则执行结果并点击校验
 ![image](https://github.com/flagify-com/OctoMation/assets/148321736/7eb4abaa-fb9a-4597-956c-5b59a28ce2e5)
