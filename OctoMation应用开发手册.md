@@ -62,7 +62,7 @@ OctoMation剧本调度引擎会根据剧本逻辑，向执行引擎发送指令�
 
 下面，将用一个`helloworld`来详细了解config.json文件
 
-```JSON
+```yaml
 {
     // 应用名称: 要求英文格式
     "name": "helloworld",
