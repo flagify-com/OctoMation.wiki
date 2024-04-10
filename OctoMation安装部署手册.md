@@ -129,7 +129,7 @@ running
 
 访问阿里云盘，下载安装文件，然后以`root`身份执行离线安装脚本`octomation_community_docker_install_offline_<version>.sh`。
 
-> https://www.aliyundrive.com/s/2bnXenxEhAA 提取码: 4o0s
+> https://www.alipan.com/s/4FfAhrLz9e1 提取码: tt65
 
 ```bash
 # 以root身份执行离线安装脚本
@@ -234,12 +234,12 @@ docker-compose -v
 
 ```bash
 # ghproxy.com网络加速版（推荐CN用户使用）
-curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.1.sh && \
+curl -o octomation_install.sh https://ghproxy.com/https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.2.sh && \
 chmod +x octomation_install.sh && \
 ./octomation_install.sh
 
 # # 默认安装(GitHub原始地址)
- curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.1.sh && \
+ curl -o octomation_install.sh https://raw.githubusercontent.com/flagify-com/OctoMation/main/octomation_community_docker_install_1.1.2.sh && \
  chmod +x octomation_install.sh && \
  ./octomation_install.sh
 ```
