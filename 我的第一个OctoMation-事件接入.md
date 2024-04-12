@@ -1,7 +1,8 @@
 本页将向您介绍完成OctoMation接收外部事件信息并开展自动化剧本响应的配置过程，**展开右侧导航栏观看效果更好 ->_->**
 
-主要逻辑：SIEM产品通过Kafka发了一条告警-->OctoMation接收这个外部事件->根据接入规则识别出特定事件类型->自动触发对应的事件处置剧本。
+主要逻辑：SIEM产品通过Kafka发了一条告警-->OctoMation接收这个外部事件->根据接入规则识别出特定事件类型->自动触发对应的事件处置剧本。  
 
+如果需要通过系统API接入事件参考[这里](https://github.com/flagify-com/OctoMation/wiki/%E9%80%9A%E8%BF%87%E7%B3%BB%E7%BB%9FAPI%E6%8E%A5%E5%85%A5%E4%BA%8B%E4%BB%B6)。
 ![image](https://github.com/flagify-com/OctoMation/assets/146505187/8a4f5217-a0b8-46f0-8cf0-6e8ca2b1d021)
 # 1. 创建一个新的事件类型
 
