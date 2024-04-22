@@ -217,11 +217,6 @@ Root身份执行:
  chmod +x /usr/local/bin/docker-compose && \
  docker-compose -v
 
-# CN加速
-curl -L https://ghproxy.com/https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose && \
-chmod +x /usr/local/bin/docker-compose && \
-docker-compose -v
-#Docker Compose version v1.29.2
 ```
 如果出现：`bash: docker-compose: command not found`，请将`/usr/local/bin`加入到环境变量**PATH**中。操作方法：
 1. 增加`export PATH=$PATH:/usr/local/bin`到`/etc/profile`
