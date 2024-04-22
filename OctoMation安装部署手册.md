@@ -220,8 +220,22 @@ Root身份执行:
 ```
 如果出现：`bash: docker-compose: command not found`，请将`/usr/local/bin`加入到环境变量**PATH**中。操作方法：
 1. 增加`export PATH=$PATH:/usr/local/bin`到`/etc/profile`
-2. 执行命令`source /etc/profile`
+2. 执行命令`source /etc/profile`  
 
+### 系统不支持```yum-config-manager```时使用如下脚本
+```
+curl -o /etc/yum.repos.d/docker-ce.repo https://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
+sed -i s/\$releasever/8/g  /etc/yum.repos.d/docker-ce.repo 
+wget  https://vault.centos.org/centos/8/AppStream/x86_64/os/Packages/container-selinux-2.124.0-1.gitf958d0c.module_el8.3.0+569+1bada2e4.noarch.rpm
+rpm -ivh  container-selinux-2.124.0-1.gitf958d0c.module_el8.3.0+569+1bada2e4.noarch.rpm
+dnf install docker-ce docker-ce-cli -y
+systemctl start docker
+systemctl enable docker
+
+curl -L https://github.com/docker/compose/releases/download/1.29.2/docker-compose-Linux-x86_64 -o /usr/local/bin/docker-compose
+
+chmod +x /usr/local/bin/docker-compose && docker-compose -v
+```
 ### 下载并执行安装脚本
 
 下载[OctoMation安装文件octomation_community_docker_install_<version>.sh](https://github.com/flagify-com/OctoMation/blob/main/octomation_community_docker_install_1.1.2.sh)到目标服务器，以`root`身份执行安装
