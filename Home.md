@@ -33,3 +33,4 @@ Welcome to the OctoMation wiki!
 - [SOAR＋IOC，提高企业的安全防御和响应能力](https://mp.weixin.qq.com/s/2TRFkUvaDOo_A1BQozMOMA)
 - [SOAR+NDR，安全威胁检测与自动化处置解决方案](https://mp.weixin.qq.com/s/vo4U9tqDKifSR3b_Els3ZQ)
 - [SOAR＋沙箱，提高威胁分析和响应处置能力](https://mp.weixin.qq.com/s/MLOhvNq6sdddHpvbRQ0zxA)
+- [安全编排自动化响应SOAR项目实践经验总结 | 实施篇](https://www.freebuf.com/articles/es/397140.html)
