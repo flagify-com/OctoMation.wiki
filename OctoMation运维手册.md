@@ -116,7 +116,7 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 ![image](https://github.com/flagify-com/OctoMation/assets/146505187/3baa690e-60c8-4a9f-ae8d-55825e51adb3)
 
-# JVM大小调整
+# JVM大小调整及性能优化
 为提升系统性能，可根据服务器物理内存大小调整OctoMation各个服务的JVM大小。  
 在宿主机性能充足的情况下，可以去掉docker-compose.yml中```mem_limit```和```cpus```的限制
 
