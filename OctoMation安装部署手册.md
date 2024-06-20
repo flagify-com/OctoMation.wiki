@@ -129,7 +129,8 @@ running
 
 访问阿里云盘，下载安装文件，然后以`root`身份执行离线安装脚本`octomation_community_docker_install_offline_<version>.sh`。
 
-> https://www.alipan.com/s/4FfAhrLz9e1 提取码: tt65
+> https://www.alipan.com/s/KKMixNpGQpU 提取码: 1n6k
+
 
 ```bash
 # 以root身份执行离线安装脚本
