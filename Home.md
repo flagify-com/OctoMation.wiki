@@ -1,5 +1,7 @@
 Welcome to the OctoMation wiki!
 
+# **强烈建议：展开右侧【Pages】菜单，查看所有文档页！**
+
 这是OctoMation编排自动化产品的Wiki页，内容包含所有产品相关的帮助文档、安装手册、操作手册、知识库等。如果你有什么疑问，可通过GitHub Discussions或者GitHub Issues向我们提交，也欢迎您参与社区建设（帮助文档、应用、剧本、知识经验、解答他人问题等）。OctoMation社区工作刚刚起步，还有很多不足，我们正在努力地逐步完善各项内容，请耐心等待。
 
 **QuickBook:**
@@ -16,6 +18,9 @@ Welcome to the OctoMation wiki!
 - [运维手册](OctoMation运维手册)
 - [OpenAPI](Octomation开放接口)
 - [安装Python依赖](OctoMation中使用第三方Python模块)
+- [应用sdk使用手册](https://github.com/flagify-com/OctoMation/wiki/%E5%BA%94%E7%94%A8sdk%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
+- [Octomation系统功能对接接口](https://github.com/flagify-com/OctoMation/wiki/Octomation%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E5%AF%B9%E6%8E%A5%E6%8E%A5%E5%8F%A3)
+
 
 # 补充素材
 ## SOAR学习资料
