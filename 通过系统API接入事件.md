@@ -1,4 +1,7 @@
 除了Kafka和Syslog之外，系统提供了api用来接收小规模的事件（需要使用Octomation 1.1.0以上版本）。  
+
+[API接口说明](https://github.com/flagify-com/OctoMation/wiki/Octomation%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E5%AF%B9%E6%8E%A5%E6%8E%A5%E5%8F%A3#31%E4%BA%8B%E4%BB%B6api%E6%8E%A5%E5%85%A5)
+
 ## 1.创建事件接入
 ![image](https://github.com/flagify-com/OctoMation/assets/148321736/25069746-b4f1-4eba-9ea4-517f581f8c04)
 ## 2.选择API接入方式  
