@@ -309,7 +309,7 @@ systemctl restart docker
  vi /etc/docker/daemon.json
 {
   "storage-driver": "overlay2",
-  "data-root": "/opt/docker_data",
+  "data-root": "/home/octomation/docker_data",
   "default-ulimits": {
     "nofile": {
       "Name": "nofile",
