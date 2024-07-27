@@ -303,6 +303,26 @@ mkdir -p /home/octomation/docker_data
 sed -i -e '\@ExecStart=@s@$@ --data-root='/home/octomation/docker_data'@g' /usr/lib/systemd/system/docker.service
 systemctl daemon-reload
 systemctl restart docker
+``` 
+或者 修改docker的```daemon.json```增加data-root的配置
+```bash
+ vi /etc/docker/daemon.json
+{
+  "storage-driver": "overlay2",
+  "data-root": "/opt/docker_data",
+  "default-ulimits": {
+    "nofile": {
+      "Name": "nofile",
+      "Hard": 65536,
+      "Soft": 65536
+    }
+  }
+}
+```
+修改完成后，通过```docker info ```查看data root是否修改完成，然后执行：
+```bash
+systemctl daemon-reload
+systemctl restart docker
 ```
 
 执行安装脚本时可加-i参数指定其他安装目录如：`/home/octomation`。
