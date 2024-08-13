@@ -18,6 +18,7 @@
 - [典型故障与解决方案](#典型故障与解决方案)
   - [重置admin密码](#重置admin密码)
   - [磁盘空间不足导致elasticsearch只读](#磁盘空间不足导致elasticsearch只读)
+  - [清理docker容器日志](#清理docker容器日志)
 
 # 容器说明
 OctoMation使用容器方式部署运行，每个服务组件对应一个容器。容器名（服务名）列表：
@@ -235,6 +236,6 @@ curl -XPUT -H "Content-Type: application/json" http://es.sp.com:9410/_all/_setti
 ```
 重启elasticsearch
 
-## 清理容器日志
+## 清理docker容器日志
 1.宿主机上可能会有一个```容器id-json.log```日志文件很大,执行```cat /dev/null > *-json.log```命令释放空间  
 2.修改```/etc/docker/daemon.json```，添加```{"log-opts":{"max-size": "10m","max-file": "3"}}```限制大小，具体数值可以酌情   
