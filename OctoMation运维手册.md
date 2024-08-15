@@ -238,4 +238,5 @@ curl -XPUT -H "Content-Type: application/json" http://es.sp.com:9410/_all/_setti
 
 ## 清理docker容器日志
 1.宿主机上可能会有一个```容器id-json.log```日志文件很大,执行```cat /dev/null > *-json.log```命令释放空间  
-2.修改```/etc/docker/daemon.json```，添加```{"log-opts":{"max-size": "10m","max-file": "3"}}```限制大小，具体数值可以酌情   
+2.修改```/etc/docker/daemon.json```，添加```{"log-opts":{"max-size": "10m","max-file": "3"}}```限制大小，具体数值可以酌情    
+3.重启docker服务```systemctl restart docker```
