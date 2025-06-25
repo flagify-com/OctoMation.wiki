@@ -197,31 +197,13 @@ OctoMation使用容器方式部署运行，每个服务组件对应一个容器�
 
 # 典型故障与解决方案
 ## 重置admin密码
-
-一共分两步。
-
-首先，进入mgmt容器拿运行环境密码：
-
+进入mysql容器，重置密码
 ```bash
-docker exec -it shakespeare-mgmt /bin/bash
+docker exec -it hg_db /bin/bash
 source /etc/profile
 v1=$SHAKESPEARE_AE_DB_VP
 v2=$SHAKESPEARE_AE_DB_VU
 v11=`echo -n $v1 |base64`
-echo $v1
-# ******
-echo $v2
-# xxxxxx
-echo $v11
-# ~~~~~~
-```
-`exit`退出mgmt容器，进入mysql容器，重置密码
-```bash
-docker exec -it hg_db /bin/bash
-# 此处v1\v2\v11填写上一步获取到的返回值！！！
-v1="***替换成上一步内容***"
-v2="xxx替换成上一步内容xxx"
-v11="~~替换成上一步内容~~~"
 mysql -hmysql.sp.com -u"${v2}" -p"?^^${v11}1w"  shakespeare_ae -e "update user_info set forbidden=0 ,password_error_times=0,password='dd7978182f4eda08fa1b34012e1bdc17' where username='admin' and etype=0;"
 ```
 `exit`退出数据库容器。
